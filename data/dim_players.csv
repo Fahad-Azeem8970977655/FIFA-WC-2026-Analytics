@@ -1,0 +1,1040 @@
+﻿player_key,fotmob_player_id,sofascore_player_id,player_name,national_team,nationality,position_group,primary_position,shirt_number,club,preferred_foot,height_cm,birth_date,age_at_tournament_start,market_value_eur,contract_end,matches_played,sources
+P0001,1002039,966869,Aaron Hickey,Scotland,Scotland,DEF,Right Back,2.0,Brentford,Both,185.0,2002-06-10,24.0,22000000.0,2028-06-30,1,both
+P0002,760320,863653,Aaron Wan-Bissaka,DR Congo,DR Congo,DEF,Right Back,2.0,Aston Villa,Right,183.0,1997-11-26,28.5,17700000.0,2031-06-30,4,both
+P0003,1249993,1118429,Abbosbek Fayzullayev,Uzbekistan,Uzbekistan,FWD,Right Winger,22.0,Başakşehir,Right,167.0,2003-10-03,22.7,9300000.0,2030-06-30,3,both
+P0004,1312681,1114497,Abdallah Nasib,Jordan,Jordan,DEF,Center Back,3.0,Al-Hussein SC,Right,184.0,1994-02-25,32.3,185900.0,,3,both
+P0005,1718458,2018130,Abdelmouhib Chamakh,Tunisia,Tunisia,GK,Keeper,1.0,Etoile Métlaoui,Right,189.0,2001-08-25,24.8,757000.0,,1,both
+P0006,588626,583896,Abdoulaye Seck,Senegal,Senegal,DEF,Center Back,4.0,Al-Faisaly,Right,192.0,1992-06-04,34.0,154300.0,,1,both
+P0007,1362998,1194333,Abdukodir Khusanov,Uzbekistan,Uzbekistan,DEF,Center Back,2.0,Manchester City,Right,186.0,2004-02-29,22.3,62600000.0,2031-06-30,3,both
+P0008,1265626,1103589,Abdul Fatawu,Ghana,Ghana,FWD,Right Winger,7.0,Ipswich Town,Left,177.0,2004-03-08,22.3,25400000.0,2031-06-30,4,both
+P0009,324910,239632,Abdul Rahman Baba,Ghana,Ghana,DEF,Left Back,17.0,PAOK Thessaloniki,Left,180.0,1994-07-02,31.9,963200.0,2027-06-30,1,both
+P0010,308909,897882,Abdulaziz Hatem,Qatar,Qatar,MID,Defensive Midfielder,6.0,Al-Rayyan,Left,183.0,1990-10-28,35.6,175200.0,,1,both
+P0011,848600,881831,Abdulelah Al Amri,Saudi Arabia,Saudi Arabia,DEF,Center Back,4.0,Al Nassr FC,Right,185.0,1997-01-15,29.4,1000000.0,2028-06-30,3,both
+P0013,1294120,954524,Abdulla Abdullaev,Uzbekistan,Uzbekistan,MID,Central Midfielder,18.0,Neftchi Fargona,Right,181.0,1997-09-01,28.8,129600.0,2026-12-31,2,both
+P0014,909198,915991,Abdullah Al-Hamdan,Saudi Arabia,Saudi Arabia,FWD,Striker,19.0,Al Nassr FC,Right,186.0,1999-09-13,26.7,178200.0,,3,both
+P0015,823457,867179,Abdullah Alkhaibari,Saudi Arabia,Saudi Arabia,MID,Central Midfielder,15.0,Al Nassr FC,Right,175.0,1996-08-16,29.8,603500.0,2029-06-30,3,both
+P0016,1259187,1000465,Abduvohid Nematov,Uzbekistan,Uzbekistan,GK,Keeper,12.0,Nasaf Qarshi,Right,182.0,2001-03-20,25.2,848400.0,2026-12-31,2,both
+P0012,291399,178963,Abdülkerim Bardakci,Turkey,Turkey,DEF,Center Back,14.0,Galatasaray,Left,185.0,1994-09-07,31.8,3100000.0,2027-06-30,3,both
+P0017,770881,814594,Achraf Hakimi,Morocco,Morocco,DEF,Right Back,2.0,Paris Saint-Germain,Right,181.0,1998-11-04,27.6,78600000.0,2029-06-30,6,both
+P0018,969870,963801,Adam Hlozek,Czechia,Czechia,MID,Striker,9.0,Hoffenheim,Right,185.0,2002-07-25,23.9,12800000.0,2029-06-30,3,both
+P0019,1298669,1094482,Adil Boulbina,Algeria,Algeria,FWD,Left Winger,20.0,Al Diriyah,Right,183.0,2003-05-02,23.1,2200000.0,2029-06-30,2,both
+P0020,352879,250737,Adrien Rabiot,France,France,MID,Central Midfielder,14.0,Milan,Left,191.0,1995-04-03,31.2,11400000.0,2028-06-30,7,both
+P0021,840212,846413,Agustín Canobbio,Uruguay,Uruguay,FWD,Right Winger,14.0,Fluminense,Right,175.0,1998-10-01,27.7,9500000.0,2028-12-31,3,both
+P0022,849334,880622,Ahmed Abou El Fotouh,Egypt,Egypt,DEF,Left Back,13.0,Zamalek SC,Left,177.0,1998-03-22,28.2,649000.0,2027-06-30,3,both
+P0023,1210913,936542,Ahmed Al Ganehi,Qatar,Qatar,FWD,Right Winger,17.0,Al-Rayyan,Right,178.0,2000-09-22,25.7,503100.0,2031-06-30,1,both
+P0024,264096,229278,Ahmed Alaaeldin,Qatar,Qatar,FWD,Striker,7.0,Al-Rayyan,Right,177.0,1993-01-31,33.4,254900.0,2027-06-30,2,both
+P0025,1132570,888896,Ahmed Basil Fadhil,Iraq,Iraq,GK,Keeper,22.0,Al Shorta,Both,185.0,1996-08-19,29.8,470000.0,,2,both
+P0026,898424,911427,Ahmed Fathi,Qatar,Qatar,MID,Central Midfielder,20.0,Al-Arabi,Right,171.0,1993-01-25,33.4,186400.0,,3,both
+P0027,1642810,1381227,Ahmed Maknzi,Iraq,Iraq,DEF,Left Back,15.0,Al-Karma,Left,183.0,2001-09-24,24.7,470000.0,,1,both
+P0028,1224691,1101887,Ahmed Qasem,Iraq,Iraq,FWD,Left Winger,11.0,Nashville SC,Left,183.0,2003-07-12,22.9,3600000.0,2027-12-31,3,both
+P0029,785377,847938,Aiden O'Neill,Australia,Australia,MID,Defensive Midfielder,13.0,New York City FC,Right,178.0,1998-07-04,27.9,1800000.0,2028-12-31,4,both
+P0030,1042511,981574,Aimar Sher,Iraq,Iraq,MID,Central Midfielder,20.0,Sarpsborg 08,Right,175.0,2002-12-20,23.5,1500000.0,2028-12-31,1,both
+P0032,675762,788284,Ajdin Hrustic,Australia,Australia,MID,Attacking Midfielder,10.0,Al-Nasr SC,Left,183.0,1996-07-05,29.9,299000.0,,2,both
+P0033,1606279,1631451,Akam Hashem,Iraq,Iraq,DEF,Center Back,5.0,Al Zawraa,Left,184.0,1998-08-16,27.8,157100.0,,3,both
+P0034,929168,926479,Akmal Mozgovoy,Uzbekistan,Uzbekistan,MID,Defensive Midfielder,6.0,Pakhtakor Tashkent,Right,180.0,2000-04-02,26.2,1000000.0,2027-12-31,3,both
+P0035,613792,794541,Akram Afif,Qatar,Qatar,FWD,Left Winger,11.0,Al-Sadd,Right,177.0,1996-11-18,29.6,3600000.0,,3,both
+P0036,697618,826242,Alaa Hajji,Saudi Arabia,Saudi Arabia,MID,Central Midfielder,18.0,Neom SC,Right,178.0,1995-12-03,30.5,257800.0,2028-06-30,2,both
+P0037,832171,822729,Alan Franco,Ecuador,Ecuador,MID,Defensive Midfielder,21.0,Atlético-MG,Right,175.0,1998-08-21,27.8,2700000.0,2027-12-31,4,both
+P0038,1274400,1122552,Alan Minda,Ecuador,Ecuador,FWD,Attacking Midfielder,14.0,Atlético-MG,Right,174.0,2003-05-14,23.1,7300000.0,2030-12-31,1,both
+P0039,183088,83951,Alberto Quintero,Panama,Panama,FWD,Midfielder,19.0,CD Plaza Amador,Right,165.0,1987-12-18,38.5,122100.0,,1,both
+P0040,600850,788936,Alejandro Romero,Paraguay,Paraguay,MID,Central Midfielder,17.0,Al-Ain,Left,171.0,1995-01-11,31.4,2300000.0,,1,both
+P0041,1473580,1142251,Aleksandar Pavlovic,Germany,Germany,MID,Defensive Midfielder,5.0,Bayern München,Both,188.0,2004-05-03,22.1,93800000.0,2029-06-30,4,both
+P0042,1318686,1155423,Alessandro Circati,Australia,Australia,DEF,Center Back,3.0,Benfica,Right,190.0,2003-10-10,22.7,21600000.0,2031-06-30,4,both
+P0045,1338696,1184541,Alex Freeman,USA,USA,DEF,Right Back,16.0,Villarreal,Right,188.0,2004-08-09,21.8,18400000.0,2032-06-30,5,both
+P0046,157865,84854,Alex Sandro,Brazil,Brazil,DEF,Left Back,6.0,Flamengo,Left,180.0,1991-01-26,35.4,1100000.0,2027-12-31,1,both
+P0047,621882,790108,Alex Zendejas,USA,USA,FWD,Right Winger,26.0,CF América,Left,167.0,1998-02-07,28.3,4700000.0,2027-06-30,1,both
+P0048,1014688,980916,Alexander Bernhardsson,Sweden,Sweden,MID,Right Winger,21.0,Wolfsburg,Left,185.0,1998-09-08,27.8,2400000.0,2029-06-30,3,both
+P0049,690107,823941,Alexander Isak,Sweden,Sweden,FWD,Striker,9.0,Liverpool,Right,192.0,1999-09-21,26.7,106400000.0,2031-06-30,4,both
+P0050,1027194,978062,Alexander Prass,Austria,Austria,MID,Left Winger,22.0,Hoffenheim II,Left,180.0,2001-05-26,25.0,9800000.0,,2,both
+P0051,450739,282073,Alexander Schlager,Austria,Austria,GK,Keeper,1.0,Werder Bremen,Right,184.0,1996-02-01,30.4,1100000.0,2029-06-30,4,both
+P0052,440330,309078,Alexander Sørloth,Norway,Norway,FWD,Striker,7.0,Atlético Madrid,Left,193.0,1995-12-05,30.5,11700000.0,2028-06-30,5,both
+P0053,1478281,1403491,Alexandr Sojka,Czechia,Czechia,MID,Right Winger,24.0,Viktoria Plzeň,Left,188.0,2003-04-02,23.2,1900000.0,2029-06-30,3,both
+P0054,1736527,1546739,Alexandro Maidana,Paraguay,Paraguay,DEF,Left Back,26.0,Talleres,Left,178.0,2005-07-26,20.9,4000000.0,,2,both
+P0055,831489,895324,Alexis Mac Allister,Argentina,Argentina,MID,Defensive Midfielder,20.0,Liverpool,Right,174.0,1998-12-24,27.5,66099999.99999999,2028-06-30,8,both
+P0056,921341,901891,Alexis Saelemaekers,Belgium,Belgium,MID,Right Midfielder,22.0,Milan,Right,180.0,1999-06-27,27.0,19700000.0,2031-06-30,4,both
+P0057,728365,815637,Alexis Vega,Mexico,Mexico,FWD,Left Winger,10.0,Toluca,Right,174.0,1997-11-25,28.5,6800000.0,2028-06-30,1,both
+P0058,566187,919027,Ali Abdi,Tunisia,Tunisia,DEF,Left Back,2.0,Nice,Left,177.0,1993-12-20,32.5,1100000.0,2027-06-30,3,both
+P0059,1359536,1464637,Ali Ahmed,Canada,Canada,FWD,Left Winger,20.0,Norwich City,Right,180.0,2000-10-10,25.7,5100000.0,2029-06-30,4,both
+P0060,1113688,1010010,Ali Al Hamadi,Iraq,Iraq,FWD,Striker,9.0,Sheffield Wednesday,Right,187.0,2002-03-01,24.3,1300000.0,2028-06-30,3,both
+P0061,1642793,1457997,Ali Al-Azaizeh,Jordan,Jordan,MID,Right Midfielder,24.0,Kazma,Left,178.0,2004-04-13,22.2,270300.0,,3,both
+P0062,505960,791368,Ali Alipour,Iran,Iran,FWD,Forward,11.0,Persepolis,Both,181.0,1995-11-11,30.6,558400.0,,1,both
+P0063,1028896,980728,Ali Iyad Olwan,Jordan,Jordan,FWD,Right Winger,9.0,Al-Sailiya,Right,182.0,2000-03-26,26.2,457200.0,2027-06-28,3,both
+P0064,1478238,1066729,Ali Jasim,Iraq,Iraq,FWD,Left Winger,17.0,Zakho,Right,178.0,2004-01-20,22.4,452100.0,,2,both
+P0065,640284,818667,Ali Lajami,Saudi Arabia,Saudi Arabia,DEF,Center Back,3.0,Al Hilal,Right,177.0,1996-04-24,30.1,568700.0,2028-06-30,3,both
+P0066,872575,932486,Ali Nemati,Iran,Iran,DEF,Center Back,19.0,Lusail SC,Right,182.0,1996-02-08,30.3,243200.0,2027-06-30,3,both
+P0067,1132572,834492,Ali Yousif,Iraq,Iraq,FWD,Forward,13.0,Al Talaba,Right,180.0,1996-01-19,30.4,195000.0,,1,both
+P0068,1177779,1049515,Alidu Seidu,Ghana,Ghana,DEF,Center Back,2.0,Nice,Right,173.0,2000-06-04,26.0,5000000.0,2029-06-30,1,both
+P0069,505313,791374,Alireza Beiranvand,Iran,Iran,GK,Keeper,1.0,Tractor,Right,195.0,1992-09-21,33.7,353300.0,,3,both
+P0070,466890,331837,Alireza Jahanbakhsh,Iran,Iran,FWD,Right Winger,7.0,Excelsior,Right,181.0,1993-08-11,32.8,293500.0,2027-06-30,2,both
+P0071,319784,243609,Alisson Becker,Brazil,Brazil,GK,Keeper,1.0,Liverpool,Right,193.0,1992-10-02,33.7,12500000.0,2027-06-30,5,both
+P0072,1055426,984419,Alistair Johnston,Canada,Canada,DEF,Right Back,2.0,Celtic,Right,180.0,1998-10-08,27.7,8300000.000000001,2029-06-30,5,both
+P0073,644017,796501,Almoez Ali,Qatar,Qatar,FWD,Right Winger,19.0,Al-Duhail SC,Right,180.0,1996-08-19,29.8,1300000.0,,1,both
+P0074,751202,843665,Alphonso Davies,Canada,Canada,DEF,Left Back,19.0,Bayern München,Left,183.0,2000-11-02,25.6,45400000.0,2030-06-30,1,both
+P0076,1070052,971037,Amad Diallo,Ivory Coast,Ivory Coast,MID,Right Winger,15.0,Manchester United,Left,174.0,2002-07-11,23.9,54700000.0,2030-06-30,4,both
+P0077,1185748,923973,Amadou Onana,Belgium,Belgium,MID,Defensive Midfielder,24.0,Aston Villa,Right,195.0,2001-08-16,24.8,49000000.0,2029-06-30,4,both
+P0078,958010,1102791,Amar Dedic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Right Back,7.0,Newcastle United,Right,180.0,2002-08-18,23.8,38100000.0,2031-06-30,3,both
+P0079,1300385,1129610,Amar Memic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Right Back,15.0,Viktoria Plzeň,Right,176.0,2001-01-20,25.4,5900000.0,2029-06-30,4,both
+P0080,1213678,1019495,Amer Jamous,Jordan,Jordan,MID,Central Midfielder,6.0,Al Zawraa,Right,177.0,2002-07-03,23.9,485000.0,,1,both
+P0081,1131928,1000809,Amine Ben Hamida,Tunisia,Tunisia,DEF,Left Back,21.0,Al Hazem,Left,181.0,1995-12-15,30.5,805100.0,2028-06-30,3,both
+P0082,844437,859026,Amine Gouiri,Algeria,Algeria,FWD,Striker,9.0,Marseille,Right,180.0,2000-02-16,26.3,32400000.0,2029-06-30,4,both
+P0083,1242587,1392829,Amine Sbaï,Morocco,Morocco,FWD,Left Winger,17.0,Angers,Right,175.0,2000-11-05,25.6,3600000.0,2027-06-30,1,both
+P0084,858340,915325,Amir Al-Ammari,Iraq,Iraq,MID,Defensive Midfielder,16.0,Cracovia,Left,180.0,1997-07-27,28.9,644300.0,2028-06-30,3,both
+P0085,639558,795421,Amir Hadziahmetovic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Defensive Midfielder,16.0,Ludogorets Razgrad,Right,179.0,1997-03-08,29.3,2200000.0,2029-06-30,1,both
+P0086,643635,839493,Amir Murillo,Panama,Panama,DEF,Right Back,23.0,Beşiktaş,Right,184.0,1996-02-11,30.3,4700000.0,2028-06-30,3,both
+P0087,1031319,905472,Amirhossein Hosseinzadeh,Iran,Iran,FWD,Striker,18.0,Tractor,Right,178.0,2000-10-30,25.6,1600000.0,2028-06-30,2,both
+P0088,1050838,961684,Anass Salah-Eddine,Morocco,Morocco,DEF,Left Back,26.0,Panathinaikos,Left,179.0,2002-01-18,24.4,10400000.0,2028-06-30,4,both
+P0089,1228558,1100952,Andreas Schjelderup,Norway,Norway,FWD,Left Winger,21.0,Benfica,Right,176.0,2004-06-01,22.0,41000000.0,2028-06-30,6,both
+P0090,173461,67647,Andrej Kramarić,Croatia,Croatia,MID,Right Winger,9.0,Hoffenheim,Right,177.0,1991-06-19,35.0,1900000.0,2028-06-30,3,both
+P0094,357880,262911,Andrew Robertson,Scotland,Scotland,DEF,Left Back,3.0,Tottenham Hotspur,Left,178.0,1994-03-11,32.3,6900000.0,2030-06-30,3,both
+P0091,688449,841802,Andrés Andrade,Panama,Panama,DEF,Center Back,16.0,LASK,Left,187.0,1998-10-16,27.7,1800000.0,2028-06-30,3,both
+P0092,529625,546416,Andrés Cubas,Paraguay,Paraguay,MID,Defensive Midfielder,14.0,Vancouver Whitecaps,Right,168.0,1996-05-11,30.1,2200000.0,2028-06-30,5,both
+P0093,1353421,1160386,Andrés Gómez,Colombia,Colombia,FWD,Left Winger,26.0,Vasco da Gama,Right,171.0,2002-09-12,23.7,18100000.0,2031-01-31,1,both
+P0097,1199383,1086223,Ange-Yoan Bonny,Ivory Coast,Ivory Coast,FWD,Striker,9.0,Inter,Right,189.0,2003-10-25,22.6,41600000.0,2030-06-30,4,both
+P0096,1071186,901882,Angelo Stiller,Germany,Germany,MID,Defensive Midfielder,16.0,VfB Stuttgart,Left,183.0,2001-04-04,25.2,41800000.0,2028-06-30,1,both
+P0098,760746,227946,Angus Gunn,Scotland,Scotland,GK,Keeper,1.0,San Jose Earthquakes,Right,196.0,1996-01-22,30.4,711600.0,2030-06-30,3,both
+P0100,1055316,1006147,Anis Ben Slimane,Tunisia,Tunisia,MID,Attacking Midfielder,25.0,Norwich City,Both,188.0,2001-03-16,25.2,2500000.0,2028-06-30,3,both
+P0101,1576876,1218066,Anis Hadj Moussa,Algeria,Algeria,FWD,Right Winger,11.0,Feyenoord,Left,176.0,2002-02-11,24.3,30800000.0,2030-06-30,3,both
+P0102,251269,37318,Ante Budimir,Croatia,Croatia,FWD,Striker,11.0,Osasuna,Left,190.0,1991-07-22,34.9,1900000.0,2027-06-30,3,both
+P0103,1050166,979232,Anthony Elanga,Sweden,Sweden,FWD,Right Winger,11.0,Newcastle United,Right,178.0,2002-04-27,24.1,44400000.0,2030-06-30,4,both
+P0104,906937,914902,Anthony Gordon,England,England,FWD,Left Winger,18.0,Barcelona,Right,182.0,2001-02-24,25.3,76000000.0,2031-06-30,6,both
+P0105,668422,840227,Anthony Ralston,Scotland,Scotland,DEF,Right Back,24.0,Celtic,Right,178.0,1998-11-16,27.6,865000.0,2027-05-31,2,both
+P0106,933576,934354,Antoine Semenyo,Ghana,Ghana,FWD,Right Winger,11.0,Manchester City,Right,185.0,2000-01-07,26.4,73800000.0,2031-06-30,4,both
+P0107,662428,803174,Antonee Robinson,USA,USA,DEF,Left Back,5.0,Fulham,Left,183.0,1997-08-08,28.8,19000000.0,2028-06-30,4,both
+P0108,1248482,1121923,Antonio Nusa,Norway,Norway,FWD,Left Winger,20.0,RB Leipzig,Right,180.0,2005-04-17,21.1,48700000.0,2029-06-30,6,both
+P0109,276738,142622,Antonio Rüdiger,Germany,Germany,DEF,Center Back,2.0,Real Madrid,Right,190.0,1993-03-03,33.3,2000000.0,2027-06-30,4,both
+P0110,474448,333261,Antonio Sanabria,Paraguay,Paraguay,FWD,Striker,9.0,Internacional,Right,180.0,1996-03-04,30.3,2200000.0,,2,both
+P0099,308131,156102,Aníbal Godoy,Panama,Panama,MID,Central Midfielder,20.0,San Diego FC,Left,183.0,1990-02-10,36.3,50000.0,2026-12-31,1,both
+P0111,935728,871886,Ao Tanaka,Japan,Japan,MID,Defensive Midfielder,7.0,Leeds United,Right,180.0,1998-09-10,27.8,14800000.0,2028-06-30,3,both
+P0112,1253890,1091116,Arda Güler,Turkey,Turkey,MID,Attacking Midfielder,8.0,Real Madrid,Left,176.0,2005-02-25,21.3,97500000.0,2029-06-30,3,both
+P0113,1163219,1034082,Ardon Jashari,Switzerland,Switzerland,MID,Central Midfielder,14.0,Milan,Left,181.0,2002-07-30,23.9,24200000.0,2030-06-30,3,both
+P0114,1350138,1170977,Aria Yousefi,Iran,Iran,DEF,Right Back,17.0,Sepahan,Right,181.0,2002-04-22,24.1,1200000.0,2028-06-30,1,both
+P0115,1515122,1500291,Arjan Malic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Right Back,24.0,Sturm Graz,Right,186.0,2005-08-28,20.8,1500000.0,,1,both
+P0116,1456983,1595162,Armando González,Mexico,Mexico,FWD,Striker,14.0,Olympiacos,Right,178.0,2003-04-20,23.1,17700000.0,2031-06-30,1,both
+P0117,794244,825838,Armando Obispo,Curacao,Curacao,DEF,Center Back,18.0,PSV Eindhoven,Left,184.0,1999-03-05,27.3,2100000.0,2027-06-30,3,both
+P0118,1057426,988893,Armin Gigovic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Defensive Midfielder,8.0,Young Boys,Right,187.0,2002-04-06,24.2,2000000.0,2029-06-30,2,both
+P0119,418137,174975,Arthur Masuaku,DR Congo,DR Congo,DEF,Left Back,26.0,Konyaspor,Left,179.0,1993-11-07,32.6,1100000.0,2028-06-30,4,both
+P0120,1173250,965778,Arthur Theate,Belgium,Belgium,DEF,Center Back,3.0,Bologna,Left,186.0,2000-05-25,26.0,16800000.0,2029-06-30,3,both
+P0121,1434889,1493689,Assane Diao,Senegal,Senegal,FWD,Right Winger,7.0,Como,Right,185.0,2005-09-07,20.8,37300000.0,,1,both
+P0122,615414,796500,Assim Madibo,Qatar,Qatar,MID,Defensive Midfielder,23.0,Al-Duhail SC,Right,168.0,1996-10-22,29.6,190600.0,,2,both
+P0123,616179,837099,Aubrey Maphosa Modiba,South Africa,South Africa,DEF,Left Back,6.0,Mamelodi Sundowns FC,Left,167.0,1995-07-22,30.9,804700.0,,4,both
+P0124,914458,859025,Aurélien Tchouaméni,France,France,MID,Central Midfielder,8.0,Real Madrid,Right,185.0,2000-01-27,26.4,59700000.0,2028-06-30,4,both
+P0125,688271,822459,Auston Trusty,USA,USA,DEF,Center Back,6.0,Celtic,Left,188.0,1998-08-12,27.8,5500000.0,2029-06-30,2,both
+P0126,421328,307082,Awer Mabil,Australia,Australia,FWD,Right Midfielder,11.0,Melbourne City FC,Right,178.0,1995-09-15,30.7,321400.0,2029-06-30,1,both
+P0127,690149,817979,Axel Tuanzebe,DR Congo,DR Congo,DEF,Center Back,4.0,Auxerre,Right,183.0,1997-11-14,28.6,2100000.0,2027-06-30,4,both
+P0128,39591,35612,Axel Witsel,Belgium,Belgium,MID,Defensive Midfielder,6.0,Nice,Right,186.0,1989-01-12,37.4,795900.0,2027-06-30,2,both
+P0129,942393,985823,Ayase Ueda,Japan,Japan,FWD,Striker,18.0,Lille,Right,182.0,1998-08-28,27.8,21600000.0,2030-06-30,4,both
+P0130,674332,812999,Ayman Hussein,Iraq,Iraq,FWD,Striker,18.0,Pakhtakor Tashkent,Right,189.0,1996-03-22,30.2,99300.0,2026-12-31,2,both
+P0131,982855,1198374,Aymen Dahmen,Tunisia,Tunisia,GK,Keeper,16.0,CS Sfaxien,Right,188.0,1997-01-28,29.4,645500.0,2028-06-30,2,both
+P0132,411617,149734,Aymeric Laporte,Spain,Spain,DEF,Center Back,14.0,Athletic Club,Left,191.0,1994-05-27,32.0,5600000.0,2028-06-30,8,both
+P0133,1432180,1396639,Ayoub Al Oui,Qatar,Qatar,DEF,Right Back,13.0,Al-Gharafa,Right,181.0,2005-03-11,21.3,363400.0,,2,both
+P0134,884382,919793,Ayoub El Kaabi,Morocco,Morocco,FWD,Striker,20.0,Olympiacos,Left,182.0,1993-06-25,33.0,2100000.0,2028-06-30,1,both
+P0135,1680173,1898148,Ayoube Amaimouni-Echghouyab,Morocco,Morocco,FWD,Right Winger,21.0,Eintracht Frankfurt,Left,179.0,2004-11-30,21.5,12400000.0,2031-06-30,2,both
+P0136,857120,873221,Ayumu Seko,Japan,Japan,DEF,Center Back,20.0,Le Havre,Right,183.0,2000-06-07,26.0,4600000.0,2028-06-30,2,both
+P0137,1561552,1564180,Ayyoub Bouaddi,Morocco,Morocco,MID,Defensive Midfielder,6.0,Manchester City,Right,185.0,2007-10-02,18.7,128300000.00000001,2031-06-30,5,both
+P0138,1404414,1217929,Azarías Londoño,Panama,Panama,FWD,Right Winger,24.0,Universidad Católica,Right,185.0,2001-06-21,25.0,950300.0,,3,both
+P0139,192735,576220,Aziz Behich,Australia,Australia,DEF,Left Back,16.0,Melbourne City FC,Left,170.0,1990-12-16,35.5,124200.0,2027-06-30,3,both
+P0140,933051,871965,Azizbek Amonov,Uzbekistan,Uzbekistan,MID,Forward,20.0,Dinamo Samarkand,Left,183.0,1997-10-30,28.6,76900.0,2026-12-31,1,both
+P0141,629823,793857,Azizjon Ganiev,Uzbekistan,Uzbekistan,MID,Central Midfielder,19.0,Baniyas,Right,180.0,1998-02-22,28.3,1200000.0,,2,both
+P0142,1073143,991421,Azzedine Ounahi,Morocco,Morocco,MID,Attacking Midfielder,8.0,Panathinaikos,Right,182.0,2000-04-19,26.1,16500000.0,2030-06-30,6,both
+P0031,210683,122810,Aïssa Mandi,Algeria,Algeria,DEF,Center Back,2.0,Levante,Right,186.0,1991-10-22,34.6,1300000.0,2028-06-30,4,both
+P0143,1230848,1102503,Bamba Dieng,Senegal,Senegal,FWD,Striker,9.0,FK Crvena Zvezda,Right,178.0,2000-03-23,26.2,11500000.0,2028-06-30,1,both
+P0144,1798782,2427970,Bara Ndiaye,Senegal,Senegal,MID,Defensive Midfielder,22.0,Bayern München,Right,180.0,2007-12-31,18.4,10400000.0,2031-06-30,1,both
+P0145,890232,904096,Baris Alper Yilmaz,Turkey,Turkey,FWD,Left Winger,21.0,Galatasaray,Right,186.0,2000-05-23,26.1,29000000.0,2028-06-30,3,both
+P0146,1131987,994363,Bart Verbruggen,Netherlands,Netherlands,GK,Keeper,1.0,Brighton & Hove Albion,Right,193.0,2002-08-18,23.8,46600000.0,2028-06-30,4,both
+P0147,1624586,1568123,Bazoumana Touré,Ivory Coast,Ivory Coast,FWD,Left Winger,24.0,Newcastle United,Left,178.0,2006-03-02,20.3,65900000.00000001,2031-06-30,3,both
+P0148,1898281,1597255,Behruzjon Karimov,Uzbekistan,Uzbekistan,MID,Right Midfielder,24.0,Lugano,Right,172.0,2007-08-07,18.8,1600000.0,,2,both
+P0149,1324871,1154861,Ben Gannon-Doak,Scotland,Scotland,FWD,Right Midfielder,17.0,AFC Bournemouth,Right,176.0,2005-11-11,20.6,21200000.0,2030-06-30,3,both
+P0150,1806615,1457083,Benjamin Asare,Ghana,Ghana,GK,Keeper,16.0,Hearts of Oak,Right,188.0,1992-07-13,33.9,185000.0,,3,both
+P0151,931605,918517,Benjamin Nygren,Sweden,Sweden,MID,Attacking Midfielder,10.0,Celtic,Left,184.0,2001-07-08,24.9,15100000.0,2030-06-30,4,both
+P0152,1257745,1122425,Benjamin Old,New Zealand,New Zealand,DEF,Left Back,19.0,Saint-Étienne,Left,173.0,2002-08-13,23.8,1400000.0,2028-06-30,3,both
+P0153,1415104,1102659,Benjamin Tahirovic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Central Midfielder,6.0,Genk,Right,191.0,2003-03-03,23.3,4000000.0,2028-06-30,4,both
+P0154,488139,331209,Bernardo Silva,Portugal,Portugal,MID,Defensive Midfielder,10.0,Real Madrid,Left,173.0,1994-08-10,31.8,15700000.0,2028-06-30,4,both
+P0155,1338361,1173223,Besfort Zeneli,Sweden,Sweden,MID,Attacking Midfielder,22.0,Union St.Gilloise,Right,187.0,2002-11-21,23.6,12100000.0,2030-06-30,2,both
+P0156,1340895,1126569,Bilal El Khannouss,Morocco,Morocco,MID,Attacking Midfielder,23.0,VfB Stuttgart,Right,180.0,2004-05-10,22.1,42300000.0,2030-06-30,6,both
+P0157,609505,785989,Borja Iglesias,Spain,Spain,FWD,Striker,26.0,Celta Vigo,Right,187.0,1993-01-17,33.4,1700000.0,2027-06-30,1,both
+P0158,308921,233746,Boualem Khoukhi,Qatar,Qatar,DEF,Center Back,16.0,Al-Sadd,Right,180.0,1990-07-09,35.9,183600.0,2027-06-30,3,both
+P0159,1297165,996952,Bradley Barcola,France,France,FWD,Left Winger,12.0,Liverpool,Right,182.0,2002-09-02,23.8,100400000.0,2031-06-30,8,both
+P0160,750027,835485,Brahim Díaz,Morocco,Morocco,FWD,Right Winger,10.0,Real Madrid,Both,170.0,1999-08-03,26.9,23400000.0,2027-06-30,6,both
+P0161,1075065,883206,Braian Ojeda,Paraguay,Paraguay,MID,Central Midfielder,20.0,Orlando City,Right,173.0,2000-06-27,26.0,2300000.0,2029-06-30,1,both
+P0162,352358,252885,Brandley Kuwas,Curacao,Curacao,FWD,Striker,17.0,Al Bukayriyah,Left,181.0,1992-09-19,33.7,179900.0,,1,both
+P0163,445873,248331,Brandon Mechele,Belgium,Belgium,DEF,Center Back,4.0,Club Brugge,Right,188.0,1993-01-28,33.4,2100000.0,2028-06-30,6,both
+P0164,776184,846061,Brandon Thomas-Asante,Ghana,Ghana,FWD,Left Winger,10.0,Coventry City,Right,180.0,1998-12-29,27.4,15400000.0,2028-06-30,2,both
+P0165,527103,352296,Breel Embolo,Switzerland,Switzerland,FWD,Striker,7.0,Atlanta United,Right,187.0,1997-02-14,29.3,15500000.0,2030-06-30,6,both
+P0166,952322,973431,Brenden Aaronson,USA,USA,MID,Attacking Midfielder,11.0,Leeds United,Right,178.0,2000-10-22,25.6,25300000.0,2029-06-30,1,both
+P0167,940446,910048,Brian Brobbey,Netherlands,Netherlands,FWD,Striker,19.0,Sunderland,Right,180.0,2002-02-01,24.4,61400000.0,2031-06-30,4,both
+P0168,1302121,1160969,Brian Cipenga,DR Congo,DR Congo,MID,Left Winger,9.0,Almería,Right,169.0,1998-03-11,28.3,2000000.0,2029-06-30,2,both
+P0169,1170238,1023088,Brian Gutiérrez,Mexico,Mexico,MID,Attacking Midfielder,26.0,Chivas,Right,178.0,2003-06-17,23.0,7600000.0,2030-06-30,4,both
+P0170,941660,932233,Brian Rodríguez,Uruguay,Uruguay,FWD,Left Winger,18.0,CF América,Right,174.0,2000-05-20,26.1,13400000.0,2030-06-30,3,both
+P0171,422685,288205,Bruno Fernandes,Portugal,Portugal,MID,Attacking Midfielder,8.0,Manchester United,Right,179.0,1994-09-08,31.8,21800000.0,2027-06-30,5,both
+P0172,850354,866469,Bruno Guimarães,Brazil,Brazil,MID,Central Midfielder,8.0,Arsenal,Right,182.0,1997-11-16,28.6,65599999.99999999,2030-06-30,5,both
+P0173,961995,934235,Bukayo Saka,England,England,FWD,Right Winger,7.0,Arsenal,Left,178.0,2001-09-05,24.8,97100000.0,2030-06-30,7,both
+P0174,602261,758608,Caglar Söyüncü,Turkey,Turkey,DEF,Center Back,4.0,Çorum FK,Both,185.0,1996-05-23,30.1,1600000.0,2028-06-30,1,both
+P0175,1615927,1986794,Caleb Yirenkyi,Ghana,Ghana,MID,Center Back,3.0,Coventry City,Right,182.0,2006-01-15,20.4,21900000.0,,4,both
+P0176,1013276,959750,Callan Elliot,New Zealand,New Zealand,DEF,Right Back,24.0,Auckland FC,Right,177.0,1999-07-07,26.9,134800.0,2027-06-30,1,both
+P0177,848352,822753,Callum McCowatt,New Zealand,New Zealand,MID,Attacking Midfielder,20.0,AGF,Right,179.0,1999-04-30,27.1,2000000.0,2030-06-30,3,both
+P0178,564842,358084,Cameron Burgess,Australia,Australia,DEF,Center Back,21.0,Swansea City,Left,194.0,1995-10-21,30.6,1200000.0,2028-06-30,2,both
+P0179,50207,125787,Camilo Vargas,Colombia,Colombia,GK,Keeper,12.0,Atlas,Left,183.0,1989-03-09,37.3,726300.0,2027-12-31,5,both
+P0180,1367924,1440948,Can Uzun,Turkey,Turkey,MID,Attacking Midfielder,26.0,Eintracht Frankfurt,Right,186.0,2005-11-11,20.6,51200000.0,2029-06-30,2,both
+P0181,497662,360718,Carl Starfelt,Sweden,Sweden,DEF,Center Back,15.0,Celta Vigo,Right,185.0,1995-06-01,31.0,2100000.0,2027-06-30,1,both
+P0182,634110,794373,Carlens Arcus,Haiti,Haiti,DEF,Right Back,2.0,Angers,Right,180.0,1996-06-28,30.0,921700.0,2027-06-30,3,both
+P0183,1017520,985131,Carlos Harvey,Panama,Panama,DEF,Center Back,14.0,Minnesota United,Right,185.0,2000-02-03,26.4,347300.0,2028-12-31,3,both
+P0184,1089685,994556,Carney Chukwuemeka,Austria,Austria,MID,Attacking Midfielder,17.0,Borussia Dortmund,Right,188.0,2003-10-20,22.6,18200000.0,2030-06-30,3,both
+P0185,208494,122951,Casemiro,Brazil,Brazil,MID,Defensive Midfielder,5.0,Inter Miami CF,Right,185.0,1992-02-23,34.3,2000000.0,2027-06-30,5,both
+P0186,312159,159931,Cecilio Waterman,Panama,Panama,FWD,Striker,18.0,Universidad de Concepción,Right,181.0,1991-04-13,35.2,197600.0,,2,both
+P0188,726956,352290,Cedric Itten,Switzerland,Switzerland,FWD,Striker,26.0,Werder Bremen,Right,189.0,1996-12-27,29.5,1400000.0,2029-06-30,3,both
+P0192,1187506,1064218,Chadi Riad,Morocco,Morocco,DEF,Center Back,18.0,Crystal Palace,Left,187.0,2003-06-17,23.0,19700000.0,2029-06-30,4,both
+P0193,277761,238612,Chancel Mbemba,DR Congo,DR Congo,DEF,Center Back,22.0,Al Diriyah,Right,182.0,1994-08-08,31.8,1100000.0,,4,both
+P0194,1095432,960441,Charles De Ketelaere,Belgium,Belgium,MID,Attacking Midfielder,17.0,Atalanta,Left,192.0,2001-03-10,25.3,37400000.0,2028-06-30,5,both
+P0195,743720,758664,Charles Pickel,DR Congo,DR Congo,MID,Defensive Midfielder,18.0,Sharjah Cultural Club,Right,187.0,1997-05-15,29.1,1700000.0,,2,both
+P0197,1368654,1142675,Chemsdine Talbi,Morocco,Morocco,FWD,Left Winger,7.0,Sunderland,Right,175.0,2005-05-09,21.1,29000000.0,2030-06-30,5,both
+P0198,950829,931844,Chris Richards,USA,USA,DEF,Center Back,3.0,Crystal Palace,Right,188.0,2000-03-28,26.2,28100000.0,2027-06-30,4,both
+P0199,169719,50480,Chris Wood,New Zealand,New Zealand,FWD,Striker,9.0,Nottingham Forest,Right,191.0,1991-12-07,34.5,2300000.0,2027-06-30,3,both
+P0200,1666494,1888002,Christ Inao Oulaï,Ivory Coast,Ivory Coast,MID,Defensive Midfielder,26.0,Fiorentina,Right,173.0,2006-04-06,20.2,27700000.0,,4,both
+P0201,618774,787422,Christian Fassnacht,Switzerland,Switzerland,FWD,Right Winger,16.0,Young Boys,Right,185.0,1993-11-11,32.6,1100000.0,2027-06-30,1,both
+P0202,688295,817957,Christian Pulisic,USA,USA,FWD,Striker,10.0,Milan,Right,178.0,1998-09-18,27.7,23000000.0,2031-06-30,4,both
+P0203,802462,858977,Christopher Opéri,Ivory Coast,Ivory Coast,DEF,Left Back,13.0,Başakşehir,Left,183.0,1997-04-29,29.1,1600000.0,2027-06-30,1,both
+P0196,599353,773409,Ché Adams,Scotland,Scotland,FWD,Striker,10.0,Torino,Right,178.0,1996-07-13,29.9,2400000.0,2027-06-30,3,both
+P0204,806552,862967,Cody Gakpo,Netherlands,Netherlands,FWD,Left Winger,11.0,Liverpool,Right,193.0,1999-05-07,27.1,74900000.0,2030-06-30,4,both
+P0205,885870,888854,Connor Metcalfe,Australia,Australia,MID,Attacking Midfielder,8.0,St. Pauli,Left,178.0,1999-11-05,26.6,845000.0,2027-06-30,4,both
+P0206,727101,841006,Cristian Martínez,Panama,Panama,MID,Defensive Midfielder,6.0,Slovan Bratislava,Right,170.0,1997-02-06,29.3,999000.0,2029-06-30,3,both
+P0207,789066,829932,Cristian Romero,Argentina,Argentina,DEF,Center Back,13.0,Atlético Madrid,Right,185.0,1998-04-27,28.1,40400000.0,2031-06-30,7,both
+P0208,1308909,1155625,Cristian Volpato,Australia,Australia,FWD,Right Winger,20.0,Sassuolo,Left,187.0,2003-11-15,22.6,13400000.0,2031-06-30,3,both
+P0209,30893,750,Cristiano Ronaldo,Portugal,Portugal,FWD,Striker,7.0,Al Nassr FC,Right,188.0,1985-02-05,41.3,5400000.0,2027-06-30,5,both
+P0210,941213,917005,Crysencio Summerville,Netherlands,Netherlands,FWD,Left Winger,24.0,Al Hilal,Right,172.0,2001-10-30,24.6,31400000.0,2030-06-30,4,both
+P0211,544312,790179,Cyle Larin,Canada,Canada,FWD,Striker,9.0,Southampton,Right,188.0,1995-04-17,31.2,2400000.0,2028-06-30,4,both
+P0187,201939,115665,Cédric Bakambu,DR Congo,DR Congo,FWD,Striker,17.0,San Diego FC,Right,183.0,1991-04-11,35.2,591000.0,2026-12-31,3,both
+P0189,888966,841793,César Blackman,Panama,Panama,DEF,Right Back,2.0,Slovan Bratislava,Right,174.0,1998-04-02,28.2,1500000.0,2028-06-30,2,both
+P0190,977404,905257,César Huerta,Mexico,Mexico,FWD,Left Midfielder,21.0,Pumas,Right,171.0,2000-12-03,25.5,2400000.0,2029-06-30,1,both
+P0191,664644,818406,César Montes,Mexico,Mexico,DEF,Center Back,3.0,Lokomotiv Moscow,Right,191.0,1997-02-24,29.3,6900000.0,2029-06-30,4,both
+P0212,621515,794338,Daichi Kamada,Japan,Japan,MID,Defensive Midfielder,15.0,Crystal Palace,Right,184.0,1996-08-05,29.8,7600000.0,2027-06-30,4,both
+P0213,1309634,1155358,Dailon Livramento,Cape Verde,Cape Verde,FWD,Striker,19.0,Hellas Verona,Right,185.0,2001-05-04,25.1,825100.0,2028-06-30,3,both
+P0214,728765,832420,Daizen Maeda,Japan,Japan,FWD,Striker,11.0,Ipswich Town,Right,173.0,1997-10-20,28.6,16100000.000000002,2029-06-30,3,both
+P0215,1252913,1015261,Damián Bobadilla,Paraguay,Paraguay,MID,Defensive Midfielder,16.0,São Paulo,Right,181.0,2001-07-11,24.9,5500000.0,2027-12-31,4,both
+P0216,1022649,944327,Dan Ndoye,Switzerland,Switzerland,FWD,Attacking Midfielder,11.0,Nottingham Forest,Right,184.0,2000-10-25,25.6,41200000.0,2030-06-30,6,both
+P0217,614834,789071,Dani Olmo,Spain,Spain,MID,Attacking Midfielder,10.0,Barcelona,Right,180.0,1998-05-07,28.1,57500000.0,2030-06-30,8,both
+P0218,188058,99090,Daniel Burn,England,England,DEF,Center Back,15.0,Newcastle United,Left,201.0,1992-05-09,34.1,2400000.0,2027-06-30,3,both
+P0219,859282,870360,Daniel Muñoz,Colombia,Colombia,MID,Right Wing-Back,2.0,Nottingham Forest,Right,183.0,1996-05-26,30.0,22300000.0,2029-06-30,5,both
+P0220,1209228,1021272,Daniel Svensson,Sweden,Sweden,MID,Left Wing-Back,8.0,Borussia Dortmund,Left,183.0,2002-02-12,24.3,23100000.0,2029-06-30,3,both
+P0221,1181700,1064039,Danilo,Brazil,Brazil,MID,Defensive Midfielder,18.0,Botafogo,Left,177.0,2001-04-29,25.1,37400000.0,2029-06-30,4,both
+P0222,208077,124992,Danilo,Brazil,Brazil,DEF,Center Back,13.0,Flamengo,Right,184.0,1991-07-15,34.9,949800.0,2027-12-31,5,both
+P0223,1329461,1173167,Danley Jean Jacques,Haiti,Haiti,MID,Central Midfielder,17.0,Philadelphia Union,Right,180.0,2000-05-20,26.1,1700000.0,2026-12-31,3,both
+P0224,950561,924871,Darwin Núñez,Uruguay,Uruguay,FWD,Striker,9.0,Al Diriyah,Right,187.0,1999-06-24,27.0,13600000.0,2028-06-30,3,both
+P0225,121633,66492,David Alaba,Austria,Austria,DEF,Center Back,8.0,Udinese,Left,180.0,1992-06-24,34.0,1600000.0,2027-06-30,4,both
+P0226,883759,891442,David Doudera,Czechia,Czechia,MID,Right Midfielder,21.0,FC Cincinnati,Right,175.0,1998-05-31,28.0,1800000.0,2028-06-30,1,both
+P0227,1049679,1031283,David Møller Wolfe,Norway,Norway,DEF,Left Back,5.0,Hamburger SV,Left,185.0,2002-04-23,24.1,14700000.0,2030-06-30,5,both
+P0228,806669,856076,David Raum,Germany,Germany,DEF,Left Back,22.0,RB Leipzig,Left,180.0,1998-04-22,28.1,16600000.000000002,2027-06-30,2,both
+P0229,1085401,963084,David Zima,Czechia,Czechia,DEF,Center Back,2.0,Slavia Prague,Right,190.0,2000-11-08,25.6,6500000.0,2030-06-30,1,both
+P0230,643533,566102,Davinson Sánchez,Colombia,Colombia,DEF,Center Back,23.0,Galatasaray,Right,187.0,1996-06-12,30.0,15600000.0,2029-06-30,5,both
+P0231,658554,798583,Dayot Upamecano,France,France,DEF,Center Back,4.0,Bayern München,Right,185.0,1998-10-27,27.6,69100000.0,2030-06-30,8,both
+P0232,719330,788134,Dean Henderson,England,England,GK,Keeper,13.0,Crystal Palace,Right,188.0,1997-03-12,29.2,34400000.0,2030-06-30,1,both
+P0233,654096,856714,Declan Rice,England,England,MID,Defensive Midfielder,4.0,Arsenal,Right,185.0,1999-01-14,27.4,109600000.0,2028-06-30,7,both
+P0234,578756,822110,Deiver Machado,Colombia,Colombia,DEF,Left Wing-Back,22.0,Rodina,Left,172.0,1993-09-02,32.8,921900.0,,1,both
+P0235,1202885,1088727,Denis Visinsky,Czechia,Czechia,FWD,Left Winger,26.0,Viktoria Plzeň,Right,177.0,2003-03-21,23.2,2400000.0,2028-06-30,1,both
+P0236,598355,770677,Denis Zakaria,Switzerland,Switzerland,DEF,Defensive Midfielder,6.0,Monaco,Right,189.0,1996-11-20,29.6,20400000.0,2028-06-30,4,both
+P0237,1406300,1407720,Deniz Gül,Turkey,Turkey,FWD,Striker,9.0,Galatasaray,Right,190.0,2004-07-02,21.9,12600000.0,2031-06-30,2,both
+P0238,661519,794298,Deniz Undav,Germany,Germany,FWD,Striker,26.0,VfB Stuttgart,Both,179.0,1996-07-19,29.9,20300000.0,2029-06-30,4,both
+P0239,797797,802830,Dennis Hadzikadunic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Center Back,3.0,Hajduk Split,Right,191.0,1998-07-09,27.9,829200.0,2028-06-30,1,both
+P0240,593118,759520,Denzel Dumfries,Netherlands,Netherlands,MID,Right Back,22.0,Real Madrid,Right,189.0,1996-04-18,30.1,24700000.0,2030-06-30,4,both
+P0241,847629,801411,Derek Cornelius,Canada,Canada,DEF,Center Back,13.0,Marseille,Left,187.0,1997-11-25,28.5,1700000.0,2028-06-30,4,both
+P0242,798069,921089,Deroy Duarte,Cape Verde,Cape Verde,MID,Defensive Midfielder,14.0,Ludogorets Razgrad,Right,184.0,1999-07-04,26.9,1500000.0,2028-06-30,4,both
+P0243,643482,828012,Derrick Etienne,Haiti,Haiti,FWD,Striker,7.0,Toronto FC,Right,178.0,1996-11-25,29.5,320800.0,2026-12-31,1,both
+P0244,562801,363782,Derrick Luckassen,Ghana,Ghana,DEF,Center Back,23.0,FK Crvena Zvezda,Right,188.0,1995-07-03,30.9,525100.0,2029-06-30,2,both
+P0246,1335315,1177177,Deveron Fonville,Curacao,Curacao,DEF,Center Back,24.0,NEC Nijmegen,Left,178.0,2003-05-16,23.1,7200000.0,2030-06-30,3,both
+P0247,1354561,1065588,Diego Gómez,Paraguay,Paraguay,MID,Right Winger,8.0,Brighton & Hove Albion,Right,183.0,2003-03-27,23.2,39600000.0,2031-06-30,4,both
+P0248,1342754,1142233,Diego Moreira,Belgium,Belgium,MID,Right Winger,19.0,Milan,Left,179.0,2004-08-06,21.8,47900000.0,2031-06-30,1,both
+P0249,496648,784677,Diney Borges,Cape Verde,Cape Verde,DEF,Center Back,3.0,Sharjah Cultural Club,Right,185.0,1995-01-17,31.4,790800.0,,4,both
+P0250,795630,843115,Diogo Costa,Portugal,Portugal,GK,Keeper,1.0,FC Porto,Right,186.0,1999-09-19,26.7,40400000.0,2030-06-30,5,both
+P0251,751550,843200,Diogo Dalot,Portugal,Portugal,DEF,Right Back,5.0,Manchester United,Right,183.0,1999-03-18,27.2,32100000.0,2028-06-30,2,both
+P0252,894803,945798,Djed Spence,England,England,DEF,Left Back,25.0,Inter,Right,184.0,2000-08-09,25.8,38100000.0,2031-06-30,8,both
+P0253,707970,799054,Djibril Sow,Switzerland,Switzerland,MID,Central Midfielder,15.0,Genoa,Right,184.0,1997-02-06,29.3,7100000.0,2030-06-30,4,both
+P0254,688876,823631,Dodi Lukébakio,Belgium,Belgium,FWD,Right Winger,14.0,Benfica,Left,187.0,1997-09-24,28.7,15700000.0,2030-06-30,3,both
+P0255,383971,190419,Dominik Livaković,Croatia,Croatia,GK,Keeper,1.0,Barcelona,Right,188.0,1995-01-09,31.4,2200000.0,2030-06-30,4,both
+P0256,1356595,1187376,Dominique Simon,Haiti,Haiti,MID,Defensive Midfielder,25.0,Hatta,Right,178.0,2000-07-29,25.9,135000.0,,2,both
+P0257,1079194,991451,Don Deedson Louicius,Haiti,Haiti,MID,Right Winger,11.0,Sochaux,Left,178.0,2001-02-11,25.3,951900.0,2029-06-30,3,both
+P0258,660301,803039,Donyell Malen,Netherlands,Netherlands,FWD,Striker,18.0,Roma,Right,179.0,1999-01-19,27.4,54400000.0,2030-06-30,3,both
+P0259,619508,358880,Dostonbek Khamdamov,Uzbekistan,Uzbekistan,MID,Right Winger,17.0,Pakhtakor Tashkent,Both,178.0,1996-07-24,29.9,321900.0,2026-12-31,2,both
+P0260,346000,243583,Douglas Santos,Brazil,Brazil,DEF,Left Back,16.0,Zenit St. Petersburg,Left,176.0,1994-03-22,32.2,3300000.0,2027-06-30,5,both
+P0261,525445,796023,Duckens Nazon,Haiti,Haiti,FWD,Striker,9.0,,Right,181.0,1994-04-07,32.2,367500.0,,1,both
+P0262,771686,845271,Dylan Bronn,Tunisia,Tunisia,DEF,Center Back,6.0,Servette,Right,186.0,1995-06-19,31.0,168200.0,2027-06-30,1,both
+P0263,660148,844447,Dzenis Burnic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Central Midfielder,17.0,NFC Volos,Left,183.0,1998-05-22,28.1,456500.0,,2,both
+P0245,1339208,1154605,Désiré Doué,France,France,FWD,Right Winger,20.0,Paris Saint-Germain,Right,178.0,2005-06-03,21.0,103100000.0,2029-06-30,8,both
+P0264,818975,864921,Eberechi Eze,England,England,MID,Attacking Midfielder,21.0,Arsenal,Right,178.0,1998-06-29,28.0,58400000.0,2029-06-30,5,both
+P0266,15403,14990,Edin Dzeko,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Striker,11.0,Schalke 04,Both,193.0,1986-03-17,40.2,842600.0,2027-06-30,3,both
+P0267,365245,797734,Edmílson Junior,Qatar,Qatar,FWD,Left Winger,8.0,Al-Duhail SC,Right,181.0,1994-08-19,31.8,912000.0,,3,both
+P0268,909803,917305,Edo Kayembe,DR Congo,DR Congo,MID,Central Midfielder,25.0,Watford,Left,183.0,1998-06-03,28.0,1900000.0,2027-06-30,3,both
+P0270,783505,847151,Edson Álvarez,Mexico,Mexico,MID,Defensive Midfielder,4.0,West Ham United,Right,190.0,1997-10-24,28.6,11300000.0,2028-06-30,4,both
+P0271,631757,798176,Egil Selvik,Norway,Norway,GK,Keeper,13.0,Brest,Left,192.0,1997-07-30,28.9,1200000.0,2028-06-30,1,both
+P0272,546201,812997,Ehsan Haddad,Jordan,Jordan,MID,Right Wing-Back,23.0,Al-Faisaly,Right,174.0,1994-02-05,32.3,111400.0,,3,both
+P0273,117222,1196902,Ehsan Haji Safi,Iran,Iran,DEF,Left Back,3.0,Sepahan,Left,178.0,1990-02-25,36.3,95000.0,2027-06-30,2,both
+P0274,619513,791355,Eldor Shomurodov,Uzbekistan,Uzbekistan,MID,Attacking Midfielder,14.0,Başakşehir,Right,190.0,1995-06-29,31.0,5400000.0,2028-06-30,3,both
+P0275,1015128,945204,Elias Achouri,Tunisia,Tunisia,MID,Left Winger,7.0,San Diego FC,Right,177.0,1999-02-10,27.3,1800000.0,2029-06-30,3,both
+P0276,1285773,1130946,Elias Saad,Tunisia,Tunisia,FWD,Left Winger,8.0,Nashville SC,Right,185.0,1999-12-27,26.5,1400000.0,2029-06-30,2,both
+P0277,1053736,905267,Elijah Just,New Zealand,New Zealand,FWD,Attacking Midfielder,11.0,Swansea City,Left,174.0,2000-05-01,26.1,5700000.0,2029-06-30,3,both
+P0278,883823,904424,Elisha Owusu,Ghana,Ghana,MID,Central Midfielder,15.0,Erzurumspor FK,Right,182.0,1997-11-07,28.6,1800000.0,2028-06-30,3,both
+P0279,1089691,994546,Elliot Anderson,England,England,MID,Defensive Midfielder,8.0,Manchester City,Right,179.0,2002-11-06,23.6,101600000.0,2031-06-30,8,both
+P0280,1272349,1383695,Elliot Stroud,Sweden,Sweden,MID,Left Midfielder,24.0,Hull City,Left,185.0,2002-06-22,24.0,10800000.0,2030-06-30,4,both
+P0281,574642,591706,Ellyes Skhiri,Tunisia,Tunisia,MID,Defensive Midfielder,17.0,1. FC Köln,Right,185.0,1995-05-10,31.1,1900000.0,2028-06-30,3,both
+P0282,150242,40859,Eloy Room,Curacao,Curacao,GK,Keeper,1.0,Miami FC,Right,190.0,1989-02-06,37.3,50000.0,2026-11-30,3,both
+P0283,1213430,979315,Elye Wahi,Ivory Coast,Ivory Coast,FWD,Striker,12.0,Nice,Right,184.0,2003-01-02,23.4,21400000.0,2030-06-30,3,both
+P0284,979376,967032,Emam Ashour,Egypt,Egypt,MID,Attacking Midfielder,8.0,Al Ahly SC,Right,180.0,1998-02-20,28.3,4000000.0,2030-06-30,5,both
+P0285,268375,158263,Emiliano Martínez,Argentina,Argentina,GK,Keeper,23.0,Chelsea,Right,195.0,1992-09-02,33.8,13100000.0,2029-06-30,8,both
+P0286,1114979,1013842,Emmanuel Agbadou,Ivory Coast,Ivory Coast,DEF,Center Back,20.0,Beşiktaş,Right,192.0,1997-06-17,29.0,14900000.0,2030-06-30,3,both
+P0287,1406729,1174937,Endrick,Brazil,Brazil,FWD,Right Winger,19.0,Real Madrid,Left,173.0,2006-07-21,19.9,49500000.0,2030-06-30,4,both
+P0288,195927,106456,Enner Valencia,Ecuador,Ecuador,FWD,Striker,13.0,Boca Juniors,Right,177.0,1989-11-04,36.6,957900.0,2027-12-31,4,both
+P0289,1137705,974505,Enzo Fernández,Argentina,Argentina,MID,Attacking Midfielder,24.0,Manchester City,Right,178.0,2001-01-17,25.4,110800000.0,2031-06-30,7,both
+P0290,705484,814023,Eray Cömert,Switzerland,Switzerland,DEF,Center Back,18.0,Torino,Right,183.0,1998-02-04,28.3,1800000.0,2028-06-30,1,both
+P0291,1041660,981483,Eren Elmali,Turkey,Turkey,DEF,Left Back,13.0,Galatasaray,Left,181.0,2000-07-07,25.9,4200000.0,2028-06-30,2,both
+P0293,940573,876214,Eric García,Spain,Spain,DEF,Right Back,4.0,Barcelona,Right,182.0,2001-01-09,25.4,45300000.0,2031-06-30,1,both
+P0295,737066,839956,Erling Haaland,Norway,Norway,FWD,Striker,9.0,Manchester City,Left,195.0,2000-07-21,25.9,159300000.0,2034-06-30,5,both
+P0296,840241,878081,Ermedin Demirovic,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Striker,10.0,VfB Stuttgart,Right,184.0,1998-03-25,28.2,17300000.0,2028-06-30,4,both
+P0297,1528815,1149353,Ermin Mahmic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Attacking Midfielder,26.0,Çorum FK,Right,182.0,2005-03-14,21.2,9100000.0,2029-06-30,3,both
+P0298,1338390,1202024,Ernest Nuamah,Ghana,Ghana,MID,Right Winger,24.0,Lyon,Left,178.0,2003-11-01,22.6,13800000.0,2028-06-30,3,both
+P0299,1346860,1136110,Esmir Bajraktarevic,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Right Winger,20.0,PSV Eindhoven,Left,175.0,2005-03-10,21.3,12700000.0,2029-06-30,4,both
+P0300,1087966,930245,Evann Guessand,Ivory Coast,Ivory Coast,FWD,Striker,22.0,Crystal Palace,Right,185.0,2001-07-01,24.9,24400000.0,2030-06-30,2,both
+P0301,1137059,1022170,Evidence Makgopa,South Africa,South Africa,FWD,Striker,17.0,Orlando Pirates,Right,188.0,2000-06-05,26.0,876600.0,,4,both
+P0302,693599,822600,Exequiel Palacios,Argentina,Argentina,MID,Defensive Midfielder,14.0,Ipswich Town,Right,177.0,1998-10-05,27.7,26400000.0,2030-06-30,1,both
+P0303,710159,827679,Ezri Konsa,England,England,DEF,Center Back,2.0,Arsenal,Right,183.0,1997-10-23,28.6,57100000.0,2030-06-30,8,both
+P0305,1161211,929620,Fabian Rieder,Switzerland,Switzerland,MID,Attacking Midfielder,22.0,Augsburg,Left,179.0,2002-02-16,24.3,17400000.0,2030-06-30,5,both
+P0307,359188,243585,Fabinho,Brazil,Brazil,MID,Defensive Midfielder,17.0,Trabzonspor,Right,188.0,1993-10-23,32.6,5200000.0,2028-06-30,3,both
+P0304,307438,339447,Fabián Balbuena,Paraguay,Paraguay,DEF,Center Back,5.0,Grêmio,Right,188.0,1991-08-23,34.8,303700.0,2027-06-30,1,both
+P0306,605654,784655,Fabián Ruiz,Spain,Spain,MID,Central Midfielder,8.0,Paris Saint-Germain,Left,189.0,1996-04-03,30.2,22700000.0,2027-06-30,8,both
+P0308,812652,860307,Facundo Medina,Argentina,Argentina,DEF,Center Back,25.0,Bayer Leverkusen,Left,184.0,1999-05-28,27.0,22700000.0,2031-06-30,5,both
+P0311,589585,792386,Farrukh Sayfiev,Uzbekistan,Uzbekistan,MID,Right Wing-Back,4.0,Neftchi Fargona,Both,180.0,1991-01-17,35.4,50000.0,2026-12-31,1,both
+P0309,1345875,1192318,Farès Chaïbi,Algeria,Algeria,MID,Left Winger,10.0,Eintracht Frankfurt,Right,183.0,2002-11-28,23.5,16300000.0,2028-06-30,4,both
+P0310,1523327,1445228,Farès Ghedjemis,Algeria,Algeria,FWD,Right Winger,25.0,Frosinone,Left,183.0,2002-09-06,23.8,15100000.0,2030-06-30,1,both
+P0312,743533,831808,Federico Valverde,Uruguay,Uruguay,MID,Right Midfielder,8.0,Real Madrid,Right,182.0,1998-07-22,27.9,96100000.0,2029-06-30,3,both
+P0313,1032811,976104,Federico Viñas,Uruguay,Uruguay,FWD,Striker,21.0,Toluca,Left,180.0,1998-06-30,27.9,8500000.0,2030-06-30,3,both
+P0314,966019,907463,Felix Nmecha,Germany,Germany,MID,Defensive Midfielder,23.0,Borussia Dortmund,Right,190.0,2000-10-10,25.7,64200000.0,2030-06-30,4,both
+P0316,774448,825844,Ferdi Kadioglu,Turkey,Turkey,DEF,Left Back,20.0,Brighton & Hove Albion,Right,173.0,1999-10-07,26.7,43000000.0,2028-06-30,2,both
+P0317,56829,28381,Fernando Muslera,Uruguay,Uruguay,GK,Keeper,23.0,Estudiantes,Right,190.0,1986-06-16,40.0,646400.0,2026-12-31,3,both
+P0318,881771,855833,Ferran Torres,Spain,Spain,FWD,Striker,7.0,Paris Saint-Germain,Right,184.0,2000-02-29,26.3,52500000.0,2031-06-30,8,both
+P0319,643638,796326,Fidel Escobar,Panama,Panama,DEF,Center Back,4.0,Deportivo Saprissa,Right,181.0,1995-01-09,31.4,50000.0,,1,both
+P0320,1558461,1489210,Findlay Curtis,Scotland,Scotland,MID,Right Winger,25.0,Rangers,Right,180.0,2006-10-01,19.7,2300000.0,,2,both
+P0321,1325761,1167100,Finn Surman,New Zealand,New Zealand,DEF,Center Back,16.0,Portland Timbers,Right,190.0,2003-09-23,22.7,2200000.0,2026-12-31,3,both
+P0322,844226,893307,Firas Al-Buraikan,Saudi Arabia,Saudi Arabia,FWD,Striker,9.0,Al Ahli,Left,185.0,2000-05-14,26.1,2400000.0,2028-06-30,3,both
+P0323,845336,919198,Firas Chaouat,Tunisia,Tunisia,FWD,Striker,19.0,Club Africain,Right,185.0,1996-05-08,30.1,863400.0,,3,both
+P0324,1116042,1007556,Fiston Mayele,DR Congo,DR Congo,FWD,Striker,19.0,,Right,185.0,1994-06-24,32.0,1100000.0,,2,both
+P0325,617044,186719,Florian Grillitsch,Austria,Austria,MID,Central Midfielder,10.0,Frosinone,Right,187.0,1995-08-07,30.8,1300000.0,2027-06-30,2,both
+P0326,1152455,1019322,Florian Wirtz,Germany,Germany,FWD,Attacking Midfielder,17.0,Liverpool,Right,175.0,2003-05-03,23.1,79300000.0,2030-06-30,4,both
+P0327,982677,934237,Folarin Balogun,USA,USA,FWD,Striker,20.0,Monaco,Right,179.0,2001-07-03,24.9,52400000.0,2028-06-30,4,both
+P0328,825593,867714,Francis De Vries,New Zealand,New Zealand,DEF,Left Back,3.0,Auckland FC,Left,188.0,1994-11-28,31.5,334900.0,2029-06-30,2,both
+P0329,1185336,979222,Francisco Conceição,Portugal,Portugal,MID,Right Winger,26.0,Juventus,Left,170.0,2002-12-14,23.5,34200000.0,2030-06-30,4,both
+P0330,579747,359226,Franck Kessié,Ivory Coast,Ivory Coast,MID,Central Midfielder,8.0,Atalanta,Right,180.0,1996-12-19,29.5,12700000.0,2029-06-30,4,both
+P0331,320139,851676,Frans Putros,Iraq,Iraq,MID,Central Midfielder,26.0,Công An Hà Nội,Right,181.0,1993-07-14,32.9,50000.0,,1,both
+P0332,833641,943278,Frantzdy Pierrot,Haiti,Haiti,FWD,Striker,20.0,AEK Athens,Right,194.0,1995-03-29,31.2,566300.0,2027-06-30,3,both
+P0333,630228,795154,Fredrik André Bjørkan,Norway,Norway,DEF,Left Back,15.0,Bodø/Glimt,Left,180.0,1998-08-21,27.8,2200000.0,2029-07-31,1,both
+P0334,310768,228364,Fredrik Aursnes,Norway,Norway,MID,Defensive Midfielder,14.0,Benfica,Right,179.0,1995-12-10,30.5,14700000.0,2029-06-30,6,both
+P0335,638622,795222,Frenkie de Jong,Netherlands,Netherlands,MID,Defensive Midfielder,21.0,Barcelona,Right,181.0,1997-05-12,29.1,24400000.0,2029-06-30,4,both
+P0315,825641,881848,Félix Torres,Ecuador,Ecuador,DEF,Center Back,2.0,Internacional,Right,187.0,1997-01-11,29.4,1400000.0,,1,both
+P0336,795179,869792,Gabriel,Brazil,Brazil,DEF,Center Back,3.0,Arsenal,Left,190.0,1997-12-19,28.5,77700000.0,2029-06-30,5,both
+P0338,744494,834308,Gabriel Gudmundsson,Sweden,Sweden,DEF,Left Wing-Back,5.0,Leeds United,Left,181.0,1999-04-29,27.1,26900000.0,2029-06-30,4,both
+P0339,1021586,922573,Gabriel Martinelli,Brazil,Brazil,FWD,Left Winger,22.0,Al Hilal,Right,178.0,2001-06-18,25.0,53300000.0,2030-06-30,4,both
+P0337,425711,789453,Gabriel Ávalos,Paraguay,Paraguay,FWD,Striker,21.0,Olimpia,Right,191.0,1991-07-09,34.9,900300.0,,4,both
+P0340,302912,787429,Garry Rodrigues,Cape Verde,Cape Verde,FWD,Right Winger,11.0,Apollon Limassol,Right,173.0,1990-11-27,35.5,144600.0,2027-05-31,2,both
+P0341,1279040,1103693,Gavi,Spain,Spain,MID,Defensive Midfielder,9.0,Barcelona,Right,173.0,2004-08-05,21.8,31500000.0,2030-06-30,2,both
+P0343,380942,798178,Gervane Kastaneer,Curacao,Curacao,FWD,Striker,19.0,Terengganu,Right,176.0,1996-06-09,30.0,50000.0,2027-05-31,3,both
+P0344,1603755,1638338,Gessime Yassine,Morocco,Morocco,FWD,Right Winger,16.0,Strasbourg,Left,172.0,2005-11-22,20.6,24800000.0,2030-06-30,3,both
+P0345,740997,831781,Ghislain Konan,Ivory Coast,Ivory Coast,DEF,Left Back,3.0,Wolverhampton Wanderers,Left,176.0,1995-12-27,30.5,1500000.0,2027-06-30,3,both
+P0347,1232264,1103520,Gi-Hyuk Lee,South Korea,South Korea,DEF,Center Back,3.0,Gangwon FC,Left,184.0,2000-07-07,25.9,754200.0,2027-12-31,3,both
+P0346,771630,844942,Gideon Mensah,Ghana,Ghana,DEF,Left Back,14.0,1. FC Köln,Left,178.0,1998-07-18,27.9,2600000.0,2028-06-30,4,both
+P0348,1670377,1914576,Gilberto Mora,Mexico,Mexico,MID,Attacking Midfielder,19.0,Tijuana,Right,168.0,2008-10-14,17.7,28200000.0,2029-06-30,4,both
+P0349,1241302,1111215,Gilson Benchimol,Cape Verde,Cape Verde,FWD,Striker,9.0,Akron Togliatti,Right,177.0,2001-12-29,24.4,1700000.0,2028-06-30,2,both
+P0350,604126,798835,Giovani Lo Celso,Argentina,Argentina,MID,Attacking Midfielder,11.0,Real Betis,Left,177.0,1996-04-09,30.2,5200000.0,2028-06-30,1,both
+P0351,1071179,989056,Giovanni Reyna,USA,USA,MID,Attacking Midfielder,7.0,Strasbourg,Right,183.0,2002-11-13,23.6,10400000.0,2031-06-30,5,both
+P0352,1226147,1099352,Giuliano Simeone,Argentina,Argentina,MID,Right Midfielder,17.0,Atlético Madrid,Right,173.0,2002-12-18,23.5,42200000.0,2030-06-30,3,both
+P0353,938524,825849,Godfried Roemeratoe,Curacao,Curacao,MID,Central Midfielder,6.0,FC Voluntari,Right,180.0,1999-08-19,26.8,94900.0,,1,both
+P0355,687008,822933,Gonzalo Montiel,Argentina,Argentina,DEF,Right Back,4.0,River Plate,Right,175.0,1997-01-01,29.4,2700000.0,2028-12-31,6,both
+P0356,980311,937937,Gonzalo Plata,Ecuador,Ecuador,FWD,Right Winger,19.0,Flamengo,Left,178.0,2000-11-01,25.6,10400000.0,2029-06-30,4,both
+P0354,940087,934510,Gonçalo Ramos,Portugal,Portugal,FWD,Striker,9.0,Milan,Right,185.0,2001-06-20,25.0,56900000.0,2031-06-30,2,both
+P0357,207236,117777,Granit Xhaka,Switzerland,Switzerland,MID,Defensive Midfielder,10.0,Sunderland,Left,185.0,1992-09-27,33.7,8700000.0,2028-06-30,6,both
+P0358,202180,95791,Grant Hanley,Scotland,Scotland,DEF,Center Back,5.0,Hibernian,Right,188.0,1991-11-20,34.6,248900.0,2027-05-31,2,both
+P0359,764018,556866,Gregor Kobel,Switzerland,Switzerland,GK,Keeper,1.0,Borussia Dortmund,Right,193.0,1997-12-06,28.5,34600000.0,2028-06-30,6,both
+P0361,1026781,1014281,Gue-Sung Cho,South Korea,South Korea,FWD,Striker,9.0,FC Midtjylland,Right,188.0,1998-01-25,28.4,1900000.0,2028-06-30,2,both
+P0362,558539,795282,Guillermo Martínez,Mexico,Mexico,FWD,Striker,22.0,Tigres,Left,191.0,1995-03-15,31.2,910000.0,,2,both
+P0363,31047,15497,Guillermo Ochoa,Mexico,Mexico,GK,Keeper,13.0,,Right,190.0,1985-07-13,40.9,128199.99999999999,,1,both
+P0364,465614,311456,Guillermo Varela,Uruguay,Uruguay,DEF,Right Back,13.0,Flamengo,Right,173.0,1993-03-24,33.2,1100000.0,2027-12-31,3,both
+P0365,919848,965263,Gustaf Lagerbielke,Sweden,Sweden,DEF,Center Back,2.0,Braga,Right,193.0,2000-04-10,26.2,11200000.0,2030-06-30,4,both
+P0366,118241,572286,Gustaf Nilsson,Sweden,Sweden,FWD,Forward,25.0,Hertha BSC,Right,197.0,1997-05-23,29.1,1200000.0,2028-06-30,1,both
+P0367,1347933,988656,Gustavo Caballero,Paraguay,Paraguay,FWD,Right Winger,24.0,Santos,Right,186.0,2001-09-21,24.7,1100000.0,2028-12-31,2,both
+P0368,274392,220833,Gustavo Gómez,Paraguay,Paraguay,DEF,Center Back,15.0,Palmeiras,Right,185.0,1993-05-06,33.1,2600000.0,2030-12-31,5,both
+P0369,1331597,1174889,Gustavo Puerta,Colombia,Colombia,MID,Defensive Midfielder,14.0,Olympiacos,Right,173.0,2003-07-23,22.9,19700000.0,2030-06-30,5,both
+P0370,497352,805427,Gustavo Velázquez,Paraguay,Paraguay,DEF,Center Back,2.0,Cerro Porteño,Right,189.0,1991-04-17,35.2,354300.0,,5,both
+P0371,774947,845798,Guus Til,Netherlands,Netherlands,FWD,Attacking Midfielder,16.0,PSV Eindhoven,Right,183.0,1997-12-22,28.5,13100000.0,2028-06-30,1,both
+P0360,1395704,1002033,Guéla Doué,Ivory Coast,Ivory Coast,DEF,Right Back,17.0,Bayer Leverkusen,Right,187.0,2002-10-17,23.6,35000000.0,2031-06-30,4,both
+P0342,1022309,991200,Gédéon Kalulu,DR Congo,DR Congo,DEF,Right Back,24.0,Aris Limassol,Right,176.0,1997-08-29,28.8,781100.0,2028-05-31,1,both
+P0372,1285866,1128532,Habib Diarra,Senegal,Senegal,MID,Attacking Midfielder,21.0,Sunderland,Right,179.0,2004-01-03,22.4,45900000.0,2030-06-30,3,both
+P0373,1131896,1008597,Hadj Mahmoud,Tunisia,Tunisia,MID,Attacking Midfielder,15.0,Espérance,Right,179.0,2000-04-24,26.1,1600000.0,2029-06-30,2,both
+P0374,971787,942836,Haissem Hassan,Egypt,Egypt,FWD,Right Winger,12.0,Celtic,Left,173.0,2002-02-08,24.3,8900000.0,2030-06-30,2,both
+P0375,848268,818391,Haji Wright,USA,USA,FWD,Striker,19.0,Coventry City,Right,193.0,1998-03-27,28.2,12000000.0,2027-06-30,2,both
+P0376,304733,135700,Hakan Çalhanoglu,Turkey,Turkey,MID,Central Midfielder,10.0,Inter,Right,176.0,1994-02-08,32.3,7400000.0,2027-06-30,2,both
+P0377,1022128,918913,Hamdi Fathi,Egypt,Egypt,MID,Defensive Midfielder,14.0,Al-Wakrah,Right,180.0,1994-09-29,31.7,1200000.0,2029-06-30,4,both
+P0378,1708842,1961596,Hamza Abdelkarim,Egypt,Egypt,FWD,Striker,9.0,Barcelona,Both,182.0,2008-01-01,18.4,8199999.0,,4,both
+P0379,1232253,1002448,Han-Beom Lee,South Korea,South Korea,DEF,Center Back,2.0,Club Brugge,Right,188.0,2002-06-17,24.0,7300000.0,2029-06-30,3,both
+P0380,822716,826169,Hannes Delcroix,Haiti,Haiti,DEF,Center Back,5.0,Lugano,Left,185.0,1999-02-28,27.3,1300000.0,2028-06-30,3,both
+P0381,1113785,1009386,Hannibal Mejbri,Tunisia,Tunisia,MID,Attacking Midfielder,10.0,Burnley,Right,177.0,2003-01-21,23.4,16200000.0,2028-06-30,3,both
+P0382,203666,118085,Hans Vanaken,Belgium,Belgium,MID,Attacking Midfielder,20.0,Club Brugge,Right,194.0,1992-08-24,33.8,3600000.0,2028-06-30,6,both
+P0383,388903,259803,Haris Tabakovic,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Striker,23.0,Salzburg,Right,196.0,1994-06-20,32.0,2400000.0,2029-06-30,1,both
+P0384,194165,108579,Harry Kane,England,England,FWD,Striker,9.0,Bayern München,Right,188.0,1993-07-28,32.9,31700000.0,2029-06-30,7,both
+P0385,671518,808680,Harry Souttar,Australia,Australia,DEF,Center Back,19.0,Leicester City,Right,198.0,1998-10-22,27.6,2100000.0,2028-06-30,4,both
+P0386,1642780,1148402,Hashmi Al Hussain,Qatar,Qatar,DEF,Center Back,25.0,Al-Arabi,Right,184.0,2003-08-15,22.8,232400.0,,1,both
+P0387,117539,93953,Hassan Al Haidos,Qatar,Qatar,FWD,Left Winger,10.0,Al-Sadd,Right,174.0,1990-12-11,35.5,184100.0,,2,both
+P0388,848607,881837,Hassan Al Tambakti,Saudi Arabia,Saudi Arabia,DEF,Center Back,5.0,Al Hilal,Right,183.0,1999-02-09,27.3,847300.0,2027-06-30,3,both
+P0389,1311408,1991585,Hazem Mastouri,Tunisia,Tunisia,FWD,Striker,9.0,Espérance,Right,191.0,1997-06-18,29.0,859700.0,2029-06-30,1,both
+P0390,620026,786186,Hee-Chan Hwang,South Korea,South Korea,FWD,Striker,11.0,Schalke 04,Right,177.0,1996-01-26,30.4,2200000.0,2028-06-30,3,both
+P0392,1110550,1022374,Henrik Falchener,Norway,Norway,DEF,Center Back,25.0,Viking,Right,194.0,2003-05-08,23.1,11900000.0,2029-12-31,1,both
+P0393,146801,588618,Hernán Galindez,Ecuador,Ecuador,GK,Keeper,1.0,Huracán,Right,189.0,1987-03-30,39.2,870400.0,2027-12-31,4,both
+P0394,212867,111505,Heung-Min Son,South Korea,South Korea,FWD,Striker,7.0,Los Angeles FC,Both,184.0,1992-07-08,33.9,12200000.0,2027-12-31,3,both
+P0395,1033099,985923,Hicham Boudaoui,Algeria,Algeria,MID,Defensive Midfielder,14.0,Nice,Right,173.0,1999-09-23,26.7,7000000.0,2027-06-30,3,both
+P0396,851626,873106,Hiroki Ito,Japan,Japan,DEF,Center Back,21.0,Bayern München,Left,186.0,1999-05-12,27.1,16000000.0,2028-06-30,4,both
+P0397,937414,933433,Homam Elamin,Qatar,Qatar,DEF,Left Back,14.0,Real Valladolid,Left,188.0,1999-08-25,26.8,246500.0,,2,both
+P0398,1384425,1063327,Hossam Abdelmaguid,Egypt,Egypt,DEF,Center Back,4.0,Ludogorets Razgrad,Right,193.0,2001-04-30,25.1,1400000.0,2029-06-30,2,both
+P0399,500637,812952,Hossein Kanaani,Iran,Iran,DEF,Center Back,13.0,Persepolis,Right,188.0,1994-03-23,32.2,696000.0,2027-06-30,2,both
+P0400,776299,846081,Houssem Aouar,Algeria,Algeria,MID,Attacking Midfielder,8.0,Al Ittihad,Right,175.0,1998-06-30,27.9,7600000.0,2028-06-30,3,both
+P0401,1554109,1122369,Husam Abu Dahab,Jordan,Jordan,DEF,Center Back,4.0,Al-Faisaly,Left,186.0,2000-05-13,26.1,330000.0,,2,both
+P0402,1092563,962056,Hussein Ali,Iraq,Iraq,DEF,Right Back,3.0,Pogoń Szczecin,Right,180.0,2002-03-01,24.3,249200.0,,2,both
+P0403,1044299,1010634,Hyeon-Gyu Oh,South Korea,South Korea,FWD,Striker,18.0,Beşiktaş,Right,187.0,2001-04-12,25.2,16600000.000000002,2029-06-30,3,both
+P0404,1232560,1103531,Hyun-Jun Yang,South Korea,South Korea,FWD,Right Winger,20.0,Celtic,Right,179.0,2002-05-25,24.0,8300000.000000001,2030-06-30,1,both
+P0391,1524518,1094395,Hélio Varela,Cape Verde,Cape Verde,FWD,Left Winger,26.0,Maccabi Tel Aviv,Right,176.0,2002-05-03,24.1,2200000.0,2028-06-30,3,both
+P0405,1272436,1008171,Ibrahim Adel,Egypt,Egypt,FWD,Left Winger,20.0,Nordsjælland,Right,173.0,2001-04-23,25.1,1700000.0,2029-06-30,1,both
+P0406,942834,920815,Ibrahim Bayesh,Iraq,Iraq,MID,Left Midfielder,8.0,Erbil,Right,180.0,2000-05-01,26.1,730000.0,,3,both
+P0407,1457626,1407524,Ibrahim Maza,Algeria,Algeria,MID,Attacking Midfielder,22.0,Bayer Leverkusen,Right,180.0,2005-11-24,20.5,61700000.0,2030-06-30,4,both
+P0408,1593857,1590918,Ibrahim Mbaye,Senegal,Senegal,FWD,Right Winger,20.0,Aston Villa,Right,175.0,2008-01-24,18.4,78900000.0,2031-06-30,4,both
+P0409,795371,843754,Ibrahim Sangaré,Ivory Coast,Ivory Coast,MID,Defensive Midfielder,18.0,Nottingham Forest,Right,191.0,1997-12-02,28.5,23400000.0,2029-06-30,4,both
+P0410,820140,826215,Ibrahima Konaté,France,France,DEF,Center Back,15.0,Real Madrid,Right,192.0,1999-05-25,27.0,43400000.0,2030-06-30,2,both
+P0411,179410,106337,Idrissa Gana Gueye,Senegal,Senegal,MID,Defensive Midfielder,5.0,Al Diriyah,Right,174.0,1989-09-26,36.7,687100.0,2027-06-30,4,both
+P0412,1210893,1019321,Igor Matanović,Croatia,Croatia,FWD,Striker,20.0,Freiburg,Right,194.0,2003-03-31,23.2,24400000.0,,3,both
+P0413,251915,333625,Igor Sergeev,Uzbekistan,Uzbekistan,FWD,Forward,21.0,Persepolis,Left,185.0,1993-04-30,33.1,572300.0,2027-06-30,3,both
+P0414,1302005,1016907,Igor Thiago,Brazil,Brazil,FWD,Striker,25.0,Brentford,Right,191.0,2001-06-26,25.0,68600000.0,2031-06-30,1,both
+P0415,965764,914309,Iliman Ndiaye,Senegal,Senegal,FWD,Right Winger,13.0,Manchester City,Right,180.0,2000-03-06,26.3,71200000.0,2031-06-30,3,both
+P0416,1600334,1507710,Ime Okon,South Africa,South Africa,DEF,Center Back,21.0,Hannover 96,Right,187.0,2004-02-20,22.3,2200000.0,2029-06-30,4,both
+P0418,623698,889689,In-Beom Hwang,South Korea,South Korea,MID,Defensive Midfielder,6.0,FC Porto,Both,177.0,1996-09-20,29.7,4900000.0,2029-06-30,3,both
+P0419,1076668,991024,Iqraam Rayners,South Africa,South Africa,FWD,Striker,15.0,Mamelodi Sundowns FC,Right,176.0,1995-12-19,30.5,1500000.0,,4,both
+P0420,316544,226986,Irfan Kahveci,Turkey,Turkey,FWD,Right Winger,17.0,Fenerbahçe,Left,180.0,1995-07-15,30.9,1700000.0,2028-06-30,1,both
+P0421,939780,1157713,Isak Hien,Sweden,Sweden,DEF,Center Back,4.0,Atalanta,Right,191.0,1999-01-13,27.4,17500000.0,2028-06-30,3,both
+P0422,1033279,979861,Isidro Pitta,Paraguay,Paraguay,FWD,Striker,25.0,RB Bragantino,Right,183.0,1999-08-14,26.8,9000000.0,2028-12-31,1,both
+P0423,574077,796328,Ismael Díaz,Panama,Panama,FWD,Left Winger,10.0,León,Right,182.0,1997-05-12,29.1,1400000.0,2028-06-30,2,both
+P0426,1180288,1063767,Ismael Saibari,Morocco,Morocco,MID,Attacking Midfielder,11.0,Bayern München,Right,185.0,2001-01-28,25.4,59800000.0,2031-06-30,5,both
+P0427,906945,897291,Ismail Jakobs,Senegal,Senegal,DEF,Left Back,14.0,Galatasaray,Left,184.0,1999-08-17,26.8,4800000.0,2027-06-30,3,both
+P0428,1183589,952600,Ismail Yüksek,Turkey,Turkey,MID,Defensive Midfielder,16.0,Fenerbahçe,Right,183.0,1999-01-26,27.4,13700000.0,2028-06-30,2,both
+P0424,1244924,1113488,Ismaël Gharbi,Tunisia,Tunisia,MID,Attacking Midfielder,11.0,Leganés,Right,173.0,2004-04-10,22.2,6400000.0,2029-06-30,3,both
+P0425,1288119,1134351,Ismaël Koné,Canada,Canada,MID,Central Midfielder,8.0,Sassuolo,Right,188.0,2002-06-16,24.0,25700000.0,2030-06-30,2,both
+P0429,771294,845286,Ismaïla Sarr,Senegal,Senegal,MID,Attacking Midfielder,18.0,Crystal Palace,Right,185.0,1998-02-25,28.3,48800000.0,2029-06-30,4,both
+P0430,1074586,989236,Israel Reyes,Mexico,Mexico,DEF,Center Back,15.0,CF América,Right,179.0,2000-05-23,26.1,7100000.0,2028-12-31,4,both
+P0431,696443,825719,Issa Diop,Morocco,Morocco,DEF,Center Back,14.0,Ipswich Town,Right,194.0,1997-01-09,29.4,12200000.0,2030-06-30,5,both
+P0432,1839745,1892282,Issa Laye,Qatar,Qatar,DEF,Center Back,4.0,Al-Arabi,Right,188.0,1997-12-22,28.5,316900.0,2030-06-30,3,both
+P0433,1179875,1049701,Ivan Basic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Central Midfielder,13.0,FC Astana,Left,178.0,2002-04-30,24.1,1200000.0,2028-06-30,3,both
+P0434,163670,38710,Ivan Perišić,Croatia,Croatia,FWD,Left Winger,14.0,PSV Eindhoven,Both,186.0,1989-02-02,37.4,876600.0,2027-06-30,4,both
+P0435,541551,283833,Ivan Sunjic,Bosnia and Herzegovina,Bosnia and Herzegovina,MID,Defensive Midfielder,14.0,Pafos FC,Right,184.0,1996-10-09,29.7,1100000.0,2027-05-31,4,both
+P0436,408987,290927,Ivan Toney,England,England,FWD,Striker,22.0,Al Ahli,Right,185.0,1996-03-16,30.2,14600000.0,2028-06-30,2,both
+P0417,604105,783374,Iñaki Williams,Ghana,Ghana,FWD,Right Winger,19.0,Athletic Club,Right,186.0,1994-06-15,32.0,5900000.0,2028-06-30,2,both
+P0437,640642,795696,Jack Hendry,Scotland,Scotland,DEF,Center Back,13.0,Al-Ettifaq,Right,192.0,1995-05-07,31.1,1600000.0,2028-06-30,3,both
+P0438,369742,181581,Jackson Irvine,Australia,Australia,MID,Defensive Midfielder,22.0,Cerezo Osaka,Right,180.0,1993-03-07,33.3,711700.0,,4,both
+P0439,1032039,978518,Jackson Porozo,Ecuador,Ecuador,DEF,Center Back,25.0,Tijuana,Right,192.0,2000-08-04,25.9,1600000.0,2027-06-30,1,both
+P0440,889093,907217,Jacob Italiano,Australia,Australia,MID,Attacking Midfielder,4.0,Grazer AK,Both,177.0,2001-07-30,24.9,264700.0,2027-06-30,2,both
+P0441,1023943,976313,Jacob Shaffelburg,Canada,Canada,FWD,Right Winger,14.0,Los Angeles FC,Left,178.0,1999-11-26,26.5,1300000.0,2026-12-31,5,both
+P0442,1014602,978728,Jacob Widell Zetterström,Sweden,Sweden,GK,Keeper,1.0,Derby County,Right,197.0,1998-07-11,27.9,1400000.0,2027-06-30,2,both
+P0443,523749,537552,Jae-Sung Lee,South Korea,South Korea,MID,Central Midfielder,10.0,Mainz 05,Left,180.0,1992-08-10,33.8,1300000.0,,2,both
+P0444,1477513,1403414,Jakhongir Urozov,Uzbekistan,Uzbekistan,DEF,Center Back,26.0,Rubin Kazan,Left,190.0,2004-01-18,22.4,937900.0,,2,both
+P0445,578761,196454,Jalal Hassan,Iraq,Iraq,GK,Keeper,12.0,Al Shorta,Right,188.0,1991-05-18,35.1,270000.0,,2,both
+P0446,1156141,1010231,Jamal Musiala,Germany,Germany,MID,Attacking Midfielder,10.0,Bayern München,Right,180.0,2003-02-26,23.3,87700000.0,2030-06-30,4,both
+P0447,164684,107414,James Rodríguez,Colombia,Colombia,FWD,Attacking Midfielder,10.0,Atlético Nacional,Left,180.0,1991-07-12,34.9,849300.0,,5,both
+P0448,1074968,990201,Jamie Leweling,Germany,Germany,FWD,Right Winger,9.0,VfB Stuttgart,Both,184.0,2001-02-26,25.3,42300000.0,2029-06-30,1,both
+P0449,837870,877299,Jaminton Campaz,Colombia,Colombia,FWD,Left Winger,21.0,Rosario Central,Left,166.0,2000-05-24,26.0,2300000.0,,3,both
+P0450,680905,815080,Jamiro Monteiro,Cape Verde,Cape Verde,MID,Attacking Midfielder,10.0,NEC Nijmegen,Right,175.0,1993-11-23,32.5,523700.00000000006,2028-06-30,4,both
+P0451,431169,785512,Jamshid Iskandarov,Uzbekistan,Uzbekistan,FWD,Midfielder,8.0,Neftchi Fargona,Left,168.0,1993-10-16,32.7,441800.0,2026-12-31,1,both
+P0452,974618,962012,Jan Paul van Hecke,Netherlands,Netherlands,DEF,Center Back,6.0,Tottenham Hotspur,Right,189.0,2000-06-08,26.0,38200000.0,,4,both
+P0453,1178324,1049534,Jaouen Hadjam,Algeria,Algeria,DEF,Left Back,13.0,Brighton & Hove Albion,Left,184.0,2003-03-26,23.2,13800000.0,2031-06-30,3,both
+P0454,1107620,1003339,Jarell Quansah,England,England,DEF,Center Back,26.0,Bayer Leverkusen,Right,190.0,2003-01-29,23.4,59700000.0,2030-06-30,3,both
+P0455,249063,118204,Jaroslav Zeleny,Czechia,Czechia,DEF,Center Back,20.0,Sparta Prague,Left,189.0,1992-08-20,33.8,119400.0,2027-06-30,2,both
+P0456,418799,303258,Jason Geria,Australia,Australia,DEF,Center Back,6.0,Albirex Niigata,Right,184.0,1993-05-10,33.1,292300.0,2027-06-30,2,both
+P0457,1195865,1014561,Jassem Gaber,Qatar,Qatar,MID,Right Back,5.0,Al-Rayyan,Right,181.0,2002-02-20,24.3,518299.99999999994,2030-06-30,3,both
+P0458,1178629,1049669,Jayden Adams,South Africa,South Africa,MID,Defensive Midfielder,23.0,,Right,175.0,2001-05-05,25.1,316800.0,,3,both
+P0459,1082106,1002489,Jayden Nelson,Canada,Canada,FWD,Left Winger,26.0,Bolton Wanderers,Right,170.0,2002-09-26,23.7,1200000.0,2030-06-30,1,both
+P0460,470539,305282,Jean Michaël Seri,Ivory Coast,Ivory Coast,MID,Central Midfielder,4.0,Maribor,Right,169.0,1991-07-19,34.9,104500.0,2027-05-31,1,both
+P0461,769168,845930,Jean-Kévin Duverne,Haiti,Haiti,DEF,Right Back,22.0,Omonia Nicosia,Right,184.0,1997-07-12,28.9,1100000.0,2028-05-31,2,both
+P0462,706297,848276,Jean-Philippe Mateta,France,France,FWD,Striker,22.0,Crystal Palace,Right,192.0,1997-06-28,29.0,26700000.0,2027-06-30,3,both
+P0463,769166,845273,Jean-Ricner Bellegarde,Haiti,Haiti,MID,Central Midfielder,10.0,Wolverhampton Wanderers,Right,170.0,1998-06-27,28.0,13700000.0,2028-06-30,3,both
+P0464,1180784,1036004,Jearl Margaritha,Curacao,Curacao,FWD,Left Winger,16.0,SK Beveren,Right,181.0,2000-04-10,26.2,1200000.0,2028-06-30,2,both
+P0465,466672,355796,Jefferson Lerma,Colombia,Colombia,MID,Center Back,16.0,Crystal Palace,Right,179.0,1994-10-25,31.6,3700000.0,2027-06-30,5,both
+P0466,1185902,1019312,Jens Castrop,South Korea,South Korea,MID,Left Wing-Back,23.0,Borussia Mönchengladbach,Right,177.0,2003-07-29,22.9,12700000.0,2029-06-30,1,both
+P0467,741397,838805,Jens Petter Hauge,Norway,Norway,FWD,Left Winger,23.0,Bodø/Glimt,Right,184.0,1999-10-12,26.7,12500000.0,2028-12-31,1,both
+P0468,1210947,1092638,Jeremy Antonisse,Curacao,Curacao,FWD,Left Winger,11.0,Kifisia FC,Right,180.0,2002-03-29,24.2,412600.0,,2,both
+P0470,873227,920514,Jerome Opoku,Ghana,Ghana,DEF,Center Back,18.0,Başakşehir,Left,197.0,1998-10-14,27.7,3800000.0,2027-06-30,3,both
+P0471,322003,227894,Jesper Karlström,Sweden,Sweden,MID,Central Midfielder,16.0,Udinese,Right,182.0,1995-06-21,31.0,2600000.0,2028-06-30,2,both
+P0472,1460327,1002506,Jesse Randall,New Zealand,New Zealand,FWD,Left Winger,21.0,Dundee United,Right,176.0,2002-08-19,23.8,872900.0,2028-06-30,3,both
+P0473,597976,770253,Jesús Gallardo,Mexico,Mexico,DEF,Left Back,23.0,Toluca,Left,178.0,1994-08-15,31.8,1500000.0,2027-06-30,5,both
+P0474,1023030,844096,Jhon Arias,Colombia,Colombia,FWD,Attacking Midfielder,11.0,Palmeiras,Right,168.0,1997-09-21,28.7,15800000.0,2029-12-31,5,both
+P0475,291425,281253,Jhon Córdoba,Colombia,Colombia,FWD,Striker,9.0,FC Krasnodar,Right,188.0,1993-05-11,33.1,4500000.0,2027-06-30,3,both
+P0476,860913,818481,Jhon Lucumí,Colombia,Colombia,DEF,Center Back,3.0,Juventus,Left,185.0,1998-06-26,28.0,22200000.0,2030-06-30,5,both
+P0480,1107283,1002508,Ji-Sung Eom,South Korea,South Korea,FWD,Left Winger,25.0,Swansea City,Right,177.0,2002-05-09,24.1,2200000.0,2028-06-30,2,both
+P0477,622980,1009476,Jin-Gyu Kim,South Korea,South Korea,MID,Defensive Midfielder,24.0,Jeonbuk Hyundai Motors FC,Right,177.0,1997-02-24,29.3,575900.0,2026-12-31,2,both
+P0478,925647,1026069,Jin-Seob Park,South Korea,South Korea,MID,Defensive Midfielder,16.0,Zhejiang Professional,Right,184.0,1995-10-23,30.6,638400.0,,2,both
+P0479,688448,1006509,Jiovany Ramos,Panama,Panama,DEF,Center Back,13.0,Academia Puerto Cabello,Right,189.0,1997-01-26,29.4,145500.0,,2,both
+P0482,794427,851671,Joao Félix,Portugal,Portugal,FWD,Attacking Midfielder,11.0,Al Nassr FC,Right,181.0,1999-11-10,26.6,19900000.0,2027-06-30,3,both
+P0485,1489449,1395881,Joaquin Seys,Belgium,Belgium,DEF,Left Back,18.0,Club Brugge,Left,178.0,2005-03-28,21.2,24300000.0,2029-06-30,1,both
+P0486,848345,822749,Joe Bell,New Zealand,New Zealand,MID,Central Midfielder,6.0,Viking,Right,182.0,1999-04-27,27.1,2200000.0,2027-12-31,3,both
+P0487,1354085,1187275,Joel Ordóñez,Ecuador,Ecuador,DEF,Center Back,4.0,Club Brugge,Right,185.0,2004-04-21,22.1,42100000.0,2029-06-30,3,both
+P0488,1520063,1518931,Johan Manzambi,Switzerland,Switzerland,MID,Defensive Midfielder,9.0,Aston Villa,Right,182.0,2005-10-14,20.7,73800000.0,2031-06-30,4,both
+P0489,474673,344847,Johan Mojica,Colombia,Colombia,DEF,Left Back,17.0,Getafe,Left,185.0,1992-08-21,33.8,1100000.0,2027-06-30,4,both
+P0490,914103,889785,Johan Vásquez,Mexico,Mexico,DEF,Center Back,5.0,Genoa,Left,185.0,1998-10-22,27.6,11600000.0,2028-06-30,4,both
+P0491,356406,250223,John McGinn,Scotland,Scotland,FWD,Right Winger,7.0,Aston Villa,Left,175.0,1994-10-18,31.6,12500000.0,2028-06-30,3,both
+P0492,263653,152077,John Stones,England,England,DEF,Center Back,5.0,Inter,Right,188.0,1994-05-28,32.0,9200000.0,2028-06-30,5,both
+P0493,845368,879802,John Yeboah,Ecuador,Ecuador,FWD,Striker,9.0,Venezia,Left,170.0,2000-06-23,26.0,6300000.0,2030-06-30,4,both
+P0494,103468,37224,Johny Placide,Haiti,Haiti,GK,Keeper,1.0,SC Bastia,Right,181.0,1988-01-29,38.4,143900.0,,3,both
+P0495,1432344,1218056,Jonas Adjetey,Ghana,Ghana,DEF,Center Back,4.0,Wolfsburg,Right,188.0,2003-12-13,22.5,4300000.0,2030-06-30,3,both
+P0496,939569,935564,Jonathan David,Canada,Canada,FWD,Striker,10.0,Atlético Madrid,Both,175.0,2000-01-14,26.4,33100000.0,2030-06-30,5,both
+P0497,432605,273031,Jonathan Osorio,Canada,Canada,MID,Defensive Midfielder,21.0,Toronto FC,Both,175.0,1992-06-12,34.0,448700.0,2026-12-31,2,both
+P0498,469700,227672,Jonathan Tah,Germany,Germany,DEF,Center Back,4.0,Bayern München,Right,194.0,1996-02-11,30.3,28700000.0,2029-06-30,4,both
+P0499,154280,103045,Jordan Ayew,Ghana,Ghana,FWD,Striker,9.0,Sheffield United,Right,182.0,1991-09-11,34.7,444100.0,2027-06-30,4,both
+P0500,1316930,1144138,Jordan Bos,Australia,Australia,DEF,Left Back,5.0,Feyenoord,Left,180.0,2002-10-29,23.6,15500000.0,2029-06-30,4,both
+P0501,156008,42694,Jordan Henderson,England,England,MID,Defensive Midfielder,14.0,Chelsea,Right,182.0,1990-06-17,36.0,1600000.0,2028-06-30,1,both
+P0502,303919,138530,Jordan Pickford,England,England,GK,Keeper,1.0,Everton,Left,185.0,1994-03-07,32.3,16600000.000000002,2029-06-30,7,both
+P0503,950396,925740,Jordy Alcívar,Ecuador,Ecuador,MID,Defensive Midfielder,5.0,Independiente del Valle,Right,168.0,1999-08-05,26.9,1400000.0,2029-12-31,1,both
+P0504,766159,804770,Jordy Caicedo,Ecuador,Ecuador,FWD,Striker,16.0,Huracán,Right,186.0,1997-11-18,28.6,1300000.0,,3,both
+P0505,924235,928021,Jorge Gutiérrez,Panama,Panama,DEF,Left Back,26.0,Universitario de Deportes,Left,171.0,1998-09-01,27.8,344000.0,,1,both
+P0506,727586,832868,Jorge Sánchez,Mexico,Mexico,DEF,Right Back,2.0,Atlas,Right,175.0,1997-12-10,28.5,2300000.0,,4,both
+P0507,500932,354046,Joris Kayembe Ditu,DR Congo,DR Congo,DEF,Left Back,12.0,Genk,Left,180.0,1994-08-08,31.8,1100000.0,2027-06-30,4,both
+P0508,1413846,1153079,Jorrel Hato,Netherlands,Netherlands,DEF,Left Back,25.0,Chelsea,Left,182.0,2006-03-07,20.3,58200000.0,2032-06-30,1,both
+P0514,959696,1002920,Joseph Scally,USA,USA,DEF,Right Wing-Back,23.0,Borussia Mönchengladbach,Right,178.0,2002-12-31,23.4,4500000.0,2027-06-30,2,both
+P0515,389845,296438,Joshua Brenet,Curacao,Curacao,DEF,Right Back,20.0,Kayserispor,Right,181.0,1994-03-20,32.2,184200.0,2027-06-30,2,both
+P0516,460632,259117,Joshua Kimmich,Germany,Germany,MID,Defensive Midfielder,6.0,Bayern München,Right,176.0,1995-02-08,31.3,36700000.0,2029-06-30,4,both
+P0517,950824,927407,Josip Stanišić,Croatia,Croatia,DEF,Right Back,2.0,Bayern München,Both,186.0,2000-04-02,26.2,41200000.0,2029-06-30,4,both
+P0518,1186228,954836,Josip Šutalo,Croatia,Croatia,DEF,Center Back,6.0,Lazio,Right,190.0,2000-02-28,26.3,12100000.0,2028-06-30,4,both
+P0520,1199382,1035986,Josué Casimir,Haiti,Haiti,MID,Right Midfielder,21.0,Dynamo Moscow,Right,178.0,2001-09-24,24.7,2400000.0,2028-06-30,3,both
+P0509,860890,877452,José Canale,Paraguay,Paraguay,DEF,Center Back,13.0,Lanús,Left,187.0,1996-07-20,29.9,1200000.0,2026-12-31,4,both
+P0510,1223132,1105688,José Córdoba,Panama,Panama,DEF,Center Back,3.0,Norwich City,Left,187.0,2001-06-03,25.0,4800000.0,2028-06-30,3,both
+P0511,940334,936184,José Fajardo,Panama,Panama,FWD,Striker,17.0,Universidad Católica,Right,181.0,1993-08-18,32.8,331600.0,2026-12-31,3,both
+P0513,940333,842253,José Luis Rodriguez,Panama,Panama,FWD,Left Winger,7.0,FC Juárez,Left,180.0,1998-06-19,28.0,2000000.0,2028-06-30,3,both
+P0512,1216079,1094179,José López,Argentina,Argentina,FWD,Striker,21.0,Palmeiras,Left,190.0,2000-12-06,25.5,32900000.0,2030-12-31,2,both
+P0521,785716,845802,Jovane Cabral,Cape Verde,Cape Verde,FWD,Left Winger,7.0,Grêmio,Right,174.0,1998-06-14,28.0,1200000.0,2027-12-31,2,both
+P0522,1174844,927797,Jovo Lukic,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Striker,25.0,Universitatea Cluj,Left,190.0,1998-11-28,27.5,1500000.0,2029-06-30,2,both
+P0481,361757,138892,João Cancelo,Portugal,Portugal,DEF,Left Back,20.0,Barcelona,Right,182.0,1994-05-27,32.0,5000000.0,2029-06-30,5,both
+P0483,1342757,1190933,João Neves,Portugal,Portugal,MID,Central Midfielder,15.0,Paris Saint-Germain,Right,174.0,2004-09-27,21.7,90800000.0,2031-06-30,5,both
+P0484,1241301,1001675,João Paulo,Cape Verde,Cape Verde,MID,Defensive Midfielder,8.0,FCSB,Left,180.0,1998-05-26,28.0,758700.0,2028-06-30,2,both
+P0519,1070712,964994,Joško Gvardiol,Croatia,Croatia,DEF,Left Back,4.0,Manchester City,Left,185.0,2002-01-23,24.4,74200000.0,2031-06-30,4,both
+P0524,1133495,989801,Juan Cáceres,Paraguay,Paraguay,DEF,Right Back,4.0,Dynamo Moscow,Right,173.0,2000-06-01,26.0,7000000.0,2029-12-31,5,both
+P0525,852071,887055,Juan Hernández,Colombia,Colombia,FWD,Striker,19.0,Real Betis,Right,176.0,1999-04-20,27.1,19200000.0,2030-06-30,2,both
+P0526,207617,221162,Juan Quintero,Colombia,Colombia,MID,Attacking Midfielder,20.0,Independiente Medellín,Left,167.0,1993-01-18,33.4,933000.0,,4,both
+P0527,1053963,874568,Juan Sanabria,Uruguay,Uruguay,DEF,Left Wing-Back,25.0,Real Salt Lake,Left,172.0,2000-03-29,26.2,2500000.0,2030-06-30,3,both
+P0528,1077894,991011,Jude Bellingham,England,England,MID,Attacking Midfielder,10.0,Real Madrid,Right,186.0,2003-06-29,23.0,147500000.0,2029-06-30,8,both
+P0529,705450,827212,Jules Koundé,France,France,DEF,Right Back,5.0,Barcelona,Right,180.0,1998-11-12,27.6,53400000.0,2030-06-30,8,both
+P0532,659272,800951,Julian Ryerson,Norway,Norway,MID,Right Wing-Back,26.0,Borussia Dortmund,Right,183.0,1997-11-17,28.6,19900000.0,2028-06-30,4,both
+P0533,1073742,973556,Julio Enciso,Paraguay,Paraguay,MID,Attacking Midfielder,19.0,Ipswich Town,Right,173.0,2004-01-23,22.4,38700000.0,2031-06-30,5,both
+P0531,720560,843114,Julián Quiñones,Mexico,Mexico,FWD,Striker,16.0,Al Qadsiah,Right,180.0,1997-03-24,29.2,13700000.0,2029-06-30,5,both
+P0530,974753,944656,Julián Álvarez,Argentina,Argentina,FWD,Striker,9.0,Atlético Madrid,Right,170.0,2000-01-31,26.4,102500000.0,2030-06-30,8,both
+P0534,614574,788971,Juninho Bacuna,Curacao,Curacao,MID,Defensive Midfielder,7.0,Gaziantep FK,Right,178.0,1997-08-07,28.8,780400.0,2027-06-30,3,both
+P0536,1337765,1171902,Junnosuke Suzuki,Japan,Japan,DEF,Center Back,25.0,FC København,Right,180.0,2003-07-12,22.9,4200000.0,2030-06-30,2,both
+P0537,604044,783278,Junya Ito,Japan,Japan,FWD,Right Winger,14.0,Genk,Right,176.0,1993-03-09,33.3,2000000.0,2028-06-30,4,both
+P0539,708738,884944,Juriën Gaari,Curacao,Curacao,DEF,Center Back,3.0,Abha,Right,183.0,1993-12-23,32.5,144700.0,,2,both
+P0540,794253,851596,Justin Kluivert,Netherlands,Netherlands,MID,Attacking Midfielder,7.0,AFC Bournemouth,Both,175.0,1999-05-05,27.1,22700000.0,2028-06-30,2,both
+P0469,942368,934386,Jérémy Doku,Belgium,Belgium,FWD,Left Winger,11.0,Manchester City,Right,171.0,2002-05-27,24.0,79200000.0,2031-06-30,5,both
+P0523,821100,876599,Jørgen Strand Larsen,Norway,Norway,FWD,Striker,11.0,Crystal Palace,Right,193.0,2000-02-06,26.3,46900000.0,2030-06-30,2,both
+P0535,466214,333275,Júnior Alonso,Paraguay,Paraguay,DEF,Center Back,6.0,Atlanta United,Left,185.0,1993-02-09,33.3,1000000.0,2029-06-30,5,both
+P0538,289441,97409,Jürgen Locadia,Curacao,Curacao,FWD,Striker,9.0,Tampa Bay Rowdies,Right,193.0,1993-11-07,32.6,50000.0,2026-11-30,3,both
+P0541,441164,138152,Kaan Ayhan,Turkey,Turkey,DEF,Center Back,22.0,Galatasaray,Right,185.0,1994-11-10,31.6,856900.0,2028-06-30,1,both
+P0542,749736,836705,Kai Havertz,Germany,Germany,FWD,Striker,7.0,Arsenal,Left,193.0,1999-06-11,27.0,53200000.0,2028-06-30,4,both
+P0543,1101030,991364,Kai Trewin,Australia,Australia,MID,Defensive Midfielder,15.0,New York City FC,Right,179.0,2001-05-18,25.1,1200000.0,2029-06-30,1,both
+P0544,1033111,1028307,Kaishu Sano,Japan,Japan,MID,Central Midfielder,24.0,Mainz 05,Both,176.0,2000-12-30,25.4,37600000.0,2028-06-30,3,both
+P0545,210428,126071,Kalidou Koulibaly,Senegal,Senegal,DEF,Center Back,3.0,Al Hilal,Right,195.0,1991-06-20,35.0,1800000.0,2027-06-30,2,both
+P0546,1130691,1019442,Kamaldeen Sulemana,Ghana,Ghana,MID,Attacking Midfielder,22.0,Atalanta,Right,175.0,2002-02-15,24.3,16700000.0,2029-06-30,2,both
+P0547,1451566,1210653,Kamogelo Sebelebele,South Africa,South Africa,DEF,Right Back,25.0,Orlando Pirates,Right,166.0,2002-07-21,23.9,610900.0,,1,both
+P0548,940976,917087,Kang-In Lee,South Korea,South Korea,MID,Striker,19.0,Atlético Madrid,Left,173.0,2001-02-19,25.3,38100000.0,2031-06-30,3,both
+P0549,309153,303826,Karim Boudiaf,Qatar,Qatar,MID,Defensive Midfielder,12.0,Al-Duhail SC,Right,190.0,1990-09-16,35.7,175200.0,,2,both
+P0550,560416,577736,Karim Hafez,Egypt,Egypt,DEF,Left Back,15.0,Pyramids FC,Left,174.0,1996-03-12,30.2,421500.0,2027-06-30,3,both
+P0551,1436730,1391315,Keisuke Goto,Japan,Japan,FWD,Striker,9.0,Freiburg,Right,191.0,2005-06-03,21.0,12000000.0,,1,both
+P0552,887704,905352,Keito Nakamura,Japan,Japan,FWD,Left Winger,13.0,Lyon,Right,180.0,2000-07-28,25.9,13500000.0,2030-06-30,4,both
+P0553,520670,319847,Ken Sema,Sweden,Sweden,MID,Left Winger,13.0,Pafos FC,Left,177.0,1993-09-30,32.7,312600.0,2027-05-31,1,both
+P0554,1412132,1149011,Kenan Yildiz,Turkey,Turkey,MID,Left Winger,11.0,Juventus,Both,185.0,2005-05-04,21.1,77000000.0,2030-06-30,3,both
+P0555,1443464,1464025,Kendry Páez,Ecuador,Ecuador,FWD,Right Winger,10.0,Chelsea U21,Left,178.0,2007-05-04,19.1,7000000.0,2033-06-30,1,both
+P0556,643232,796142,Kenji Gorré,Curacao,Curacao,FWD,Left Winger,14.0,Maccabi Haifa,Right,174.0,1994-09-29,31.7,260100.00000000003,2027-06-30,1,both
+P0557,190851,75756,Kenny McLean,Scotland,Scotland,MID,Defensive Midfielder,23.0,Norwich City,Left,183.0,1992-01-08,34.4,585000.0,2028-06-30,3,both
+P0558,1611223,1499696,Kento Shiogai,Japan,Japan,FWD,Striker,26.0,Wolfsburg,Right,180.0,2005-03-26,21.2,9100000.0,2030-06-30,1,both
+P0559,1117570,903324,Kerem Aktürkoglu,Turkey,Turkey,FWD,Left Winger,7.0,Fenerbahçe,Right,173.0,1998-10-21,27.6,18400000.0,2029-06-30,2,both
+P0560,1684401,1425366,Kerim Alajbegovic,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Left Winger,19.0,Juventus,Both,185.0,2007-09-21,18.7,42800000.0,2031-06-30,4,both
+P0561,1434853,1066915,Kevin Castaño,Colombia,Colombia,MID,Defensive Midfielder,5.0,Atlético-MG,Right,177.0,2000-09-29,25.7,5000000.0,2028-12-31,2,both
+P0562,754126,794953,Kevin Danso,Austria,Austria,DEF,Center Back,3.0,Sunderland,Right,190.0,1998-09-19,27.7,23700000.0,2030-06-30,4,both
+P0563,169200,70996,Kevin De Bruyne,Belgium,Belgium,MID,Attacking Midfielder,7.0,Napoli,Right,181.0,1991-06-28,35.0,4200000.0,2027-06-30,5,both
+P0564,890503,906838,Kevin Pina,Cape Verde,Cape Verde,MID,Defensive Midfielder,6.0,FC Krasnodar,Both,190.0,1997-01-27,29.4,4099999.9999999995,2029-06-30,4,both
+P0565,1421270,1431770,Kevin Rodríguez,Ecuador,Ecuador,FWD,Striker,11.0,Union St.Gilloise,Right,190.0,2000-03-04,26.3,6400000.0,2029-06-30,4,both
+P0566,941579,936451,Kevin Yakob,Iraq,Iraq,MID,Central Midfielder,19.0,AGF,Right,184.0,2000-10-10,25.7,882200.0,2028-06-30,1,both
+P0567,1024928,976538,Khalid Al Ghannam,Saudi Arabia,Saudi Arabia,FWD,Left Winger,17.0,Al-Ettifaq,Right,171.0,2000-11-08,25.6,1800000.0,2028-06-30,1,both
+P0568,940778,888187,Khoziakbar Alidzhanov,Uzbekistan,Uzbekistan,DEF,Right Wing-Back,3.0,Pakhtakor Tashkent,Right,180.0,1997-04-19,29.1,1400000.0,,2,both
+P0569,940010,936047,Khuliso Mudau,South Africa,South Africa,DEF,Right Back,20.0,Mamelodi Sundowns FC,Right,181.0,1995-04-26,31.1,496900.0,,4,both
+P0570,582499,366592,Kieran Tierney,Scotland,Scotland,DEF,Left Back,6.0,Celtic,Left,178.0,1997-06-05,29.0,5100000.0,2030-06-30,2,both
+P0571,620917,790989,Ko Itakura,Japan,Japan,DEF,Center Back,4.0,Borussia Mönchengladbach,Right,185.0,1997-01-27,29.4,2400000.0,2030-06-30,2,both
+P0572,1429607,1473092,Kojo Peprah Oppong,Ghana,Ghana,DEF,Center Back,21.0,Fenerbahçe,Right,185.0,2004-06-04,22.0,15500000.0,2030-06-30,2,both
+P0573,727837,831860,Koki Ogawa,Japan,Japan,FWD,Striker,19.0,Machida Zelvia,Right,186.0,1997-08-08,28.8,1300000.0,,3,both
+P0574,526827,355492,Konrad Laimer,Austria,Austria,DEF,Right Back,20.0,Bayern München,Right,180.0,1997-05-27,29.0,34800000.0,2029-06-30,4,both
+P0576,921921,924973,Kristian Thorstvedt,Norway,Norway,MID,Central Midfielder,18.0,Sassuolo,Left,189.0,1999-03-13,27.2,6000000.0,2027-06-30,2,both
+P0577,552718,576384,Kristoffer Ajer,Norway,Norway,DEF,Center Back,3.0,Brentford,Right,196.0,1998-04-17,28.2,26700000.0,2030-06-30,5,both
+P0578,73462,22596,Kristoffer Nordfeldt,Sweden,Sweden,GK,Keeper,23.0,AIK,Right,190.0,1989-06-23,37.0,179500.0,2026-12-31,2,both
+P0575,837061,873534,Krépin Diatta,Senegal,Senegal,DEF,Right Back,15.0,Watford,Right,175.0,1999-02-25,27.3,2400000.0,2027-06-30,4,both
+P0579,948745,905639,Kwasi Sibo,Ghana,Ghana,MID,Defensive Midfielder,8.0,,Right,182.0,1998-06-24,28.0,817800.0,,4,both
+P0580,701154,826643,Kylian Mbappé,France,France,FWD,Striker,10.0,Real Madrid,Right,178.0,1998-12-20,27.5,120700000.0,2029-06-30,8,both
+P0581,798029,856250,Ladislav Krejcí,Czechia,Czechia,DEF,Center Back,7.0,Wolverhampton Wanderers,Left,191.0,1999-04-20,27.1,22600000.0,2030-06-30,3,both
+P0582,1436305,1389846,Lamine Camara,Senegal,Senegal,MID,Defensive Midfielder,8.0,Monaco,Right,173.0,2004-01-01,22.4,57800000.0,2029-06-30,4,both
+P0583,1467236,1402912,Lamine Yamal,Spain,Spain,FWD,Right Winger,19.0,Barcelona,Left,180.0,2007-07-13,18.9,220600000.0,2031-06-30,8,both
+P0584,665167,798177,Laros Duarte,Cape Verde,Cape Verde,MID,Central Midfielder,15.0,Puskás FC Academy,Right,180.0,1997-02-28,29.3,761100.0,2027-06-30,4,both
+P0585,690230,823984,Lautaro Martínez,Argentina,Argentina,FWD,Striker,22.0,Inter,Right,174.0,1997-08-22,28.8,70700000.0,2029-06-30,7,both
+P0586,615411,791092,Lawrence Ati-Zigi,Ghana,Ghana,GK,Keeper,1.0,St. Gallen,Right,188.0,1996-11-29,29.5,811800.0,2027-06-30,2,both
+P0587,317544,237098,Lawrence Shankland,Scotland,Scotland,FWD,Striker,20.0,Rangers,Right,185.0,1995-08-10,30.8,2100000.0,2028-05-31,2,both
+P0588,183500,74545,Leandro Bacuna,Curacao,Curacao,MID,Central Midfielder,10.0,Iğdır FK,Right,180.0,1991-08-21,34.8,90800.0,2027-06-30,3,both
+P0589,237606,255389,Leandro Paredes,Argentina,Argentina,MID,Central Midfielder,5.0,Boca Juniors,Right,180.0,1994-06-29,32.0,3800000.0,2028-12-31,7,both
+P0590,318615,135666,Leandro Trossard,Belgium,Belgium,FWD,Left Winger,10.0,Beşiktaş,Right,172.0,1994-12-04,31.5,15500000.0,2029-06-30,6,both
+P0591,1242314,1010126,Lenny Joseph,Haiti,Haiti,FWD,Striker,16.0,Ferencváros,Right,183.0,2000-10-12,25.7,2600000.0,2028-06-30,3,both
+P0592,740944,879746,Leo Østigard,Norway,Norway,DEF,Center Back,4.0,Genoa,Right,182.0,1999-11-28,26.5,15500000.0,2030-06-30,5,both
+P0593,343748,184661,Leon Goretzka,Germany,Germany,MID,Defensive Midfielder,8.0,Aston Villa,Right,189.0,1995-02-06,31.3,9800000.0,2028-06-30,3,both
+P0594,530859,293519,Leroy Sané,Germany,Germany,FWD,Right Winger,19.0,Galatasaray,Left,183.0,1996-01-11,30.4,11900000.0,2028-06-30,4,both
+P0595,888921,907152,Lewis Ferguson,Scotland,Scotland,MID,Defensive Midfielder,19.0,Bologna,Right,181.0,1999-08-24,26.8,13100000.0,2028-06-30,3,both
+P0596,932308,902083,Liam Millar,Canada,Canada,FWD,Left Winger,11.0,Birmingham City,Right,181.0,1999-09-27,26.7,2100000.0,2027-06-30,3,both
+P0597,919671,905264,Liberato Cacace,New Zealand,New Zealand,MID,Left Wing-Back,13.0,Wrexham,Left,182.0,2000-09-27,25.7,1900000.0,2028-06-30,3,both
+P0598,30981,12994,Lionel Messi,Argentina,Argentina,FWD,Right Winger,10.0,Inter Miami CF,Left,170.0,1987-06-24,39.0,14300000.0,2028-12-31,8,both
+P0599,912286,599192,Lionel Mpasi-Nzau,DR Congo,DR Congo,GK,Keeper,1.0,Le Havre,Right,182.0,1994-08-01,31.9,322800.0,2027-06-30,4,both
+P0600,847983,859999,Lisandro Martínez,Argentina,Argentina,DEF,Center Back,6.0,Manchester United,Left,178.0,1998-01-18,28.4,28000000.0,2027-06-30,7,both
+P0601,1243246,1136642,Livano Comenencia,Curacao,Curacao,MID,Central Midfielder,8.0,FC Zürich,Right,191.0,2004-02-03,22.4,1200000.0,2029-06-30,3,both
+P0602,1399943,1413129,Luc De Fougerolles,Canada,Canada,DEF,Center Back,4.0,Real Salt Lake,Right,178.0,2005-10-12,20.7,6300000.0,2029-06-30,5,both
+P0603,1270002,1127823,Luca Jaquez,Switzerland,Switzerland,DEF,Center Back,25.0,VfB Stuttgart,Right,187.0,2003-06-02,23.0,12900000.0,2029-06-30,2,both
+P0604,770880,802133,Luca Zidane,Algeria,Algeria,GK,Keeper,23.0,Leganés,Right,183.0,1998-05-13,28.1,591500.0,2027-06-30,3,both
+P0605,1386775,1391251,Lucas Bergvall,Sweden,Sweden,MID,Central Midfielder,7.0,Tottenham Hotspur,Right,186.0,2006-02-02,20.4,55300000.0,2031-06-30,4,both
+P0606,210111,96538,Lucas Digne,France,France,DEF,Left Back,3.0,Paris Saint-Germain,Left,178.0,1993-07-20,32.9,4800000.0,2029-06-30,6,both
+P0607,1686118,1646783,Lucas Herrington,Australia,Australia,DEF,Center Back,25.0,Hull City,Right,192.0,2007-09-05,18.8,21300000.0,2031-06-30,2,both
+P0608,149583,243199,Lucas Mendes,Qatar,Qatar,DEF,Center Back,3.0,Al-Wakrah,Left,184.0,1990-07-03,35.9,175200.0,2027-06-30,1,both
+P0609,766435,839981,Lucas Paquetá,Brazil,Brazil,MID,Attacking Midfielder,20.0,Flamengo,Left,183.0,1997-08-27,28.8,24900000.0,2030-12-31,4,both
+P0610,527616,757770,Luis Chávez,Mexico,Mexico,MID,Central Midfielder,24.0,Dynamo Moscow,Left,178.0,1996-01-15,30.4,1900000.0,2027-06-30,1,both
+P0611,860914,883537,Luis Díaz,Colombia,Colombia,FWD,Left Winger,7.0,Bayern München,Right,180.0,1997-01-13,29.4,76400000.0,2029-06-30,5,both
+P0612,921174,1172773,Luis Romo,Mexico,Mexico,DEF,Center Back,7.0,Chivas,Right,182.0,1995-06-05,31.0,2100000.0,2028-12-31,4,both
+P0613,792303,914213,Luis Suárez,Colombia,Colombia,FWD,Striker,25.0,Sporting CP,Right,185.0,1997-12-02,28.5,32700000.000000004,2030-06-30,5,both
+P0614,1176214,1035995,Luiz Henrique,Brazil,Brazil,FWD,Right Winger,21.0,Zenit St. Petersburg,Left,182.0,2001-01-02,25.4,22700000.0,2028-12-31,1,both
+P0615,31097,15466,Luka Modrić,Croatia,Croatia,MID,Central Midfielder,10.0,Milan,Right,174.0,1985-09-09,40.8,2600000.0,2027-06-30,4,both
+P0616,959597,949156,Luka Sucic,Croatia,Croatia,MID,Striker,21.0,Real Sociedad,Left,185.0,2002-09-08,23.8,18900000.0,2029-06-30,1,both
+P0617,1413996,1405212,Luka Vušković,Croatia,Croatia,DEF,,22.0,,,193.0,2007-02-24,19.3,69000000.0,,1,both
+P0618,1151313,952114,Lukás Cerv,Czechia,Czechia,MID,Defensive Midfielder,12.0,Viktoria Plzeň,Right,179.0,2001-04-10,25.2,5000000.0,2029-06-30,2,both
+P0619,791682,846122,Lukás Provod,Czechia,Czechia,MID,Attacking Midfielder,17.0,Slavia Prague,Left,189.0,1996-10-23,29.6,4800000.0,2031-06-30,3,both
+P0620,881500,901907,Lyle Foster,South Africa,South Africa,FWD,Striker,9.0,Houston Dynamo FC,Right,185.0,2000-09-03,25.8,6900000.0,2028-06-30,1,both
+P0621,768635,846204,Lyndon Dykes,Scotland,Scotland,FWD,Striker,9.0,Millwall,Right,188.0,1995-10-07,30.7,540100.0,2027-06-30,2,both
+P0622,1305618,1130939,Maghnes Akliouche,France,France,FWD,Right Winger,25.0,Paris Saint-Germain,Left,183.0,2002-02-25,24.3,57400000.0,2031-06-30,1,both
+P0623,674520,812557,Mahmoud Al Mardi,Jordan,Jordan,MID,Attacking Midfielder,13.0,Al-Hussein SC,Right,173.0,1993-10-06,32.7,340000.0,,3,both
+P0624,1291391,1101624,Mahmoud Saber,Egypt,Egypt,MID,Central Midfielder,21.0,Pyramids FC,Right,170.0,2001-07-30,24.9,1300000.0,2029-06-30,2,both
+P0625,1213141,1012458,Mahmud Abunada,Qatar,Qatar,GK,Keeper,1.0,Al-Rayyan,Left,191.0,2000-02-05,26.3,504600.0,2030-06-30,3,both
+P0626,1451265,1471764,Malick Diouf,Senegal,Senegal,DEF,Left Back,25.0,Brentford,Left,183.0,2004-12-28,21.5,33600000.0,2031-06-30,3,both
+P0627,1137407,1014286,Malick Thiaw,Germany,Germany,DEF,Center Back,24.0,Newcastle United,Right,194.0,2001-08-08,24.8,61000000.0,2029-06-30,2,both
+P0628,1126058,975798,Malik Tillman,USA,USA,MID,Attacking Midfielder,17.0,Bayer Leverkusen,Right,187.0,2002-05-28,24.0,34100000.0,2030-06-30,5,both
+P0629,1197250,996958,Malo Gusto,France,France,DEF,Right Back,2.0,Chelsea,Right,179.0,2003-05-19,23.1,48200000.0,2030-06-30,5,both
+P0630,1333336,1163991,Manaf Younis,Iraq,Iraq,DEF,Center Back,6.0,Al Shorta,Right,184.0,1996-11-16,29.6,280000.0,,1,both
+P0631,1016132,974087,Manu Koné,France,France,MID,Defensive Midfielder,6.0,Roma,Right,185.0,2001-05-17,25.1,57500000.0,2029-06-30,5,both
+P0632,521318,383560,Manuel Akanji,Switzerland,Switzerland,DEF,Center Back,5.0,Inter,Right,188.0,1995-07-19,30.9,12700000.0,2028-06-30,6,both
+P0633,27299,8959,Manuel Neuer,Germany,Germany,GK,Keeper,1.0,Bayern München,Right,193.0,1986-03-27,40.2,2200000.0,2027-06-30,4,both
+P0634,1035614,846425,Manuel Ugarte,Uruguay,Uruguay,MID,Defensive Midfielder,5.0,Manchester United,Right,182.0,2001-04-11,25.2,24400000.0,2029-06-30,3,both
+P0635,873289,794939,Marc Cucurella,Spain,Spain,DEF,Left Back,24.0,Real Madrid,Left,177.0,1998-07-22,27.9,55200000.0,2032-06-30,8,both
+P0636,844425,877994,Marc Guéhi,England,England,DEF,Center Back,6.0,Manchester City,Right,182.0,2000-07-13,25.9,74700000.0,2031-06-30,8,both
+P0637,1323897,1094106,Marc Pubill,Spain,Spain,DEF,Center Back,2.0,Atlético Madrid,Right,190.0,2003-06-20,23.0,65400000.00000001,2030-06-30,1,both
+P0638,215151,133908,Marcel Sabitzer,Austria,Austria,MID,Defensive Midfielder,9.0,Borussia Dortmund,Right,177.0,1994-03-17,32.2,2400000.0,2027-06-30,4,both
+P0639,767789,825771,Marco Friedl,Austria,Austria,DEF,Center Back,23.0,Werder Bremen,Left,187.0,1998-03-16,28.2,13300000.0,2028-06-30,1,both
+P0640,1199714,1066802,Marco Pašalić,Croatia,Croatia,MID,Right Midfielder,24.0,Orlando City,Left,177.0,2000-09-14,25.7,6100000.0,2027-12-31,3,both
+P0641,602563,353138,Marcos Llorente,Spain,Spain,DEF,Right Back,5.0,Atlético Madrid,Right,180.0,1995-01-30,31.4,11300000.0,2027-06-30,3,both
+P0642,785411,830659,Marcos Senesi,Argentina,Argentina,DEF,Center Back,2.0,Tottenham Hotspur,Left,184.0,1997-05-10,29.1,23300000.0,2030-06-30,2,both
+P0643,935622,934409,Marcus Holmgren Pedersen,Norway,Norway,MID,Right Wing-Back,16.0,Olympiacos,Right,183.0,2000-07-16,25.9,4800000.0,2030-06-30,4,both
+P0644,696365,814590,Marcus Rashford,England,England,FWD,Left Winger,11.0,Manchester United,Right,185.0,1997-10-31,28.6,36700000.0,2028-06-30,6,both
+P0645,621562,791702,Marcus Thuram,France,France,FWD,Striker,9.0,Inter,Right,188.0,1997-08-06,28.8,46200000.0,2028-06-30,1,both
+P0646,831474,847467,Marin Pongracic,Croatia,Croatia,DEF,Center Back,3.0,Fiorentina,Right,189.0,1997-09-11,28.7,6200000.0,2029-06-30,3,both
+P0647,446266,190437,Mario Pašalić,Croatia,Croatia,MID,Defensive Midfielder,15.0,Atalanta,Right,186.0,1995-02-09,31.3,4099999.9999999995,2028-06-30,4,both
+P0648,924485,922759,Mark McKenzie,USA,USA,DEF,Center Back,22.0,Toulouse,Right,184.0,1999-02-25,27.3,4000000.0,2027-06-30,1,both
+P0649,110148,21927,Marko Arnautovic,Austria,Austria,FWD,Striker,7.0,FK Crvena Zvezda,Both,192.0,1989-04-19,37.1,1100000.0,2027-06-30,4,both
+P0650,1162514,1026519,Marko Lawk Farji,Iraq,Iraq,FWD,Left Midfielder,21.0,SC Heerenveen,Right,184.0,2004-03-16,22.2,1500000.0,2030-06-30,2,both
+P0651,1209597,1002620,Marko Stamenic,New Zealand,New Zealand,MID,Defensive Midfielder,8.0,Swansea City,Right,188.0,2002-02-19,24.3,2500000.0,2029-06-30,3,both
+P0652,267365,155995,Marquinhos,Brazil,Brazil,DEF,Center Back,4.0,Paris Saint-Germain,Right,183.0,1994-05-14,32.1,23900000.0,2028-06-30,5,both
+P0653,198559,100389,Marten de Roon,Netherlands,Netherlands,MID,Defensive Midfielder,3.0,Roma,Right,185.0,1991-03-29,35.2,2600000.0,2028-06-30,1,both
+P0654,1215064,1090019,Martin Baturina,Croatia,Croatia,FWD,Left Winger,16.0,Como,Right,172.0,2003-02-16,23.3,58100000.0,2030-06-30,4,both
+P0656,1181438,1110369,Martin Expérience,Haiti,Haiti,DEF,Left Wing-Back,8.0,FCV Dender EH,Left,178.0,1999-03-09,27.3,371800.0,2028-06-30,3,both
+P0655,534670,547410,Martin Ødegaard,Norway,Norway,MID,Central Midfielder,10.0,Arsenal,Left,176.0,1998-12-17,27.5,67000000.0,2028-06-30,5,both
+P0657,1031325,966837,Martín Zubimendi,Spain,Spain,MID,Defensive Midfielder,18.0,Arsenal,Right,180.0,1999-02-02,27.4,69500000.0,2030-06-30,1,both
+P0658,1201760,1087805,Marvin Senaya,Ghana,Ghana,DEF,Right Back,26.0,Auxerre,Right,179.0,2001-01-28,25.4,2500000.0,2029-06-30,4,both
+P0659,1418549,1013699,Marwan Ateya,Egypt,Egypt,MID,Defensive Midfielder,19.0,Al Ahly SC,Right,176.0,1998-08-01,27.9,2500000.0,2030-06-30,5,both
+P0660,614912,847714,Marwane Saadane,Morocco,Morocco,DEF,Center Back,5.0,Al Fateh FC,Right,187.0,1992-01-17,34.4,154300.0,2027-06-30,1,both
+P0661,1077903,927366,Matej Kovár,Czechia,Czechia,GK,Keeper,1.0,PSV Eindhoven,Right,196.0,2000-05-17,26.1,9000000.0,2030-06-30,3,both
+P0662,1432212,1638685,Mateo Chávez,Mexico,Mexico,DEF,Left Back,20.0,AZ Alkmaar,Left,176.0,2004-05-12,22.1,10200000.0,2030-06-30,1,both
+P0663,239219,136710,Mateo Kovačić,Croatia,Croatia,MID,Defensive Midfielder,8.0,Manchester City,Right,178.0,1994-05-06,32.1,6100000.0,2027-06-30,4,both
+P0664,863098,886363,Matheus Cunha,Brazil,Brazil,FWD,Left Winger,9.0,Manchester United,Right,184.0,1999-05-27,27.0,72200000.0,2030-06-30,5,both
+P0665,955529,945122,Matheus Nunes,Portugal,Portugal,DEF,Right Back,6.0,Manchester City,Right,183.0,1998-08-27,27.8,44000000.0,2028-06-30,1,both
+P0666,185644,134029,Mathew Ryan,Australia,Australia,GK,Keeper,1.0,Levante,Right,184.0,1992-04-08,34.2,1200000.0,2027-06-30,1,both
+P0668,943428,937255,Mathieu Choinière,Canada,Canada,MID,Central Midfielder,6.0,Los Angeles FC,Right,175.0,1999-02-07,27.3,737300.0,2028-12-31,1,both
+P0667,729093,805078,Mathías Olivera,Uruguay,Uruguay,DEF,Center Back,16.0,Napoli,Left,185.0,1997-10-31,28.6,16399999.999999998,2030-06-30,3,both
+P0669,1444231,1149144,Matias Fernandez-Pardo,Belgium,Belgium,FWD,Striker,26.0,Newcastle United,Right,183.0,2005-02-03,21.3,63700000.0,2031-06-30,3,both
+P0672,1026065,973436,Matt Freese,USA,USA,GK,Keeper,24.0,New York City FC,Right,191.0,1998-09-02,27.8,1400000.0,2030-12-31,4,both
+P0673,729988,833943,Matt Turner,USA,USA,GK,Keeper,1.0,New England Revolution,Right,190.0,1994-06-24,32.0,1500000.0,2028-06-30,1,both
+P0674,185014,122570,Matthew Leckie,Australia,Australia,MID,Right Midfielder,7.0,Melbourne City FC,Right,181.0,1991-02-04,35.3,93800.0,2027-06-30,1,both
+P0675,647900,796987,Mattias Svanberg,Sweden,Sweden,MID,Defensive Midfielder,19.0,Wolfsburg,Right,178.0,1999-01-05,27.4,2000000.0,2027-06-30,2,both
+P0670,1241957,1105836,Matías Galarza,Paraguay,Paraguay,MID,Central Midfielder,23.0,Inter Miami CF,Left,175.0,2002-02-11,24.3,2500000.0,2028-12-31,4,both
+P0671,840184,875295,Matías Viña,Uruguay,Uruguay,DEF,Left Back,17.0,Cruzeiro,Left,180.0,1997-11-09,28.6,1700000.0,2028-12-31,1,both
+P0676,1059490,986233,Mauricio,Paraguay,Paraguay,MID,Attacking Midfielder,11.0,Palmeiras,Left,175.0,2001-06-22,25.0,19100000.0,2028-12-31,4,both
+P0677,1348329,1471659,Max Arfsten,USA,USA,MID,Left Midfielder,18.0,Middlesbrough,Left,185.0,2001-04-19,25.1,4400000.0,,1,both
+P0678,315201,197904,Max Crocombe,New Zealand,New Zealand,GK,Keeper,1.0,Millwall,Right,194.0,1993-08-12,32.8,585500.0,,3,both
+P0679,950485,879674,Maxence Lacroix,France,France,DEF,Center Back,26.0,Chelsea,Right,190.0,2000-04-06,26.2,58700000.0,2032-06-30,3,both
+P0680,1031656,929193,Maxi Araújo,Uruguay,Uruguay,DEF,Left Back,20.0,Sporting CP,Left,180.0,2000-02-15,26.3,39400000.0,2030-06-30,3,both
+P0681,1134871,997152,Maxim De Cuyper,Belgium,Belgium,DEF,Left Winger,5.0,Brighton & Hove Albion,Left,183.0,2000-12-22,25.5,36900000.0,2030-06-30,6,both
+P0682,464919,155736,Maxime Crépeau,Canada,Canada,GK,Keeper,16.0,Orlando City,Right,185.0,1994-05-11,32.1,1000000.0,2028-06-30,5,both
+P0683,1047667,980628,Maximilian Beier,Germany,Germany,MID,Attacking Midfielder,14.0,Borussia Dortmund,Right,183.0,2002-10-17,23.6,44500000.0,2029-06-30,1,both
+P0684,1719066,2058228,Mbekezeli Mbokazi,South Africa,South Africa,DEF,Center Back,14.0,Chicago Fire FC,Left,177.0,2005-09-19,20.7,10400000.0,2029-12-31,4,both
+P0685,848314,881182,Mehdi Ghayedi,Iran,Iran,FWD,Striker,10.0,Al-Nasr SC,Right,166.0,1998-12-05,27.5,2500000.0,,1,both
+P0686,619506,812533,Mehdi Taremi,Iran,Iran,FWD,Striker,9.0,Al-Wasl,Right,187.0,1992-07-18,33.9,1400000.0,,3,both
+P0687,621519,812953,Mehdi Torabi,Iran,Iran,MID,Left Midfielder,16.0,Tractor,Right,185.0,1994-09-10,31.8,599600.0,,1,both
+P0688,303824,138833,Memphis Depay,Netherlands,Netherlands,FWD,Striker,10.0,Corinthians,Right,178.0,1994-02-13,32.3,4000000.0,2028-06-30,3,both
+P0689,1199113,1381224,Merchas Doski,Iraq,Iraq,DEF,Left Back,23.0,Viktoria Plzeň,Left,173.0,1999-12-07,26.5,1100000.0,2029-06-30,3,both
+P0690,823078,806968,Merih Demiral,Turkey,Turkey,DEF,Center Back,3.0,Al Ahli,Right,190.0,1998-03-05,28.3,12400000.0,2029-06-30,2,both
+P0691,904098,836683,Mert Müldür,Turkey,Turkey,DEF,Right Back,18.0,Fenerbahçe,Right,184.0,1999-04-03,27.2,3900000.0,2027-06-30,3,both
+P0692,694060,862078,Meschack Elia,DR Congo,DR Congo,FWD,Right Winger,13.0,Alanyaspor,Right,173.0,1997-08-06,28.8,1100000.0,2028-06-30,2,both
+P0693,128949,38624,Michael Boxall,New Zealand,New Zealand,DEF,Center Back,5.0,Minnesota United,Right,188.0,1988-08-18,37.8,67800.0,2026-12-31,3,both
+P0694,198316,111483,Michael Gregoritsch,Austria,Austria,FWD,Striker,11.0,Augsburg,Left,190.0,1994-04-18,32.1,1100000.0,2027-06-30,3,both
+P0695,1029063,978838,Michael Olise,France,France,FWD,Right Winger,11.0,Bayern München,Left,184.0,2001-12-12,24.5,178400000.0,2029-06-30,8,both
+P0696,806551,825731,Michal Sadílek,Czechia,Czechia,MID,Defensive Midfielder,18.0,Slavia Prague,Left,169.0,1999-05-31,27.0,7000000.0,2028-06-30,3,both
+P0697,792756,850891,Michel Aebischer,Switzerland,Switzerland,MID,Central Midfielder,20.0,Union Berlin,Right,185.0,1997-01-06,29.4,2100000.0,,4,both
+P0698,1097466,998247,Micky van de Ven,Netherlands,Netherlands,DEF,Center Back,15.0,Tottenham Hotspur,Left,193.0,2001-04-19,25.1,58500000.0,2031-06-30,3,both
+P0699,442277,333373,Miguel Almirón,Paraguay,Paraguay,FWD,Left Winger,10.0,Atlanta United,Left,174.0,1994-02-10,32.3,4099999.9999999995,2027-12-31,4,both
+P0700,466439,191210,Mike Maignan,France,France,GK,Keeper,16.0,Milan,Right,191.0,1995-07-03,30.9,20300000.0,2031-06-30,8,both
+P0701,574645,592010,Mikel Merino,Spain,Spain,MID,Central Midfielder,6.0,Arsenal,Left,187.0,1996-06-22,30.0,20600000.0,2028-06-30,8,both
+P0702,678234,823622,Mikel Oyarzabal,Spain,Spain,FWD,Striker,21.0,Real Sociedad,Left,180.0,1997-04-21,29.1,19400000.0,2028-06-30,8,both
+P0703,630459,812531,Milad Mohammadi,Iran,Iran,DEF,Left Back,5.0,ML Vitebsk,Left,178.0,1993-09-29,32.7,598500.0,2027-12-31,3,both
+P0704,825623,868843,Miles Robinson,USA,USA,DEF,Center Back,12.0,FC Cincinnati,Right,188.0,1997-03-14,29.2,2000000.0,2027-12-31,1,both
+P0705,828159,896569,Min-Jae Kim,South Korea,South Korea,DEF,Center Back,4.0,Bayern München,Right,188.0,1996-11-15,29.6,16900000.0,2028-06-30,3,both
+P0706,759817,798303,Miro Muheim,Switzerland,Switzerland,MID,Left Midfielder,2.0,Hamburger SV,Left,182.0,1998-03-24,28.2,2100000.0,2027-06-30,3,both
+P0707,1033300,1158813,Mo Abualnadi,Jordan,Jordan,DEF,Center Back,16.0,Corvinul Hunedoara,Left,185.0,2001-02-08,25.3,233300.0,2028-06-30,1,both
+P0708,1179331,926506,Mohamed Abdelmonem,Egypt,Egypt,DEF,Center Back,6.0,Nice,Right,183.0,1999-02-01,27.4,1700000.0,2028-06-30,2,both
+P0709,1134206,1107591,Mohamed Amoura,Algeria,Algeria,FWD,Striker,18.0,Nice,Right,168.0,2000-05-09,26.1,16600000.000000002,2029-06-30,1,both
+P0710,660213,826545,Mohamed Hany,Egypt,Egypt,DEF,Right Back,3.0,Al Ahly SC,Right,175.0,1996-02-02,30.4,849300.0,2027-06-30,5,both
+P0711,866373,828524,Mohamed Kanno,Saudi Arabia,Saudi Arabia,MID,Central Midfielder,23.0,Al Hilal,Right,191.0,1994-09-22,31.7,327100.0,2027-06-30,3,both
+P0712,1350647,1083016,Mohamed Naceur Almanai,Qatar,Qatar,MID,,26.0,,,189.0,2003-10-30,22.6,470000.0,,3,both
+P0713,292462,159665,Mohamed Salah,Egypt,Egypt,FWD,Right Winger,10.0,Trabzonspor,Left,175.0,1992-06-15,34.0,10500000.0,2028-06-30,5,both
+P0714,1132069,1019061,Mohamed Touré,Australia,Australia,FWD,Striker,9.0,Norwich City,Right,186.0,2004-03-26,22.2,18200000.0,2030-06-30,3,both
+P0715,1350517,1139989,Mohammad Abu Hasheesh,Jordan,Jordan,MID,Left Midfielder,2.0,Al-Karma,Left,177.0,1995-05-09,31.1,390000.0,,1,both
+P0716,1059129,986341,Mohammad Abuzraiq,Jordan,Jordan,FWD,Right Winger,7.0,Raja Casablanca,Left,170.0,1997-12-30,28.4,750000.0,,2,both
+P0717,600844,786034,Mohammad Al-Daoud,Jordan,Jordan,MID,Midfielder,25.0,Al-Salt,Right,177.0,1992-04-12,34.2,160000.0,,1,both
+P0718,1420509,1171024,Mohammad Ghorbani,Iran,Iran,MID,Center Back,21.0,Al-Wahda,Right,190.0,2001-10-07,24.7,1000000.0,,1,both
+P0719,1073012,996805,Mohammad Mohebi,Iran,Iran,FWD,Striker,8.0,Rijeka,Left,187.0,1998-12-20,27.5,1700000.0,2028-06-30,3,both
+P0720,1543647,1804369,Mohammed Abu Al Shamat,Saudi Arabia,Saudi Arabia,MID,Right Midfielder,26.0,Al Qadsiah,Right,170.0,2002-08-11,23.8,1100000.0,,3,both
+P0721,535669,791416,Mohammed Al Owais,Saudi Arabia,Saudi Arabia,GK,Keeper,21.0,Al Hilal,Left,185.0,1991-10-10,34.7,212800.0,2028-06-30,3,both
+P0722,926484,951859,Mohanad Ali,Iraq,Iraq,FWD,Striker,10.0,Al Shorta,Right,183.0,2000-06-20,26.0,719800.0,,1,both
+P0723,906944,918506,Mohanad Lasheen,Egypt,Egypt,MID,Defensive Midfielder,17.0,Pyramids FC,Right,186.0,1996-05-29,30.0,1600000.0,2027-06-30,4,both
+P0724,1247001,1114775,Mohannad Abu Taha,Jordan,Jordan,MID,Left Wing-Back,20.0,Neom SC,Left,173.0,2003-02-02,23.4,283700.0,,3,both
+P0726,1137668,987650,Moisés Caicedo,Ecuador,Ecuador,MID,Defensive Midfielder,23.0,Chelsea,Right,178.0,2001-11-02,24.6,104800000.0,2033-06-30,4,both
+P0727,988769,826049,Mojmír Chytil,Czechia,Czechia,FWD,Striker,13.0,Slavia Prague,Right,187.0,1999-04-29,27.1,3600000.0,2029-06-30,1,both
+P0728,846392,879618,Montassar Talbi,Tunisia,Tunisia,DEF,Center Back,3.0,Lorient,Right,190.0,1998-05-26,28.0,4300000.0,2027-06-30,3,both
+P0729,828273,921263,Moon-Hwan Kim,South Korea,South Korea,DEF,Right Back,15.0,Daejeon Hana Citizen,Right,173.0,1995-08-01,30.9,637100.0,2027-12-31,1,both
+P0730,883080,948261,Morgan Rogers,England,England,MID,Attacking Midfielder,17.0,Chelsea,Right,187.0,2002-07-26,23.9,100400000.0,2033-06-30,7,both
+P0731,712132,919225,Mortadha Ben Ouanes,Tunisia,Tunisia,FWD,Left Winger,12.0,Kasımpaşa,Left,188.0,1994-07-02,31.9,667500.0,2027-06-30,1,both
+P0732,439148,280991,Morten Thorsby,Norway,Norway,MID,Central Midfielder,2.0,Cremonese,Right,186.0,1996-05-05,30.1,1500000.0,2028-06-30,1,both
+P0733,466436,580226,Mory Diaw,Senegal,Senegal,GK,Keeper,23.0,Al Shabab,Right,197.0,1993-06-22,33.0,454200.0,,3,both
+P0734,1228546,1048378,Mostafa Ahmed Shobeir,Egypt,Egypt,GK,Keeper,23.0,Al Ahly SC,Right,195.0,2000-05-15,26.1,2200000.0,,5,both
+P0735,1426403,1418782,Mostafa Ziko,Egypt,Egypt,FWD,Left Winger,11.0,Pyramids FC,Right,179.0,1997-04-27,29.1,1600000.0,2029-06-30,5,both
+P0736,1138003,1022679,Moteb Al-Harbi,Saudi Arabia,Saudi Arabia,DEF,Left Back,24.0,Al Hilal,Left,173.0,2000-02-20,26.3,1100000.0,2029-06-30,3,both
+P0737,813055,876600,Mousa Tamari,Jordan,Jordan,MID,Left Midfielder,10.0,Rennes,Left,178.0,1997-06-10,29.0,9800000.0,2028-06-30,3,both
+P0738,592102,758168,Moussa Niakhaté,Senegal,Senegal,DEF,Center Back,19.0,Lyon,Left,180.0,1996-03-08,30.3,12400000.0,2028-06-30,4,both
+P0725,1440009,1469180,Moïse Bombito,Canada,Canada,DEF,Center Back,15.0,Nice,Right,191.0,2000-03-30,26.2,6000000.0,2028-06-30,3,both
+P0739,1235341,1106234,Musab Al-Juwayr,Saudi Arabia,Saudi Arabia,MID,Central Midfielder,7.0,Al Qadsiah,Right,175.0,2003-06-20,23.0,6900000.0,2030-06-30,3,both
+P0740,1554123,1500435,Mustafa Saadoun,Iraq,Iraq,DEF,Right Back,25.0,Zakho,Right,182.0,2001-05-25,25.0,320000.0,,1,both
+P0741,500520,368120,Nabil Bentaleb,Algeria,Algeria,MID,Defensive Midfielder,19.0,Lille,Left,187.0,1994-11-24,31.5,1200000.0,2028-06-30,4,both
+P0742,614449,327755,Nadiem Amiri,Germany,Germany,MID,Central Midfielder,20.0,Mainz 05,Right,180.0,1996-10-27,29.6,12400000.0,2028-06-30,2,both
+P0743,1210929,1177807,Nadir Benbouali,Algeria,Algeria,FWD,Striker,12.0,Pyramids FC,Left,190.0,2000-04-17,26.1,1800000.0,2030-06-30,1,both
+P0744,726345,831799,Nahuel Molina,Argentina,Argentina,DEF,Right Back,26.0,Roma,Right,175.0,1998-04-06,28.2,15700000.0,2030-06-30,7,both
+P0745,848612,872607,Nasser Al-Dawsari,Saudi Arabia,Saudi Arabia,MID,Central Midfielder,6.0,Al Hilal,Left,178.0,1998-12-19,27.5,442500.0,2027-06-30,3,both
+P0746,417068,149663,Nathan Aké,Netherlands,Netherlands,DEF,Center Back,5.0,Fenerbahçe,Left,180.0,1995-02-18,31.3,7700000.0,2029-06-30,3,both
+P0747,1252070,1119487,Nathan Ngoy,Belgium,Belgium,DEF,Center Back,25.0,Lille,Right,183.0,2003-06-10,23.0,26000000.0,2029-06-30,4,both
+P0748,1112684,1020141,Nathan Patterson,Scotland,Scotland,DEF,Right Back,22.0,Torino,Right,183.0,2001-10-16,24.7,5100000.0,2029-06-30,3,both
+P0749,1216798,1093229,Nathan Saliba,Canada,Canada,MID,Defensive Midfielder,25.0,Villarreal,Right,173.0,2004-02-07,22.3,18100000.0,2031-06-30,3,both
+P0750,1049799,963399,Nathanaël Mbuku,DR Congo,DR Congo,FWD,Attacking Midfielder,7.0,St.Truiden,Left,170.0,2002-03-16,24.2,1600000.0,2028-06-30,3,both
+P0751,1395447,1159759,Nathaniel Brown,Germany,Germany,DEF,Left Back,18.0,Bayern München,Left,180.0,2003-06-16,23.0,69900000.0,2031-06-30,3,both
+P0752,1401228,986400,Nawaf Al-Boushail,Saudi Arabia,Saudi Arabia,DEF,Right Back,13.0,Al Nassr FC,Right,173.0,1999-09-16,26.7,775000.0,2027-06-30,2,both
+P0753,1274060,1128530,Neil El Aynaoui,Morocco,Morocco,MID,Defensive Midfielder,24.0,RB Leipzig,Right,182.0,2001-07-02,24.9,31900000.0,2030-06-30,6,both
+P0755,1327214,1144687,Nestory Irankunda,Australia,Australia,MID,Right Midfielder,17.0,Sporting CP,Right,175.0,2006-02-09,20.3,18800000.0,2031-06-30,4,both
+P0756,19533,124712,Neymar,Brazil,Brazil,MID,Attacking Midfielder,10.0,Santos,Right,175.0,1992-02-05,34.3,3000000.0,2026-12-31,2,both
+P0757,1428153,1391541,Ngal Ayel Mukau,DR Congo,DR Congo,MID,Central Midfielder,6.0,Lille,Left,188.0,2004-11-03,21.6,16800000.0,2028-06-30,4,both
+P0758,1106563,980623,Nick Woltemade,Germany,Germany,FWD,Striker,11.0,Juventus,Right,198.0,2002-02-14,24.3,56900000.0,2031-06-30,1,both
+P0759,517346,282229,Nico Elvedi,Switzerland,Switzerland,DEF,Center Back,4.0,Leeds United,Right,187.0,1996-09-30,29.7,14500000.0,2029-06-30,6,both
+P0760,1300526,1142703,Nico O'Reilly,England,England,DEF,Left Back,3.0,Manchester City,Left,193.0,2005-03-21,21.2,79100000.0,2030-06-30,7,both
+P0761,1347574,1171451,Nico Paz,Argentina,Argentina,MID,Attacking Midfielder,18.0,Como,Left,186.0,2004-09-08,21.8,68800000.0,2028-06-30,2,both
+P0762,1002058,940871,Nico Schlotterbeck,Germany,Germany,DEF,Center Back,15.0,Borussia Dortmund,Left,191.0,1999-12-01,26.5,54400000.0,2031-06-30,2,both
+P0763,1202110,1085400,Nico Williams,Spain,Spain,FWD,Left Winger,17.0,Athletic Club,Right,181.0,2002-07-12,23.9,67300000.0,2035-06-30,6,both
+P0766,1197347,1085381,Nicolas Jackson,Senegal,Senegal,FWD,Striker,11.0,Aston Villa,Right,187.0,2001-06-20,25.0,55100000.0,2031-06-30,4,both
+P0768,575735,593526,Nicolas Pépé,Ivory Coast,Ivory Coast,MID,Right Midfielder,19.0,Villarreal,Left,178.0,1995-05-29,31.0,4200000.0,2028-06-30,4,both
+P0769,863869,889378,Nicolas Raskin,Belgium,Belgium,MID,Defensive Midfielder,23.0,Rangers,Right,179.0,2001-02-23,25.3,14100000.0,2028-05-31,6,both
+P0770,1024672,976575,Nicolas Seiwald,Austria,Austria,MID,Central Midfielder,6.0,RB Leipzig,Right,179.0,2001-05-04,25.1,21400000.0,2028-06-30,4,both
+P0765,841672,901325,Nicolás González,Argentina,Argentina,MID,Left Midfielder,15.0,Juventus,Left,180.0,1998-04-06,28.2,22700000.0,2030-06-30,7,both
+P0767,174321,74915,Nicolás Otamendi,Argentina,Argentina,DEF,Center Back,19.0,River Plate,Right,183.0,1988-02-12,38.3,1200000.0,2027-12-31,7,both
+P0771,195750,158243,Nicolás Tagliafico,Argentina,Argentina,DEF,Left Back,3.0,Lyon,Left,169.0,1992-08-31,33.8,2000000.0,2027-06-30,7,both
+P0764,751198,877513,Nicolás de la Cruz,Uruguay,Uruguay,MID,Defensive Midfielder,7.0,Flamengo,Right,167.0,1997-06-01,29.0,5500000.0,2028-06-30,3,both
+P0772,1494508,1411145,Niko Sigur,Canada,Canada,DEF,Right Back,23.0,Toulouse,Right,180.0,2003-09-09,22.8,2300000.0,,3,both
+P0773,725655,831488,Nikola Katic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Center Back,18.0,Schalke 04,Right,194.0,1996-10-10,29.7,1600000.0,2028-06-30,4,both
+P0774,466867,325061,Nikola Vasilj,Bosnia and Herzegovina,Bosnia and Herzegovina,GK,Keeper,1.0,Al Diriyah,Right,193.0,1995-12-02,30.5,2000000.0,,4,both
+P0775,557677,357596,Nikola Vlašić,Croatia,Croatia,MID,Central Midfielder,13.0,Torino,Right,178.0,1997-10-04,28.7,5500000.0,2027-06-30,3,both
+P0776,1287010,1116571,Nilson Angulo,Ecuador,Ecuador,FWD,Left Winger,20.0,Sunderland,Right,182.0,2003-06-19,23.0,25400000.0,2030-06-30,4,both
+P0777,1250885,1118467,Nishan Velupillay,Australia,Australia,FWD,Right Winger,23.0,Ingolstadt,Right,181.0,2001-05-07,25.1,232000.0,2029-06-30,2,both
+P0778,1195369,1014324,Nizar Al Rashdan,Jordan,Jordan,MID,Central Midfielder,21.0,Wydad Casablanca,Right,183.0,1999-03-23,27.2,322700.0,2027-06-30,3,both
+P0779,716819,902117,Nkosinathi Sibisi,South Africa,South Africa,DEF,Center Back,19.0,Orlando Pirates,Right,177.0,1995-09-22,30.7,742900.0,,1,both
+P0780,837341,875136,Noa Lang,Netherlands,Netherlands,FWD,Left Winger,17.0,Napoli,Right,170.0,1999-06-17,27.0,22200000.0,2030-06-30,2,both
+P0781,915797,865523,Noah Okafor,Switzerland,Switzerland,FWD,Attacking Midfielder,19.0,Leeds United,Right,185.0,2000-05-24,26.0,38800000.0,2029-06-30,1,both
+P0782,1359649,1171539,Noah Sadiki,DR Congo,DR Congo,MID,Defensive Midfielder,14.0,Sunderland,Right,173.0,2004-12-17,21.5,46600000.0,2030-06-30,4,both
+P0783,1084981,966547,Noni Madueke,England,England,FWD,Right Winger,20.0,Arsenal,Left,182.0,2002-03-10,24.3,53900000.0,2030-06-30,5,both
+P0784,1036253,927845,Noor Al-Rawabdeh,Jordan,Jordan,MID,Defensive Midfielder,8.0,Al-Faisaly,Right,182.0,1997-02-24,29.3,455000.0,,3,both
+P0785,775539,847030,Noussair Mazraoui,Morocco,Morocco,DEF,Left Back,3.0,Manchester United,Right,183.0,1997-11-14,28.6,16399999.999999998,2028-06-30,6,both
+P0787,1158945,989768,Nuno Mendes,Portugal,Portugal,DEF,Left Back,25.0,Paris Saint-Germain,Left,184.0,2002-06-19,24.0,71900000.0,2029-06-30,5,both
+P0786,671326,209374,Nuno da Costa,Cape Verde,Cape Verde,FWD,Striker,21.0,Antalyaspor,Right,184.0,1991-02-10,35.3,156900.0,2027-06-30,4,both
+P0754,470834,252821,Nélson Semedo,Portugal,Portugal,DEF,Right Back,2.0,Fenerbahçe,Right,179.0,1993-11-16,32.6,2100000.0,2027-06-30,4,both
+P0788,1254394,1119345,Obed Vargas,Mexico,Mexico,MID,Central Midfielder,18.0,Atlético Madrid,Right,175.0,2005-08-05,20.8,13900000.0,2030-06-30,3,both
+P0789,1823348,1937497,Odeh Fakhouri,Jordan,Jordan,FWD,Right Winger,11.0,Pyramids FC,Right,180.0,2005-11-22,20.6,450000.0,,3,both
+P0790,619697,823992,Odildzhon Khamrobekov,Uzbekistan,Uzbekistan,MID,Central Midfielder,9.0,Tractor,Right,180.0,1996-02-13,30.3,516100.0,2027-06-30,2,both
+P0791,1014496,973437,Odilon Kossounou,Ivory Coast,Ivory Coast,DEF,Center Back,7.0,Atalanta,Right,188.0,2001-01-04,25.4,17500000.0,2029-06-30,4,both
+P0792,1092015,999396,Oguz Aydin,Turkey,Turkey,FWD,Left Winger,24.0,Fenerbahçe,Right,183.0,2000-10-27,25.6,9600000.0,2028-06-30,1,both
+P0793,540088,555386,Ollie Watkins,England,England,FWD,Striker,19.0,Al Hilal,Right,180.0,1995-12-30,30.4,19300000.0,2029-06-30,2,both
+P0794,751998,805137,Omar Alderete,Paraguay,Paraguay,DEF,Center Back,3.0,Sunderland,Left,188.0,1996-12-26,29.5,12100000.0,2029-06-30,4,both
+P0795,839204,873554,Omar Marmoush,Egypt,Egypt,FWD,Striker,22.0,Tottenham Hotspur,Right,183.0,1999-02-07,27.3,58900000.0,2029-06-30,5,both
+P0796,1160097,976251,Omar Rekik,Tunisia,Tunisia,DEF,Center Back,4.0,Ludogorets Razgrad,Right,188.0,2001-12-20,24.5,414300.0,2029-06-30,2,both
+P0797,559986,850404,Orbelín Pineda,Mexico,Mexico,MID,Central Midfielder,17.0,Monterrey,Right,170.0,1996-03-24,30.2,3100000.0,,2,both
+P0798,935409,907461,Orkun Kökcü,Turkey,Turkey,MID,Attacking Midfielder,6.0,Beşiktaş,Both,175.0,2000-12-29,25.4,31700000.0,2030-06-30,3,both
+P0799,1683391,991709,Orlando Gill,Paraguay,Paraguay,GK,Keeper,12.0,Lille,Left,198.0,2000-06-11,26.0,8700000.0,2031-06-30,5,both
+P0800,531913,886041,Orlando Mosquera,Panama,Panama,GK,Keeper,22.0,Al-Fayha,Right,191.0,1994-12-25,31.5,428500.0,2028-06-30,3,both
+P0801,1113790,1065216,Oscar Bobb,Norway,Norway,FWD,Right Winger,22.0,Fulham,Left,174.0,2003-07-12,22.9,36500000.0,2031-06-30,6,both
+P0802,1057486,985882,Oston Urunov,Uzbekistan,Uzbekistan,MID,Attacking Midfielder,11.0,Persepolis,Right,181.0,2000-12-19,25.5,1100000.0,2027-06-30,2,both
+P0803,1054166,984505,Oswin Appollis,South Africa,South Africa,FWD,Left Winger,7.0,Orlando Pirates,Right,171.0,2001-08-25,24.8,1500000.0,,4,both
+P0804,624405,358890,Otabek Shukurov,Uzbekistan,Uzbekistan,MID,Defensive Midfielder,7.0,FK Radnik Surdulica,Right,183.0,1996-06-22,30.0,728000.0,2027-06-30,3,both
+P0805,1328540,1188191,Oumar Diakité,Ivory Coast,Ivory Coast,FWD,Striker,14.0,Sturm Graz,Right,188.0,2003-12-20,22.5,3800000.0,,2,both
+P0806,692984,818244,Ousmane Dembélé,France,France,FWD,Striker,7.0,Paris Saint-Germain,Both,178.0,1997-05-15,29.1,88200000.0,2028-06-30,8,both
+P0807,1425182,1394342,Ousmane Diomande,Ivory Coast,Ivory Coast,DEF,Center Back,2.0,Nottingham Forest,Right,190.0,2003-12-04,22.5,51800000.0,2030-06-30,1,both
+P0808,1116034,1007589,Oussama Benbot,Algeria,Algeria,GK,Keeper,16.0,USM Alger,Right,188.0,1994-10-11,31.7,790000.0,,1,both
+P0809,845990,857740,Ozan Kabak,Turkey,Turkey,DEF,Center Back,15.0,Hoffenheim,Right,185.0,2000-03-25,26.2,16600000.000000002,2030-06-30,1,both
+P0810,844544,879694,Pape Gueye,Senegal,Senegal,MID,Central Midfielder,26.0,Villarreal,Left,189.0,1999-01-24,27.4,35000000.0,2028-06-30,4,both
+P0811,1107280,1002711,Pape Sarr,Senegal,Senegal,MID,Defensive Midfielder,17.0,Juventus,Right,184.0,2002-09-14,23.7,34300000.0,2030-06-30,2,both
+P0812,167008,48480,Pascal Groß,Germany,Germany,MID,Defensive Midfielder,13.0,Brighton & Hove Albion,Right,181.0,1991-06-15,35.0,1500000.0,2027-06-30,1,both
+P0813,872396,913679,Pathé Ciss,Senegal,Senegal,MID,Defensive Midfielder,6.0,Rayo Vallecano,Right,183.0,1994-03-16,32.2,1100000.0,2027-06-30,4,both
+P0814,1335765,1177240,Patrick Beach,Australia,Australia,GK,Keeper,18.0,Troyes,Left,190.0,2003-08-06,22.8,2000000.0,2031-06-30,4,both
+P0815,530635,355174,Patrick Berg,Norway,Norway,MID,Central Midfielder,6.0,Bodø/Glimt,Right,178.0,1997-11-24,28.5,10800000.0,2028-07-31,6,both
+P0816,1073498,987504,Patrick Wimmer,Austria,Austria,FWD,Right Winger,21.0,Hoffenheim,Right,182.0,2001-05-30,25.0,13500000.0,2031-06-30,2,both
+P0817,540097,280609,Patrik Schick,Czechia,Czechia,FWD,Striker,10.0,Bayer Leverkusen,Left,191.0,1996-01-24,30.4,16800000.0,2030-06-30,3,both
+P0818,1532137,1402913,Pau Cubarsí,Spain,Spain,DEF,Center Back,22.0,Barcelona,Right,184.0,2007-01-22,19.4,159700000.0,2029-06-30,8,both
+P0819,1527363,1411105,Paul Okon-Engstler,Australia,Australia,MID,Defensive Midfielder,24.0,1. FC Köln,Left,186.0,2005-01-24,21.4,2100000.0,2030-06-30,4,both
+P0820,1327149,1146018,Paul Wanner,Austria,Austria,MID,Defensive Midfielder,24.0,PSV Eindhoven,Left,185.0,2005-12-23,20.5,24800000.0,2030-06-30,4,both
+P0821,1037539,957604,Pavel Sulc,Czechia,Czechia,FWD,Attacking Midfielder,15.0,Lyon,Right,177.0,2000-12-29,25.4,22300000.0,2029-06-30,3,both
+P0822,1083323,992587,Pedri,Spain,Spain,MID,Defensive Midfielder,20.0,Barcelona,Right,174.0,2002-11-25,23.5,90900000.0,2030-06-30,8,both
+P0823,734637,884189,Pedro Miguel,Qatar,Qatar,DEF,Center Back,2.0,Al-Sadd,Right,182.0,1990-08-06,35.8,273300.0,2030-06-30,3,both
+P0824,843040,879349,Pedro Neto,Portugal,Portugal,FWD,Right Winger,18.0,Chelsea,Left,172.0,2000-03-09,26.3,61100000.0,2032-06-30,5,both
+P0825,941573,913654,Pedro Porro,Spain,Spain,DEF,Right Back,12.0,Tottenham Hotspur,Right,176.0,1999-09-13,26.7,48800000.0,2031-06-30,6,both
+P0826,1108611,1002524,Pedro Vite,Ecuador,Ecuador,MID,Central Midfielder,15.0,Pumas,Left,172.0,2002-03-09,24.3,8700000.0,2029-07-18,4,both
+P0827,688278,805465,Pervis Estupinán,Ecuador,Ecuador,MID,Left Midfielder,7.0,Milan,Left,175.0,1998-01-21,28.4,12900000.0,2030-06-30,2,both
+P0828,709796,827668,Petar Musa,Croatia,Croatia,FWD,Striker,26.0,FC Dallas,Right,190.0,1998-03-04,28.3,11500000.0,2027-12-31,2,both
+P0829,1382000,1091303,Petar Sučić,Croatia,Croatia,MID,Central Midfielder,17.0,Inter,Right,183.0,2003-10-25,22.6,47100000.0,2030-06-30,4,both
+P0830,643724,576266,Philipp Lienhart,Austria,Austria,DEF,Center Back,15.0,Freiburg,Right,185.0,1996-07-11,29.9,5300000.0,,2,both
+P0831,423812,138126,Phillipp Mwene,Austria,Austria,MID,Left Midfielder,16.0,Mainz 05,Right,168.0,1994-01-29,32.4,971700.0,,2,both
+P0832,1137667,1002837,Piero Hincapié,Ecuador,Ecuador,DEF,Left Back,3.0,Arsenal,Left,184.0,2002-01-09,24.4,61500000.0,2031-06-30,4,both
+P0833,1220633,1472288,Prince Adu,Ghana,Ghana,FWD,Striker,25.0,Viktoria Plzeň,Right,179.0,2003-09-23,22.7,1900000.0,2027-06-30,3,both
+P0834,1252132,1119328,Promise David,Canada,Canada,FWD,Striker,24.0,Brighton & Hove Albion,Right,196.0,2001-07-03,24.9,24600000.0,2029-06-30,4,both
+P0835,970563,959805,Quinten Timber,Netherlands,Netherlands,MID,Defensive Midfielder,26.0,Crystal Palace,Right,179.0,2001-06-17,25.0,26800000.0,2031-06-30,2,both
+P0836,848844,851284,Rafael Leão,Portugal,Portugal,FWD,Striker,17.0,Galatasaray,Right,188.0,1999-06-10,27.0,39200000.0,2030-06-30,5,both
+P0837,1231029,1103488,Rafik Belghali,Algeria,Algeria,MID,Right Midfielder,17.0,Torino,Right,178.0,2002-06-07,24.0,9600000.0,2029-06-30,4,both
+P0838,505872,295339,Rami Rabia,Egypt,Egypt,DEF,Center Back,5.0,Al-Ain,Right,183.0,1993-05-20,33.1,334400.0,,5,both
+P0839,505959,786133,Ramin Rezaeian,Iran,Iran,DEF,Defender,23.0,Foolad Khuzestan,Right,184.0,1990-03-21,36.2,68800.0,,3,both
+P0840,1074967,989882,Ramiz Zerrouki,Algeria,Algeria,MID,Defensive Midfielder,6.0,FC Twente,Right,183.0,1998-05-26,28.0,6100000.0,2030-06-30,3,both
+P0842,559065,577726,Ramy Bensebaini,Algeria,Algeria,DEF,Center Back,21.0,Borussia Dortmund,Left,186.0,1995-04-16,31.2,3100000.0,2027-06-30,4,both
+P0841,1132960,1015733,Ramón Sosa,Paraguay,Paraguay,FWD,Striker,7.0,Palmeiras,Right,178.0,1999-08-31,26.8,10900000.0,2030-06-30,1,both
+P0843,304348,149479,Rani Khedira,Tunisia,Tunisia,MID,Defensive Midfielder,13.0,Union Berlin,Right,188.0,1994-01-27,32.4,1300000.0,2027-06-30,3,both
+P0844,696679,831005,Raphinha,Brazil,Brazil,FWD,Left Winger,11.0,Barcelona,Left,176.0,1996-12-14,29.5,48800000.0,2028-06-30,2,both
+P0845,292313,192442,Raul Jiménez,Mexico,Mexico,FWD,Striker,9.0,Wolverhampton Wanderers,Right,188.0,1991-05-05,35.1,1800000.0,2028-06-30,4,both
+P0847,1478295,1464966,Rayan,Brazil,Brazil,FWD,Right Winger,26.0,AFC Bournemouth,Left,186.0,2006-08-03,19.9,74900000.0,2031-06-30,4,both
+P0848,933845,931278,Rayan Aït-Nouri,Algeria,Algeria,DEF,Left Back,15.0,Manchester City,Left,180.0,2001-06-06,25.0,43900000.0,2030-06-30,4,both
+P0849,1104053,979128,Rayan Cherki,France,France,MID,Attacking Midfielder,24.0,Manchester City,Both,177.0,2003-08-17,22.8,99300000.0,2030-06-30,7,both
+P0846,1227878,990408,Raúl Rangel,Mexico,Mexico,GK,Keeper,1.0,Chivas,Right,191.0,2000-02-25,26.3,7500000.0,2028-06-30,5,both
+P0850,502481,362504,Rebin Sulaka,Iraq,Iraq,DEF,Center Back,2.0,,Right,192.0,1992-04-12,34.2,98100.0,,2,both
+P0851,1298186,1143667,Redouane Halhal,Morocco,Morocco,DEF,Center Back,25.0,Venezia,Right,185.0,2003-03-05,23.3,6100000.0,2030-06-30,2,both
+P0852,807729,885908,Reece James,England,England,DEF,Defensive Midfielder,24.0,Chelsea,Right,182.0,1999-12-08,26.5,58800000.0,2032-06-30,5,both
+P0853,1471333,1564998,Relebohile Mofokeng,South Africa,South Africa,FWD,Attacking Midfielder,10.0,Union St.Gilloise,Right,161.0,2004-10-23,21.6,7300000.0,2030-06-30,3,both
+P0854,201704,115516,Remo Freuler,Switzerland,Switzerland,MID,Defensive Midfielder,8.0,Olympiacos,Right,181.0,1992-04-15,34.2,1900000.0,2028-06-30,6,both
+P0855,1343750,1087359,Renato Veiga,Portugal,Portugal,DEF,Center Back,13.0,Villarreal,Left,190.0,2003-07-29,22.9,35700000.0,2032-06-30,5,both
+P0856,532700,839638,Ricardo Adé,Haiti,Haiti,DEF,Center Back,4.0,LDU de Quito,Right,190.0,1990-05-21,36.1,305300.0,2027-12-31,3,both
+P0857,1036401,986395,Ricardo Pepi,USA,USA,FWD,Striker,9.0,PSV Eindhoven,Right,185.0,2003-01-09,23.4,32700000.000000004,2030-06-30,5,both
+P0858,115591,67769,Ricardo Rodríguez,Switzerland,Switzerland,DEF,Left Back,13.0,Torino,Left,182.0,1992-08-25,33.8,1000000.0,2027-06-30,6,both
+P0859,1174630,1015292,Richard Ríos,Colombia,Colombia,MID,Defensive Midfielder,6.0,Al Ittihad,Right,185.0,2000-06-02,26.0,22500000.0,2030-06-30,5,both
+P0860,729506,829207,Richie Laryea,Canada,Canada,DEF,Left Back,22.0,Toronto FC,Right,175.0,1995-01-07,31.4,513299.99999999994,2026-12-31,5,both
+P0861,467479,227196,Riechedly Bazoer,Curacao,Curacao,DEF,Center Back,23.0,,Right,184.0,1996-10-12,29.7,573300.0,,1,both
+P0862,629805,790965,Ritsu Doan,Japan,Japan,MID,Right Winger,10.0,Eintracht Frankfurt,Left,172.0,1998-06-16,28.0,15900000.0,2030-06-30,4,both
+P0863,278343,158213,Riyad Mahrez,Algeria,Algeria,FWD,Right Winger,7.0,Al-Shamal,Left,179.0,1991-02-21,35.3,1600000.0,2027-06-30,4,both
+P0865,720737,865500,Roberto Alvarado,Mexico,Mexico,MID,Attacking Midfielder,25.0,Chivas,Left,176.0,1998-09-07,27.8,12900000.0,2029-06-30,5,both
+P0866,230134,147138,Roberto Lopes,Cape Verde,Cape Verde,DEF,Center Back,4.0,Shamrock Rovers,Right,174.0,1992-06-17,34.0,50000.0,,4,both
+P0867,1225995,957615,Robin Hranác,Czechia,Czechia,DEF,Center Back,4.0,Hoffenheim,Right,190.0,2000-01-29,26.4,10300000.0,2028-06-30,3,both
+P0868,675088,827606,Rodri,Spain,Spain,MID,Defensive Midfielder,16.0,Barcelona,Right,190.0,1996-06-22,30.0,53400000.0,2030-06-30,8,both
+P0869,401095,155974,Rodrigo Aguirre,Uruguay,Uruguay,FWD,Striker,19.0,Tigres,Left,182.0,1994-10-01,31.7,1800000.0,2029-12-31,1,both
+P0870,620618,791190,Rodrigo Bentancur,Uruguay,Uruguay,MID,Defensive Midfielder,6.0,Tottenham Hotspur,Right,187.0,1997-06-25,29.0,17400000.0,2029-06-30,3,both
+P0871,324578,249399,Rodrigo De Paul,Argentina,Argentina,MID,Central Midfielder,7.0,Inter Miami CF,Right,178.0,1994-05-24,32.0,13800000.0,2029-12-31,7,both
+P0872,862538,888949,Roger Ibañez,Brazil,Brazil,DEF,Center Back,24.0,Al Ahli,Right,186.0,1998-11-23,27.5,16700000.0,2030-06-30,1,both
+P0873,749488,830127,Romano Schmid,Austria,Austria,MID,Attacking Midfielder,18.0,Frosinone,Right,167.0,2000-01-27,26.4,16399999.999999998,2030-06-30,4,both
+P0874,181276,78893,Romelu Lukaku,Belgium,Belgium,FWD,Striker,9.0,Fenerbahçe,Left,190.0,1993-05-13,33.1,2300000.0,2027-06-30,6,both
+P0875,253991,539792,Ronwen Williams,South Africa,South Africa,GK,Keeper,1.0,Mamelodi Sundowns FC,Right,184.0,1992-01-21,34.4,507000.0,2028-06-30,4,both
+P0876,924844,925930,Roshon van Eijma,Curacao,Curacao,DEF,Center Back,4.0,Kifisia FC,Right,186.0,1998-06-09,28.0,56000.0,,1,both
+P0877,776159,886117,Ross Stewart,Scotland,Scotland,FWD,Striker,14.0,Swansea City,Right,188.0,1996-07-11,29.9,1700000.0,2029-06-30,1,both
+P0880,1200016,954066,Ruben Providence,Haiti,Haiti,FWD,Left Winger,15.0,Bodrum FK,Right,178.0,2001-07-07,24.9,263000.0,2028-06-30,3,both
+P0881,860752,872919,Rubén Vargas,Switzerland,Switzerland,FWD,Left Winger,17.0,Sevilla,Right,174.0,1998-08-05,27.8,15900000.0,2029-06-30,6,both
+P0882,1421621,1165681,Ruslanbek Jiyanov,Uzbekistan,Uzbekistan,FWD,Forward,10.0,Navbahor Namangan,Right,168.0,2001-06-05,25.0,574900.0,2027-12-31,1,both
+P0883,643624,358822,Rustamjon Ashurmatov,Uzbekistan,Uzbekistan,DEF,Center Back,5.0,Esteghlal,Right,186.0,1996-07-07,29.9,285600.0,2027-06-30,3,both
+P0884,439369,322391,Ryan Christie,Scotland,Scotland,MID,Defensive Midfielder,11.0,AFC Bournemouth,Left,178.0,1995-02-22,31.3,7200000.0,2029-06-30,3,both
+P0885,956683,904897,Ryan Gravenberch,Netherlands,Netherlands,MID,Defensive Midfielder,8.0,Liverpool,Right,190.0,2002-05-16,24.1,74400000.0,2032-06-30,4,both
+P0886,172615,52797,Ryan Mendes,Cape Verde,Cape Verde,FWD,Right Winger,20.0,RS Berkane,Right,178.0,1990-01-08,36.4,263800.0,,4,both
+P0887,496356,333571,Ryan Thomas,New Zealand,New Zealand,MID,Defensive Midfielder,23.0,PEC Zwolle,Right,174.0,1994-12-20,31.5,523700.00000000006,2028-06-30,3,both
+P0878,614006,318941,Rúben Dias,Portugal,Portugal,DEF,Center Back,3.0,Manchester City,Right,187.0,1997-05-14,29.1,57700000.0,2029-06-30,4,both
+P0879,534684,280955,Rúben Neves,Portugal,Portugal,MID,Defensive Midfielder,21.0,Al Hilal,Right,183.0,1997-03-13,29.2,22600000.0,2029-06-30,2,both
+P0888,303339,217704,Sadio Mané,Senegal,Senegal,FWD,Left Midfielder,10.0,Al Nassr FC,Right,175.0,1992-04-10,34.2,1600000.0,2027-06-30,4,both
+P0889,1179369,920476,Saed Al-Rosan,Jordan,Jordan,DEF,Center Back,19.0,Al Quwa Al Jawiya,Right,186.0,1997-02-01,29.4,440000.0,,1,both
+P0890,505281,359334,Saeid Ezatolahi,Iran,Iran,MID,Defensive Midfielder,6.0,Shabab Al-Ahli Dubai FC,Right,189.0,1996-10-01,29.7,1200000.0,,3,both
+P0891,847766,980664,Saleem Obaid,Jordan,Jordan,DEF,Center Back,17.0,Al-Hussein SC,Left,187.0,1992-01-17,34.4,97000.0,,3,both
+P0892,1221526,1836024,Saleh Hardani,Iran,Iran,DEF,Right Back,2.0,Esteghlal,Right,176.0,1998-12-26,27.5,314800.0,2027-06-30,2,both
+P0893,307753,160893,Salem Al-Dawsari,Saudi Arabia,Saudi Arabia,FWD,Left Winger,10.0,Al Hilal,Right,173.0,1991-08-19,34.8,586000.0,2027-06-30,3,both
+P0894,738064,795005,Salih Özcan,Turkey,Turkey,MID,Defensive Midfielder,5.0,Beşiktaş,Right,182.0,1998-01-11,28.4,4700000.0,2029-06-30,2,both
+P0895,532220,548050,Saman Ghoddos,Iran,Iran,MID,Central Midfielder,14.0,Kalba FC,Right,176.0,1993-09-06,32.8,630300.0,,3,both
+P0896,1284492,1100965,Samed Bazdar,Bosnia and Herzegovina,Bosnia and Herzegovina,FWD,Striker,9.0,St.Truiden,Right,186.0,2004-01-31,22.4,3900000.0,2030-06-30,1,both
+P0897,1039219,981168,Samir Chergui,Algeria,Algeria,DEF,Center Back,26.0,Paris FC,Right,180.0,1999-02-06,27.3,1900000.0,2027-06-30,1,both
+P0898,1598170,1605921,Samir El Mourabet,Morocco,Morocco,MID,Defensive Midfielder,15.0,Strasbourg,Left,187.0,2005-10-06,20.7,25000000.0,2031-06-30,5,both
+P0900,866108,892624,Samuel Moutoussamy,DR Congo,DR Congo,MID,Defensive Midfielder,8.0,Atromitos,Left,176.0,1996-08-12,29.8,453400.0,2027-06-30,4,both
+P0899,1130583,988351,Samú,Portugal,Portugal,MID,Defensive Midfielder,24.0,Al Nassr FC,Left,185.0,2000-11-27,25.5,11300000.0,,1,both
+P0901,540963,793167,Sander Berge,Norway,Norway,MID,Defensive Midfielder,8.0,Fulham,Right,193.0,1998-02-14,28.3,25700000.0,2029-06-30,5,both
+P0902,207642,158583,Santiago Arias,Colombia,Colombia,DEF,Right Back,4.0,Independiente,Right,177.0,1992-01-13,34.4,845700.0,2027-12-31,1,both
+P0903,954092,892141,Santiago Giménez,Mexico,Mexico,FWD,Striker,11.0,FC Porto,Left,183.0,2001-04-18,25.1,19300000.0,2029-06-30,4,both
+P0904,724531,822743,Sarpreet Singh,New Zealand,New Zealand,MID,Attacking Midfielder,10.0,Farense,Left,172.0,1999-02-20,27.3,372100.0,2028-06-30,3,both
+P0905,858198,870038,Sasa Kalajdzic,Austria,Austria,FWD,Striker,14.0,LASK,Right,200.0,1997-07-07,28.9,2400000.0,2029-06-30,3,both
+P0906,1002617,966849,Saud Abdulhamid,Saudi Arabia,Saudi Arabia,MID,Right Wing-Back,12.0,Lens,Right,171.0,1999-07-18,26.9,10500000.0,2029-06-30,3,both
+P0907,551805,358108,Scott McKenna,Scotland,Scotland,DEF,Center Back,26.0,Dinamo Zagreb,Left,189.0,1996-11-12,29.6,2200000.0,2029-06-30,1,both
+P0908,843099,879346,Scott McTominay,Scotland,Scotland,MID,Defensive Midfielder,4.0,Napoli,Right,193.0,1996-12-08,29.5,34600000.0,2028-06-30,3,both
+P0909,304345,142148,Sead Kolasinac,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Center Back,5.0,Atalanta,Left,183.0,1993-06-20,33.0,2100000.0,2027-06-30,4,both
+P0910,1136096,1014845,Sebastian Berhalter,USA,USA,MID,Defensive Midfielder,14.0,Middlesbrough,Right,175.0,2001-05-10,25.1,9000000.0,2030-06-30,5,both
+P0912,921919,957143,Sebastian Tounekti,Tunisia,Tunisia,FWD,Left Winger,26.0,Celtic,Right,183.0,2002-07-13,23.9,5400000.0,2030-05-31,3,both
+P0911,1020026,924889,Sebastián Cáceres,Uruguay,Uruguay,DEF,Center Back,3.0,Celta Vigo,Right,180.0,1999-08-18,26.8,2200000.0,2030-06-30,3,both
+P0913,602211,191188,Seko Fofana,Ivory Coast,Ivory Coast,MID,Central Midfielder,6.0,FC Porto,Right,183.0,1995-05-07,31.1,5100000.0,2029-06-30,2,both
+P0914,1178602,964753,Senne Lammens,Belgium,Belgium,GK,Keeper,12.0,Manchester United,Right,193.0,2002-07-07,23.9,43900000.0,2030-06-30,1,both
+P0916,553476,581060,Sergio Rochet,Uruguay,Uruguay,GK,Keeper,1.0,Internacional,Right,189.0,1993-03-23,33.2,915800.0,2026-12-31,1,both
+P0915,892816,906021,Sergiño Dest,USA,USA,DEF,Right Back,2.0,PSV Eindhoven,Right,170.0,2000-11-03,25.6,23500000.0,2028-06-30,5,both
+P0917,167247,235686,Seung-Gyu Kim,South Korea,South Korea,GK,Keeper,1.0,FC Tokyo,Right,187.0,1990-09-30,35.7,269500.0,2027-06-30,3,both
+P0918,848102,881307,Seung-Ho Paik,South Korea,South Korea,MID,Defensive Midfielder,8.0,Birmingham City,Right,182.0,1997-03-17,29.2,1400000.0,2028-06-30,3,both
+P0919,641121,993899,Shahriar Moghanlou,Iran,Iran,FWD,Striker,20.0,Tractor,Left,189.0,1994-12-21,31.5,351600.0,,3,both
+P0920,671327,803021,Sherel Floranus,Curacao,Curacao,DEF,Left Back,5.0,PEC Zwolle,Right,181.0,1998-08-23,27.8,369300.0,2027-06-30,3,both
+P0921,1477517,1403410,Sherzod Esanov,Uzbekistan,Uzbekistan,MID,Midfielder,23.0,Buxoro,Right,190.0,2003-02-01,23.4,142200.0,2026-12-31,1,both
+P0922,1258316,1014276,Sherzod Nasrulloev,Uzbekistan,Uzbekistan,DEF,Left Wing-Back,13.0,Pakhtakor Tashkent,Left,181.0,1998-07-23,27.9,755000.0,2027-12-31,3,both
+P0923,523731,386958,Shogo Taniguchi,Japan,Japan,DEF,Center Back,3.0,St.Truiden,Right,182.0,1991-07-15,34.9,419500.0,2027-06-30,3,both
+P0924,511397,223340,Shoja Khalilzadeh,Iran,Iran,DEF,Center Back,4.0,Tractor,Right,183.0,1989-05-14,37.1,69400.0,2027-06-30,3,both
+P0925,1125997,916926,Shurandy Sambo,Curacao,Curacao,DEF,Right Back,2.0,Burnley,Right,174.0,2001-08-19,24.8,1200000.0,2028-06-30,1,both
+P0926,915111,925910,Shuto Machino,Japan,Japan,FWD,,6.0,,,185.0,1999-09-30,26.7,2900000.0,,1,both
+P0927,1441786,1117723,Sidny Lopes Cabral,Cape Verde,Cape Verde,DEF,Left Back,13.0,Trabzonspor,Both,176.0,2002-09-18,23.7,12500000.0,2031-06-30,3,both
+P0928,275034,157377,Silvan Widmer,Switzerland,Switzerland,MID,Right Midfielder,3.0,Mainz 05,Right,182.0,1993-03-05,33.3,526500.0,,5,both
+P0929,1227012,1110842,Simon Adingra,Ivory Coast,Ivory Coast,FWD,Left Wing-Back,10.0,Ajax,Right,175.0,2002-01-01,24.4,22800000.0,2030-06-30,1,both
+P0930,696932,825945,Simon Banza,DR Congo,DR Congo,FWD,Striker,23.0,PAOK Thessaloniki,Right,189.0,1996-08-13,29.8,6200000.0,,2,both
+P0931,593116,359272,Sofyan Amrabat,Morocco,Morocco,MID,Central Midfielder,4.0,Ajax,Right,185.0,1996-08-21,29.8,5600000.0,2028-06-30,3,both
+P0932,1127585,1026541,Sondre Klingen Langås,Norway,Norway,DEF,Center Back,24.0,Derby County,Right,190.0,2001-02-02,25.4,6100000.0,2029-06-30,1,both
+P0933,1050160,1199057,Sontje Hansen,Curacao,Curacao,FWD,Right Winger,12.0,Gaziantep FK,Right,176.0,2002-05-18,24.1,2300000.0,2029-06-30,1,both
+P0934,988749,953995,Soufiane Rahimi,Morocco,Morocco,FWD,Striker,9.0,Al-Ain,Right,180.0,1996-06-02,30.0,4800000.0,,6,both
+P0935,1107735,822684,Sphephelo Sithole,South Africa,South Africa,MID,Defensive Midfielder,13.0,Tondela,Right,186.0,1999-03-03,27.3,226300.0,2027-06-30,3,both
+P0936,557325,355486,Stefan Posch,Austria,Austria,DEF,Center Back,5.0,Mainz 05,Right,190.0,1997-05-14,29.1,2700000.0,,4,both
+P0938,816223,886223,Stephen Eustaquio,Canada,Canada,MID,Central Midfielder,7.0,Swansea City,Right,177.0,1996-12-21,29.5,4300000.0,2028-06-30,5,both
+P0937,1288146,1144329,Stepán Chaloupek,Czechia,Czechia,DEF,Center Back,6.0,Slavia Prague,Right,188.0,2003-03-08,23.3,12200000.0,2030-06-30,1,both
+P0939,1132814,1019957,Steve Kapuadi,DR Congo,DR Congo,DEF,Center Back,3.0,Widzew Łódź,Left,196.0,1998-04-30,28.1,1600000.0,2030-06-30,2,both
+P0940,444000,287833,Steven Moreira,Cape Verde,Cape Verde,DEF,Center Back,22.0,Columbus Crew,Right,178.0,1994-08-13,31.8,700600.0,2026-12-31,4,both
+P0941,653982,843746,Stjepan Radeljic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Center Back,21.0,Dinamo Zagreb,Left,201.0,1997-09-05,28.8,1700000.0,2030-06-30,2,both
+P0942,644014,796497,Sultan Al Brake,Qatar,Qatar,DEF,Left Back,18.0,Al-Duhail SC,Left,175.0,1996-04-07,30.2,193100.0,,2,both
+P0943,619824,818568,Sultan Mandash,Saudi Arabia,Saudi Arabia,FWD,Right Winger,20.0,Al Hilal,Left,172.0,1994-10-17,31.6,269500.0,2028-06-30,1,both
+P0944,1107251,1002355,Tae-Seok Lee,South Korea,South Korea,MID,Left Wing-Back,13.0,Austria Wien,Left,174.0,2002-07-28,23.9,1500000.0,2029-06-30,2,both
+P0945,1135782,1022820,Taha Abdi Ali,Sweden,Sweden,MID,Right Midfielder,26.0,PAOK Thessaloniki,Right,174.0,1998-07-01,27.9,1300000.0,2029-06-30,2,both
+P0946,751066,825845,Tahith Chong,Curacao,Curacao,MID,Right Midfielder,21.0,Sheffield United,Left,185.0,1999-12-04,26.5,2200000.0,2029-06-30,3,both
+P0947,1026135,973290,Tajon Buchanan,Canada,Canada,MID,Right Midfielder,17.0,Villarreal,Right,183.0,1999-02-08,27.3,12900000.0,2030-06-30,5,both
+P0948,848289,880218,Takefusa Kubo,Japan,Japan,FWD,Right Winger,8.0,Real Sociedad,Left,174.0,2001-06-04,25.0,22300000.0,2029-06-30,1,both
+P0949,664444,804434,Takehiro Tomiyasu,Japan,Japan,DEF,Center Back,22.0,Crystal Palace,Right,188.0,1998-11-05,27.6,2500000.0,,3,both
+P0950,1338740,1172477,Tani Oluwaseyi,Canada,Canada,FWD,Striker,12.0,Villarreal,Left,188.0,2000-05-15,26.1,8400000.0,2030-06-30,5,both
+P0951,1250485,1118177,Tarik Muharemovic,Bosnia and Herzegovina,Bosnia and Herzegovina,DEF,Center Back,4.0,Leeds United,Left,187.0,2003-02-28,23.3,49600000.0,2031-06-30,3,both
+P0952,848361,881117,Teboho Mokoena,South Africa,South Africa,MID,Defensive Midfielder,4.0,Mamelodi Sundowns FC,Right,176.0,1997-01-24,29.4,1700000.0,2029-06-30,3,both
+P0953,1165477,1035280,Telmo Arcanjo,Cape Verde,Cape Verde,FWD,Right Winger,18.0,Vitória de Guimarães,Left,180.0,2001-06-21,25.0,1900000.0,2027-06-30,2,both
+P0954,1220549,1096517,Tete Yengi,Australia,Australia,FWD,Striker,26.0,Machida Zelvia,Right,197.0,2000-11-28,25.5,354500.0,,2,both
+P0955,866516,803033,Teun Koopmeiners,Netherlands,Netherlands,MID,Center Back,20.0,Juventus,Left,186.0,1998-02-28,28.3,15100000.0,2029-06-30,4,both
+P0956,1124424,1014410,Thalente Mbatha,South Africa,South Africa,MID,Defensive Midfielder,5.0,Orlando Pirates,Right,180.0,2000-03-06,26.3,1100000.0,,4,both
+P0957,1394951,1179164,Thapelo Maseko,South Africa,South Africa,FWD,Right Winger,12.0,FC København,Left,178.0,2003-11-11,22.6,1500000.0,2030-06-30,3,both
+P0958,1184468,1065989,Thelo Aasgaard,Norway,Norway,MID,Attacking Midfielder,19.0,Anderlecht,Right,188.0,2002-05-02,24.1,2100000.0,2029-06-30,1,both
+P0959,303609,559504,Themba Zwane,South Africa,South Africa,MID,Attacking Midfielder,11.0,Mamelodi Sundowns FC,Right,170.0,1989-08-03,36.9,50000.0,,1,both
+P0961,724371,788027,Theo Hernández,France,France,DEF,Left Back,19.0,Al Hilal,Left,184.0,1997-10-06,28.7,16100000.000000002,2028-06-30,5,both
+P0962,955271,944660,Thiago Almada,Argentina,Argentina,MID,Left Midfielder,16.0,River Plate,Right,171.0,2001-04-26,25.1,22200000.0,2029-12-31,5,both
+P0963,170323,70988,Thibaut Courtois,Belgium,Belgium,GK,Keeper,1.0,Real Madrid,Left,199.0,1992-05-11,34.1,11700000.0,2027-06-30,6,both
+P0964,277771,128587,Thomas Meunier,Belgium,Belgium,DEF,Right Back,15.0,Sunderland,Right,190.0,1991-09-12,34.7,1600000.0,2028-06-30,3,both
+P0965,434325,316148,Thomas Partey,Ghana,Ghana,MID,Central Midfielder,5.0,Al Shabab,Right,185.0,1993-06-13,33.0,1600000.0,2027-06-30,3,both
+P0960,466132,344953,Théo Bongonda,DR Congo,DR Congo,FWD,Right Winger,10.0,Al-Faisaly,Left,176.0,1995-11-20,30.6,1500000.0,,2,both
+P0966,868344,893549,Tijjani Reijnders,Netherlands,Netherlands,MID,Central Midfielder,14.0,Al Qadsiah,Right,178.0,1998-07-29,27.9,24000000.0,,3,both
+P0967,324305,155882,Tim Payne,New Zealand,New Zealand,DEF,Right Back,2.0,Olimpia,Right,179.0,1994-01-10,32.4,367600.0,,3,both
+P0968,198444,118179,Tim Ream,USA,USA,DEF,Center Back,13.0,Charlotte FC,Left,186.0,1987-10-05,38.7,66600.0,2026-12-31,4,both
+P0969,465750,329417,Timothy Castagne,Belgium,Belgium,DEF,Right Back,21.0,Fulham,Right,185.0,1995-12-05,30.5,5900000.0,2027-06-30,6,both
+P0970,889536,855810,Timothy Weah,USA,USA,MID,Right Back,21.0,Marseille,Right,183.0,2000-02-22,26.3,22300000.0,2030-06-30,2,both
+P0971,1187283,983542,Tomás Araújo,Portugal,Portugal,DEF,Center Back,4.0,Benfica,Right,187.0,2002-05-16,24.1,40600000.0,2031-06-30,1,both
+P0972,523217,188307,Tomás Chory,Czechia,Czechia,FWD,Striker,19.0,Slavia Prague,Right,198.0,1995-01-26,31.4,1200000.0,2027-06-30,2,both
+P0973,306168,151440,Tomás Holes,Czechia,Czechia,DEF,Center Back,3.0,Slavia Prague,Right,180.0,1993-03-31,33.2,853200.0,2028-06-30,2,both
+P0974,1054138,985161,Tomás Rodríguez,Panama,Panama,FWD,Striker,9.0,Barcelona SC,Right,183.0,1999-03-09,27.3,974700.0,2029-06-30,2,both
+P0975,524437,799041,Tomás Soucek,Czechia,Czechia,MID,Central Midfielder,22.0,West Ham United,Right,192.0,1995-02-27,31.3,3900000.0,2028-06-30,3,both
+P0976,935550,933264,Torbjørn Heggem,Norway,Norway,DEF,Center Back,17.0,Bologna,Left,192.0,1999-01-12,27.4,16100000.000000002,2029-06-30,5,both
+P0977,793907,826134,Trevoh Chalobah,England,England,DEF,Center Back,12.0,Como,Right,190.0,1999-07-05,26.9,38600000.0,2031-06-30,1,both
+P0978,513492,295361,Trezeguet,Egypt,Egypt,FWD,Left Winger,7.0,Al Riyadh,Right,181.0,1994-10-01,31.7,2300000.0,2028-06-30,4,both
+P0979,732282,830431,Trincão,Portugal,Portugal,MID,Attacking Midfielder,16.0,Al Ahli,Left,184.0,1999-12-29,26.5,27500000.0,2030-06-30,1,both
+P0980,1289611,1101745,Tshepang Moremi,South Africa,South Africa,FWD,Left Winger,8.0,Orlando Pirates,Left,168.0,2000-10-02,25.7,859600.0,,2,both
+P0981,1023887,942213,Tsuyoshi Watanabe,Japan,Japan,DEF,Center Back,16.0,Feyenoord,Right,186.0,1997-02-05,29.3,6700000.0,2029-06-30,2,both
+P0982,729769,800419,Tyler Adams,USA,USA,MID,Defensive Midfielder,4.0,AFC Bournemouth,Right,175.0,1999-02-14,27.3,31200000.0,2028-06-30,4,both
+P0983,1524716,1514870,Tyler Bindon,New Zealand,New Zealand,DEF,Center Back,4.0,Charlton Athletic,Right,190.0,2005-01-27,21.4,5000000.0,2028-06-30,3,both
+P0984,1439121,1469336,Tyrese Noslin,Curacao,Curacao,MID,Right Wing-Back,13.0,Barnsley,Right,182.0,2002-09-11,23.7,873600.0,2029-06-30,1,both
+P0985,603669,754330,Ugurcan Çakir,Turkey,Turkey,GK,Keeper,23.0,Galatasaray,Right,191.0,1996-04-05,30.2,15000000.0,2030-06-30,3,both
+P0986,660625,797291,Unai Simón,Spain,Spain,GK,Keeper,23.0,Athletic Club,Right,190.0,1997-06-11,29.0,21600000.0,2029-06-30,8,both
+P0987,619700,791592,Utkir Yusupov,Uzbekistan,Uzbekistan,GK,Keeper,1.0,Foolad Khuzestan,Right,185.0,1991-01-04,35.4,101000.0,,1,both
+P0988,1272440,1127057,Valentín Barco,Argentina,Argentina,MID,Defensive Midfielder,8.0,Chelsea,Left,170.0,2004-07-23,21.9,51600000.0,2033-06-30,1,both
+P0989,258269,143334,Victor Nilsson Lindelöf,Sweden,Sweden,DEF,Center Back,3.0,Aston Villa,Right,187.0,1994-07-17,31.9,3900000.0,2027-06-30,4,both
+P0990,664500,804508,Viktor Gyökeres,Sweden,Sweden,FWD,Striker,17.0,Arsenal,Right,187.0,1998-06-04,28.0,59700000.0,2030-06-30,4,both
+P0991,846033,868812,Vinícius Júnior,Brazil,Brazil,FWD,Left Winger,7.0,Real Madrid,Right,177.0,2000-07-12,25.9,99700000.0,2032-06-30,5,both
+P0992,209405,151545,Virgil van Dijk,Netherlands,Netherlands,DEF,Center Back,4.0,Liverpool,Right,193.0,1991-07-08,34.9,13300000.0,2027-06-30,4,both
+P0993,1061249,902029,Vitinha,Portugal,Portugal,MID,Central Midfielder,23.0,Paris Saint-Germain,Right,172.0,2000-02-13,26.3,99100000.0,2029-06-30,5,both
+P0994,307317,138024,Vladimír Coufal,Czechia,Czechia,DEF,Right Back,5.0,Hoffenheim,Right,176.0,1992-08-22,33.8,1900000.0,2028-06-30,3,both
+P0995,196311,109002,Vladimír Darida,Czechia,Czechia,MID,Defensive Midfielder,8.0,Hradec Králové,Right,171.0,1990-08-08,35.8,194600.0,2028-06-30,1,both
+P0996,422149,307436,Vozinha,Cape Verde,Cape Verde,GK,Keeper,1.0,Colo Colo,Right,189.0,1986-06-03,40.0,183600.0,2026-12-31,4,both
+P0997,1460591,1513625,Wagner Pina,Cape Verde,Cape Verde,DEF,Right Back,24.0,Trabzonspor,Right,180.0,2002-11-03,23.6,15300000.0,2029-06-30,1,both
+P0998,664970,799046,Waldemar Anton,Germany,Germany,DEF,Center Back,3.0,Borussia Dortmund,Right,189.0,1996-07-20,29.9,13400000.0,2028-06-30,2,both
+P0999,1367615,1142672,Warren Zaïre-Emery,France,France,MID,Central Midfielder,18.0,Paris Saint-Germain,Right,178.0,2006-03-08,20.3,75500000.0,2029-06-30,2,both
+P1000,848266,881931,Weston McKennie,USA,USA,MID,Attacking Midfielder,8.0,Juventus,Right,185.0,1998-08-28,27.8,31500000.0,2030-06-30,5,both
+P1001,1027472,978285,Wilfried Singo,Ivory Coast,Ivory Coast,DEF,Center Back,5.0,Galatasaray,Right,190.0,2000-12-25,25.5,22600000.0,2030-06-30,2,both
+P1002,955406,941168,William Saliba,France,France,DEF,Center Back,17.0,Arsenal,Right,193.0,2001-03-24,25.2,112600000.0,2030-06-30,6,both
+P1003,1137670,979480,Willian Pacho,Ecuador,Ecuador,DEF,Center Back,6.0,Paris Saint-Germain,Left,188.0,2001-10-16,24.7,65500000.0,2031-06-30,4,both
+P1004,873832,889052,Willy Semedo,Cape Verde,Cape Verde,FWD,Left Winger,17.0,United FC,Right,185.0,1994-04-27,32.1,684400.0,,3,both
+P1005,887703,877980,Wilson Isidor,Haiti,Haiti,FWD,Striker,18.0,Sunderland,Right,180.0,2000-08-27,25.8,21400000.0,2030-06-30,3,both
+P1006,351999,252215,Wout Weghorst,Netherlands,Netherlands,FWD,Striker,9.0,FC Twente,Right,197.0,1992-08-07,33.8,1600000.0,2028-06-30,1,both
+P1007,620027,791079,Xaver Schlager,Austria,Austria,MID,Defensive Midfielder,4.0,Nottingham Forest,Left,174.0,1997-09-28,28.7,14500000.0,2028-06-30,4,both
+P1008,873566,877977,Yahia Fofana,Ivory Coast,Ivory Coast,GK,Keeper,1.0,Rizespor,Right,194.0,2000-08-21,25.8,5600000.0,2028-06-30,4,both
+P1009,1391753,1106546,Yaimar Medina,Ecuador,Ecuador,DEF,Left Back,26.0,Genk,Left,178.0,2004-11-05,21.6,4700000.0,2029-06-30,1,both
+P1010,1735453,2087085,Yan Diomande,Ivory Coast,Ivory Coast,FWD,Right Winger,11.0,Real Madrid,Right,180.0,2006-11-14,19.6,101400000.0,2033-06-30,4,both
+P1011,789596,826202,Yan Valery,Tunisia,Tunisia,DEF,Right Back,20.0,Sheffield Wednesday,Right,181.0,1999-02-22,27.3,793700.0,2027-06-30,3,both
+P1012,1205410,818064,Yannick Semedo,Cape Verde,Cape Verde,MID,Central Midfielder,16.0,Al Jabalain,Right,176.0,1995-12-29,30.5,240000.0,,2,both
+P1013,1168311,1036269,Yasin Ayari,Sweden,Sweden,MID,Defensive Midfielder,18.0,Brighton & Hove Albion,Right,172.0,2003-10-06,22.7,38400000.0,2027-06-30,4,both
+P1014,533403,333441,Yasser Ibrahim,Egypt,Egypt,DEF,Center Back,2.0,Al Ahly SC,Right,185.0,1993-02-10,33.3,246400.0,2027-06-30,5,both
+P1015,759569,826211,Yassin Fortuné,Haiti,Haiti,FWD,Striker,19.0,Vizela,Right,185.0,1999-01-30,27.4,208600.0,2027-06-30,1,both
+P1016,340020,360938,Yassine Bounou,Morocco,Morocco,GK,Keeper,1.0,Al Hilal,Left,192.0,1991-04-05,35.2,1800000.0,2028-06-30,6,both
+P1017,852168,888906,Yazan Abu Al-Arab,Jordan,Jordan,DEF,Center Back,5.0,FC Seoul,Left,185.0,1996-01-31,30.4,646600.0,,3,both
+P1018,734654,828294,Yazeed Yazeed Abulaila,Jordan,Jordan,GK,Keeper,1.0,Al-Hussein SC,Right,188.0,1993-01-08,33.4,290000.0,,3,both
+P1020,496042,360396,Yerry Mina,Colombia,Colombia,DEF,Center Back,13.0,Cagliari,Right,195.0,1994-09-23,31.7,1900000.0,2028-06-30,1,both
+P1021,666857,805123,Yoane Wissa,DR Congo,DR Congo,FWD,Striker,20.0,Newcastle United,Right,176.0,1996-09-03,29.8,24700000.0,2029-06-30,4,both
+P1022,526710,833352,Yoel Bárcenas,Panama,Panama,MID,Central Midfielder,11.0,Iraklis,Right,175.0,1993-10-23,32.6,142900.0,,3,both
+P1023,1132818,1019333,Young-Woo Seol,South Korea,South Korea,DEF,Right Back,22.0,Augsburg,Right,180.0,1998-12-05,27.5,6400000.0,2030-06-30,3,both
+P1024,465960,331737,Youri Tielemans,Belgium,Belgium,MID,Defensive Midfielder,8.0,Manchester United,Right,177.0,1997-05-07,29.1,44900000.0,2031-06-30,5,both
+P1025,1235623,1106352,Youssef Amyn,Iraq,Iraq,FWD,Right Midfielder,7.0,AEK Larnaca,Right,175.0,2003-08-21,22.8,290200.0,2027-05-31,1,both
+P1026,1134467,1020422,Yuito Suzuki,Japan,Japan,MID,Attacking Midfielder,17.0,Freiburg,Right,175.0,2001-10-25,24.6,25100000.0,,1,both
+P1027,924610,905347,Yukinari Sugawara,Japan,Japan,DEF,Right Back,2.0,Cagliari,Right,179.0,2000-06-28,26.0,4900000.0,2028-06-30,4,both
+P1028,845991,857738,Yunus Akgün,Turkey,Turkey,MID,Attacking Midfielder,19.0,Galatasaray,Left,173.0,2000-07-07,25.9,19100000.0,2029-06-30,2,both
+P1029,1053987,985156,Yusuf Abdurisag,Qatar,Qatar,FWD,Striker,15.0,Al-Sadd,Right,175.0,1999-08-06,26.8,290400.0,,2,both
+P1030,98254,34639,Yuto Nagatomo,Japan,Japan,DEF,Left Back,5.0,FC Tokyo,Both,170.0,1986-09-12,39.7,176200.0,2027-06-30,1,both
+P1019,1047676,984624,Yéremi Pino,Spain,Spain,MID,Attacking Midfielder,11.0,Crystal Palace,Right,172.0,2002-10-20,23.6,38900000.0,2030-06-30,2,both
+P1031,1642820,1843356,Zaid Ismael,Iraq,Iraq,MID,Central Midfielder,24.0,Al Talaba,Right,185.0,2002-01-03,24.4,480000.0,,2,both
+P1032,1420369,1150051,Zaid Tahseen,Iraq,Iraq,DEF,Center Back,4.0,Pakhtakor Tashkent,Right,193.0,2001-01-29,25.4,210600.0,2026-12-31,2,both
+P1033,1287871,1134470,Zakaria El Ouahdi,Morocco,Morocco,DEF,Right Back,13.0,Hamburger SV,Right,175.0,2001-12-31,24.4,14000000.0,2031-06-30,1,both
+P1034,1067168,990550,Zeki Amdouni,Switzerland,Switzerland,FWD,Striker,23.0,Burnley,Both,185.0,2000-12-04,25.5,7100000.0,2028-06-30,4,both
+P1035,867225,893008,Zeki Çelik,Turkey,Turkey,MID,Right Wing-Back,2.0,Juventus,Right,180.0,1997-02-17,29.3,14400000.0,2029-06-30,2,both
+P1036,1138592,1014225,Zidane Iqbal,Iraq,Iraq,MID,Central Midfielder,14.0,Dundee United,Right,181.0,2003-04-27,23.1,1200000.0,2028-06-30,3,both
+P1037,1118823,1018822,Zineddine Belaïd,Algeria,Algeria,DEF,Center Back,5.0,Al-Taawoun,Right,186.0,1999-03-20,27.2,1100000.0,2029-06-30,2,both
+P1038,1053679,905351,Zion Suzuki,Japan,Japan,GK,Keeper,1.0,Aston Villa,Right,189.0,2002-08-21,23.8,37500000.0,2031-06-30,4,both
+P1039,532766,547494,Zizo,Egypt,Egypt,FWD,Right Winger,25.0,Al Ahly SC,Right,175.0,1996-01-10,30.4,2100000.0,2030-06-30,4,both
+P0043,1320444,1167312,Álex Arce,Paraguay,Paraguay,FWD,Striker,18.0,Independiente Rivadavia,Right,188.0,1995-06-16,31.0,2200000.0,2028-12-31,2,both
+P0044,942372,910031,Álex Baena,Spain,Spain,MID,Left Midfielder,15.0,Atlético Madrid,Right,174.0,2001-07-20,24.9,44600000.0,2030-06-30,7,both
+P0075,895954,838629,Álvaro Fidalgo,Mexico,Mexico,MID,Central Midfielder,8.0,Real Betis,Right,175.0,1997-04-09,29.2,4200000.0,2030-06-30,3,both
+P0095,848593,881844,Ángelo Preciado,Ecuador,Ecuador,MID,Right Back,17.0,Atlético-MG,Right,174.0,1998-02-18,28.3,2200000.0,2029-12-31,4,both
+P0265,957203,946888,Éderson,Brazil,Brazil,MID,Defensive Midfielder,2.0,Atalanta,Right,183.0,1999-07-07,26.9,39400000.0,2031-06-30,2,both
+P0269,773229,845074,Édouard Mendy,Senegal,Senegal,GK,Keeper,16.0,Al Ahli,Right,194.0,1992-03-01,34.3,2100000.0,2028-06-30,2,both
+P0292,503710,159935,Éric Davis,Panama,Panama,MID,Left Wing-Back,15.0,CD Plaza Amador,Left,180.0,1991-03-31,35.2,50000.0,,2,both
+P0294,971628,944068,Érik Lira,Mexico,Mexico,DEF,Center Back,6.0,Cruz Azul,Right,172.0,2000-05-08,26.1,15800000.0,2029-06-30,4,both
+P0864,73409,22209,Ørjan Håskjold Nyland,Norway,Norway,GK,Keeper,1.0,RB Leipzig,Right,192.0,1990-09-10,35.8,711800.0,2028-06-30,5,both

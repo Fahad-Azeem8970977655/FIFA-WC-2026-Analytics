@@ -1,0 +1,105 @@
+match_key,fotmob_match_id,sofascore_match_id,stage,stage_order,group,matchday,is_knockout,kickoff_utc,home_team,away_team,home_goals,away_goals,home_pens,away_pens,went_to_penalties,winner,has_fotmob_player_stats,has_sofascore_player_stats
+M001,4667751,15186710,Group Stage,1,A,1,False,2026-06-11 19:00:00,Mexico,South Africa,2,0,0,0,False,Mexico,True,True
+M002,4667752,15186720,Group Stage,1,A,1,False,2026-06-12 02:00:00,South Korea,Czechia,2,1,0,0,False,South Korea,True,True
+M003,4667757,15186836,Group Stage,1,B,1,False,2026-06-12 19:00:00,Canada,Bosnia and Herzegovina,1,1,0,0,False,Draw,True,True
+M004,4667771,15186873,Group Stage,1,D,1,False,2026-06-13 01:00:00,USA,Paraguay,4,1,0,0,False,USA,True,True
+M005,4667758,15186526,Group Stage,1,B,1,False,2026-06-13 19:00:00,Qatar,Switzerland,1,1,0,0,False,Draw,True,True
+M006,4667764,15186850,Group Stage,1,C,1,False,2026-06-13 22:00:00,Brazil,Morocco,1,1,0,0,False,Draw,True,True
+M007,4667765,15186853,Group Stage,1,C,1,False,2026-06-14 01:00:00,Haiti,Scotland,0,1,0,0,False,Scotland,True,True
+M008,4667772,15186874,Group Stage,1,D,1,False,2026-06-14 04:00:00,Australia,Turkey,2,0,0,0,False,Australia,True,True
+M009,4667777,15186899,Group Stage,1,E,1,False,2026-06-14 17:00:00,Germany,Curacao,7,1,0,0,False,Germany,True,True
+M010,4667783,15186945,Group Stage,1,F,1,False,2026-06-14 20:00:00,Netherlands,Japan,2,2,0,0,False,Draw,True,True
+M011,4667778,15186904,Group Stage,1,E,1,False,2026-06-14 23:00:00,Ivory Coast,Ecuador,1,0,0,0,False,Ivory Coast,True,True
+M012,4667784,15186951,Group Stage,1,F,1,False,2026-06-15 02:00:00,Sweden,Tunisia,5,1,0,0,False,Sweden,True,True
+M013,4667798,15186783,Group Stage,1,H,1,False,2026-06-15 16:00:00,Spain,Cape Verde,0,0,0,0,False,Draw,True,True
+M014,4667790,15186837,Group Stage,1,G,1,False,2026-06-15 19:00:00,Belgium,Egypt,1,1,0,0,False,Draw,True,True
+M015,4667799,15186811,Group Stage,1,H,1,False,2026-06-15 22:00:00,Saudi Arabia,Uruguay,1,1,0,0,False,Draw,True,True
+M016,4667791,15186832,Group Stage,1,G,1,False,2026-06-16 01:00:00,Iran,New Zealand,2,2,0,0,False,Draw,True,True
+M017,4667804,15186501,Group Stage,1,I,1,False,2026-06-16 19:00:00,France,Senegal,3,1,0,0,False,France,True,True
+M018,4667805,15186773,Group Stage,1,I,1,False,2026-06-16 22:00:00,Iraq,Norway,1,4,0,0,False,Norway,True,True
+M019,4667812,15186854,Group Stage,1,J,1,False,2026-06-17 01:00:00,Argentina,Algeria,3,0,0,0,False,Argentina,True,True
+M020,4667813,15186751,Group Stage,1,J,1,False,2026-06-17 04:00:00,Austria,Jordan,3,1,0,0,False,Austria,True,True
+M021,4667819,15186709,Group Stage,1,K,1,False,2026-06-17 17:00:00,Portugal,DR Congo,1,1,0,0,False,Draw,True,True
+M022,4667825,15186504,Group Stage,1,L,1,False,2026-06-17 20:00:00,England,Croatia,4,2,0,0,False,England,True,True
+M023,4667826,15186687,Group Stage,1,L,1,False,2026-06-17 23:00:00,Ghana,Panama,1,0,0,0,False,Ghana,True,True
+M024,4667820,15186722,Group Stage,1,K,1,False,2026-06-18 02:00:00,Uzbekistan,Colombia,1,3,0,0,False,Colombia,True,True
+M025,4667753,15186731,Group Stage,1,A,2,False,2026-06-18 16:00:00,Czechia,South Africa,1,1,0,0,False,Draw,True,True
+M026,4667759,15186806,Group Stage,1,B,2,False,2026-06-18 19:00:00,Switzerland,Bosnia and Herzegovina,4,1,0,0,False,Switzerland,True,True
+M027,4667760,15186798,Group Stage,1,B,2,False,2026-06-18 22:00:00,Canada,Qatar,6,0,0,0,False,Canada,True,True
+M028,4667754,15186490,Group Stage,1,A,2,False,2026-06-19 01:00:00,Mexico,South Korea,1,0,0,0,False,Mexico,True,True
+M029,4667774,15186878,Group Stage,1,D,2,False,2026-06-19 19:00:00,USA,Australia,2,0,0,0,False,USA,True,True
+M030,4667766,15186859,Group Stage,1,C,2,False,2026-06-19 22:00:00,Scotland,Morocco,0,1,0,0,False,Morocco,True,True
+M031,4667767,15186856,Group Stage,1,C,2,False,2026-06-20 00:30:00,Brazil,Haiti,3,0,0,0,False,Brazil,True,True
+M032,4667773,15186879,Group Stage,1,D,2,False,2026-06-20 03:00:00,Turkey,Paraguay,0,1,0,0,False,Paraguay,True,True
+M033,4667786,15186957,Group Stage,1,F,2,False,2026-06-20 17:00:00,Netherlands,Sweden,5,1,0,0,False,Netherlands,True,True
+M034,4667780,15186905,Group Stage,1,E,2,False,2026-06-20 20:00:00,Germany,Ivory Coast,2,1,0,0,False,Germany,True,True
+M035,4667779,15186906,Group Stage,1,E,2,False,2026-06-21 00:00:00,Ecuador,Curacao,0,0,0,0,False,Draw,True,True
+M036,4667785,15186963,Group Stage,1,F,2,False,2026-06-21 04:00:00,Tunisia,Japan,0,4,0,0,False,Japan,True,True
+M037,4667801,15186840,Group Stage,1,H,2,False,2026-06-21 16:00:00,Spain,Saudi Arabia,4,0,0,0,False,Spain,True,True
+M038,4667793,15186499,Group Stage,1,G,2,False,2026-06-21 19:00:00,Belgium,Iran,0,0,0,0,False,Draw,True,True
+M039,4667800,15186800,Group Stage,1,H,2,False,2026-06-21 22:00:00,Uruguay,Cape Verde,2,2,0,0,False,Draw,True,True
+M040,4667792,15186827,Group Stage,1,G,2,False,2026-06-22 01:00:00,New Zealand,Egypt,1,3,0,0,False,Egypt,True,True
+M041,4667815,15186502,Group Stage,1,J,2,False,2026-06-22 17:00:00,Argentina,Austria,2,0,0,0,False,Argentina,True,True
+M042,4667807,15186769,Group Stage,1,I,2,False,2026-06-22 21:00:00,France,Iraq,3,0,0,0,False,France,True,True
+M043,4667806,15186770,Group Stage,1,I,2,False,2026-06-23 00:00:00,Norway,Senegal,3,2,0,0,False,Norway,True,True
+M044,4667814,15186740,Group Stage,1,J,2,False,2026-06-23 03:00:00,Jordan,Algeria,1,2,0,0,False,Algeria,True,True
+M045,4667822,15186858,Group Stage,1,K,2,False,2026-06-23 17:00:00,Portugal,Uzbekistan,5,0,0,0,False,Portugal,True,True
+M046,4667828,15186672,Group Stage,1,L,2,False,2026-06-23 20:00:00,England,Ghana,0,0,0,0,False,Draw,True,True
+M047,4667827,15186520,Group Stage,1,L,2,False,2026-06-23 23:00:00,Panama,Croatia,0,1,0,0,False,Croatia,True,True
+M048,4667821,15186713,Group Stage,1,K,2,False,2026-06-24 02:00:00,Colombia,DR Congo,1,0,0,0,False,Colombia,True,True
+M049,4667761,15186821,Group Stage,1,B,3,False,2026-06-24 19:00:00,Switzerland,Canada,2,1,0,0,False,Switzerland,True,True
+M050,4667762,15186829,Group Stage,1,B,3,False,2026-06-24 19:00:00,Bosnia and Herzegovina,Qatar,3,1,0,0,False,Bosnia and Herzegovina,True,True
+M051,4667768,15186861,Group Stage,1,C,3,False,2026-06-24 22:00:00,Scotland,Brazil,0,3,0,0,False,Brazil,True,True
+M052,4667769,15186864,Group Stage,1,C,3,False,2026-06-24 22:00:00,Morocco,Haiti,4,2,0,0,False,Morocco,True,True
+M053,4667755,15186732,Group Stage,1,A,3,False,2026-06-25 01:00:00,Czechia,Mexico,0,3,0,0,False,Mexico,True,True
+M054,4667756,15186744,Group Stage,1,A,3,False,2026-06-25 01:00:00,South Africa,South Korea,1,0,0,0,False,South Africa,True,True
+M055,4667781,15186907,Group Stage,1,E,3,False,2026-06-25 20:00:00,Ecuador,Germany,2,1,0,0,False,Ecuador,True,True
+M056,4667782,15186908,Group Stage,1,E,3,False,2026-06-25 20:00:00,Curacao,Ivory Coast,0,2,0,0,False,Ivory Coast,True,True
+M057,4667787,15186973,Group Stage,1,F,3,False,2026-06-25 23:00:00,Tunisia,Netherlands,1,3,0,0,False,Netherlands,True,True
+M058,4667788,15186972,Group Stage,1,F,3,False,2026-06-25 23:00:00,Japan,Sweden,1,1,0,0,False,Draw,True,True
+M059,4667775,15186887,Group Stage,1,D,3,False,2026-06-26 02:00:00,Turkey,USA,3,2,0,0,False,Turkey,True,True
+M060,4667776,15186891,Group Stage,1,D,3,False,2026-06-26 02:00:00,Paraguay,Australia,0,0,0,0,False,Draw,True,True
+M061,4667808,15186537,Group Stage,1,I,3,False,2026-06-26 19:00:00,Norway,France,1,4,0,0,False,France,True,True
+M062,4667809,15186771,Group Stage,1,I,3,False,2026-06-26 19:00:00,Senegal,Iraq,5,0,0,0,False,Senegal,True,True
+M063,4667802,15186841,Group Stage,1,H,3,False,2026-06-27 00:00:00,Uruguay,Spain,0,1,0,0,False,Spain,True,True
+M064,4667803,15186803,Group Stage,1,H,3,False,2026-06-27 00:00:00,Cape Verde,Saudi Arabia,0,0,0,0,False,Draw,True,True
+M065,4667794,15186822,Group Stage,1,G,3,False,2026-06-27 03:00:00,New Zealand,Belgium,1,5,0,0,False,Belgium,True,True
+M066,4667795,15186828,Group Stage,1,G,3,False,2026-06-27 03:00:00,Egypt,Iran,1,1,0,0,False,Draw,True,True
+M067,4667829,15186676,Group Stage,1,L,3,False,2026-06-27 21:00:00,Panama,England,0,2,0,0,False,England,True,True
+M068,4667830,15186624,Group Stage,1,L,3,False,2026-06-27 21:00:00,Croatia,Ghana,2,1,0,0,False,Croatia,True,True
+M069,4667823,15186696,Group Stage,1,K,3,False,2026-06-27 23:30:00,Colombia,Portugal,0,0,0,0,False,Draw,True,True
+M070,4667824,15186717,Group Stage,1,K,3,False,2026-06-27 23:30:00,DR Congo,Uzbekistan,3,1,0,0,False,DR Congo,True,True
+M071,4667816,15186734,Group Stage,1,J,3,False,2026-06-28 02:00:00,Jordan,Argentina,1,3,0,0,False,Argentina,True,True
+M072,4667817,15186747,Group Stage,1,J,3,False,2026-06-28 02:00:00,Algeria,Austria,3,3,0,0,False,Draw,True,True
+M073,4653705,12813000,Round of 32,2,,,True,2026-06-28 19:00:00,South Africa,Canada,0,1,0,0,False,Canada,True,True
+M074,4653711,12813012,Round of 32,2,,,True,2026-06-29 17:00:00,Brazil,Japan,2,1,0,0,False,Brazil,True,True
+M075,4653703,12813014,Round of 32,2,,,True,2026-06-29 20:30:00,Germany,Paraguay,1,1,3,4,True,Paraguay,True,True
+M076,4653706,12812998,Round of 32,2,,,True,2026-06-30 01:00:00,Netherlands,Morocco,1,1,2,3,True,Morocco,True,True
+M077,4653712,12812989,Round of 32,2,,,True,2026-06-30 17:00:00,Ivory Coast,Norway,1,2,0,0,False,Norway,True,True
+M078,4653704,12812995,Round of 32,2,,,True,2026-06-30 21:00:00,France,Sweden,3,0,0,0,False,France,True,True
+M079,4653713,12813001,Round of 32,2,,,True,2026-07-01 02:00:00,Mexico,Ecuador,2,0,0,0,False,Mexico,True,True
+M080,4653714,12813020,Round of 32,2,,,True,2026-07-01 16:00:00,England,DR Congo,2,1,0,0,False,England,True,True
+M081,4653710,12813013,Round of 32,2,,,True,2026-07-01 20:00:00,Belgium,Senegal,3,2,0,0,False,Belgium,True,True
+M082,4653709,12812992,Round of 32,2,,,True,2026-07-02 00:00:00,USA,Bosnia and Herzegovina,2,0,0,0,False,USA,True,True
+M083,4653708,12813004,Round of 32,2,,,True,2026-07-02 19:00:00,Spain,Austria,3,0,0,0,False,Spain,True,True
+M084,4653707,12812997,Round of 32,2,,,True,2026-07-02 23:00:00,Portugal,Croatia,2,1,0,0,False,Portugal,True,True
+M085,4653717,12813019,Round of 32,2,,,True,2026-07-03 03:00:00,Switzerland,Algeria,2,0,0,0,False,Switzerland,True,True
+M086,4653716,12813018,Round of 32,2,,,True,2026-07-03 18:00:00,Australia,Egypt,1,1,2,4,True,Egypt,True,True
+M087,4653715,12812999,Round of 32,2,,,True,2026-07-03 22:00:00,Argentina,Cape Verde,3,2,0,0,False,Argentina,True,True
+M088,4653718,12813011,Round of 32,2,,,True,2026-07-04 01:30:00,Colombia,Ghana,1,0,0,0,False,Colombia,True,True
+M089,4653843,12813009,Round of 16,3,,,True,2026-07-04 17:00:00,Canada,Morocco,0,3,0,0,False,Morocco,True,True
+M090,4653842,12813010,Round of 16,3,,,True,2026-07-04 21:00:00,Paraguay,France,0,1,0,0,False,France,True,True
+M091,4653846,12813006,Round of 16,3,,,True,2026-07-05 20:00:00,Brazil,Norway,1,2,0,0,False,Norway,True,True
+M092,4653847,12813007,Round of 16,3,,,True,2026-07-06 01:00:00,Mexico,England,2,3,0,0,False,England,True,True
+M093,4653844,12812990,Round of 16,3,,,True,2026-07-06 19:00:00,Portugal,Spain,0,1,0,0,False,Spain,True,True
+M094,4653845,12813002,Round of 16,3,,,True,2026-07-07 00:00:00,USA,Belgium,1,4,0,0,False,Belgium,True,True
+M095,4653848,12812993,Round of 16,3,,,True,2026-07-07 16:00:00,Argentina,Egypt,3,2,0,0,False,Argentina,True,True
+M096,4653849,12812991,Round of 16,3,,,True,2026-07-07 20:00:00,Switzerland,Colombia,0,0,4,3,True,Switzerland,True,True
+M097,4653851,12813016,Quarter-Finals,4,,,True,2026-07-09 20:00:00,France,Morocco,2,0,0,0,False,France,True,True
+M098,4653853,12812994,Quarter-Finals,4,,,True,2026-07-10 19:00:00,Spain,Belgium,2,1,0,0,False,Spain,True,True
+M099,4653852,12813017,Quarter-Finals,4,,,True,2026-07-11 21:00:00,Norway,England,1,2,0,0,False,England,True,True
+M100,4653854,12813015,Quarter-Finals,4,,,True,2026-07-12 01:00:00,Argentina,Switzerland,3,1,0,0,False,Argentina,True,True
+M101,4653855,12813008,Semi-Finals,5,,,True,2026-07-14 19:00:00,France,Spain,0,2,0,0,False,Spain,True,True
+M102,4653856,12812996,Semi-Finals,5,,,True,2026-07-15 19:00:00,England,Argentina,1,2,0,0,False,Argentina,True,True
+M103,4653857,12813003,Third Place,6,,,True,2026-07-18 21:00:00,France,England,4,6,0,0,False,England,True,True
+M104,4653858,12813005,Final,7,,,True,2026-07-19 19:00:00,Spain,Argentina,1,0,0,0,False,Spain,True,True

@@ -1,0 +1,22 @@
+[theme]
+# Follows the viewer's system light/dark preference; switch any time via ⋮ → Settings → Theme.
+primaryColor = "#0891b2"
+font = "sans serif"
+
+[theme.light]
+primaryColor = "#0891b2"
+backgroundColor = "#f6f8fc"
+secondaryBackgroundColor = "#e9eef7"
+textColor = "#0f172a"
+
+[theme.dark]
+primaryColor = "#22d3a6"
+backgroundColor = "#0b1220"
+secondaryBackgroundColor = "#111a2e"
+textColor = "#e6edf7"
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
